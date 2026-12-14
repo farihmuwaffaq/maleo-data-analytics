@@ -1,0 +1,13 @@
+{
+  "brands": [
+    {"brand": "Brand A", "platform": "Instagram", "account_username": "brand_a_id", "role": "own"},
+    {"brand": "Brand A", "platform": "TikTok", "account_username": "brand_a.id", "role": "own"},
+    {"brand": "Brand B", "platform": "Instagram", "account_username": "brand_b_id", "role": "own"},
+    {"brand": "Brand B", "platform": "TikTok", "account_username": "brand_b.id", "role": "own"},
+    {"brand": "Competitor 1", "platform": "Instagram", "account_username": "competitor_1_id", "role": "competitor"},
+    {"brand": "Competitor 1", "platform": "TikTok", "account_username": "competitor_1.id", "role": "competitor"},
+    {"brand": "Competitor 2", "platform": "Instagram", "account_username": "competitor_2_id", "role": "competitor"},
+    {"brand": "Competitor 2", "platform": "TikTok", "account_username": "competitor_2.id", "role": "competitor"}
+  ],
+  "note": "Anonymized sample handles. Replace locally with real handles; do not commit client handles."
+}

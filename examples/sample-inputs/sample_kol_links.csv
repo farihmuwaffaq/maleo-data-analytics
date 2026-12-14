@@ -1,0 +1,13 @@
+campaign_name,phase,activation,platform,kol_name,username,tier,content_url,content_label,cost,followers,views,likes,comments,shares,saves
+Campaign X,Teaser,None,TikTok,Creator 1,creator_1,Nano,https://example.com/kol/tiktok/1,Hair Journey,14701962,5744,9917,948,22,65,182
+Campaign X,Always On,Event B,Instagram,Creator 2,creator_2,Macro,https://example.com/kol/instagram/2,PR Unboxing,12342678,421739,11654,562,37,84,71
+Campaign X,Launch,None,TikTok,Creator 3,creator_3,Mega,https://example.com/kol/tiktok/3,Full Regime,13357034,1685896,6832,418,23,35,71
+Campaign X,Always On,Event A,Instagram,Creator 4,creator_4,Mega,https://example.com/kol/instagram/4,Hair Journey,3432132,1626575,6351,595,27,42,89
+Campaign X,Always On,None,TikTok,Creator 5,creator_5,Macro,https://example.com/kol/tiktok/5,Hair Journey,13424005,142490,40087,2731,203,422,275
+Campaign X,Teaser,Event A,Instagram,Creator 6,creator_6,Nano,https://example.com/kol/instagram/6,Hair Journey,4976291,2030,30391,1315,28,232,181
+Campaign X,Teaser,Event A,TikTok,Creator 7,creator_7,Mega,https://example.com/kol/tiktok/7,Hair Journey,13886892,2047942,29188,1984,54,319,157
+Campaign X,Teaser,Event B,Instagram,Creator 8,creator_8,Nano,https://example.com/kol/instagram/8,PR Unboxing,11043120,8504,7928,407,10,21,38
+Campaign X,Launch,Event A,TikTok,Creator 9,creator_9,Macro,https://example.com/kol/tiktok/9,Hair Journey,11721710,267703,12162,1200,91,121,138
+Campaign X,Always On,None,Instagram,Creator 10,creator_10,Micro,https://example.com/kol/instagram/10,Hair Journey,10091394,15121,17052,932,65,150,122
+Campaign X,Always On,None,TikTok,Creator 11,creator_11,Mega,https://example.com/kol/tiktok/11,Hair Journey,2925894,2010460,13139,638,29,107,117
+Campaign X,Launch,Event A,Instagram,Creator 12,creator_12,Mega,https://example.com/kol/instagram/12,Full Regime,13120581,1409807,44642,2171,75,224,128

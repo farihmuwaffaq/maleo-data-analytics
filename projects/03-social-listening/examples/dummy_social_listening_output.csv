@@ -1,0 +1,7 @@
+mention_id,date,platform,brand_mention,sentiment,topic,text,is_noise
+m_0001,2026-02-03,X,Brand A,Positive,Recipe idea,"Sample mention about recipe idea #1",False
+m_0002,2026-02-05,TikTok,Brand A,Neutral,Price,"Sample mention about price #2",False
+m_0003,2026-02-07,Instagram,Competitor 1,Negative,Customer service,"Sample mention about customer service #3",False
+m_0004,2026-02-09,X,Brand B,Positive,Promo,"Sample mention about promo #4",False
+m_0005,2026-02-11,News,Brand A,Neutral,Product quality,"Sample mention about product quality #5",False
+m_0006,2026-02-12,TikTok,Brand A,Positive,Product quality,"Sample mention about product quality #6",True

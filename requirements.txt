@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+nbformat>=5.10
+nbclient>=0.10
+ipykernel>=6.29
+pytest>=8.0
+pyyaml>=6.0
+
+# Optional — only needed for live scraping notebooks (not required for demo mode)
+# yt-dlp>=2025.1.1
+# instaloader>=4.14
+# requests>=2.32

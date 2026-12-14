@@ -1,0 +1,3 @@
+campaign_name,phase,activation,platform,kol_name,username,tier,content_url,content_label,cost,boosting_status,notes
+Campaign X,Teaser,Event A,TikTok,Creator 1,creator_1,Micro,https://example.com/kol/tiktok/1,Hair Journey,2500000,Organic,sample row
+Campaign X,Launch,Event B,Instagram,Creator 2,creator_2,Macro,https://example.com/kol/instagram/2,Full Regime,8000000,Organic + Ads,sample row
