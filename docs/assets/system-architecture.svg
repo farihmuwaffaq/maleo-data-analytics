@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Maleo Data Analytics — Conceptual System Architecture</title>
+  <desc id="desc">Three-layer conceptual architecture: data sources, ClickHouse data warehouse with ingestion, storage, processing and orchestration, and data consumption through operational reporting, business intelligence, reporting automation and AI workflow automation. Solid green items are implemented or demonstrated in the repository; dashed amber items are conceptual or proposed integrations.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #0B1220; }
+      .panel { fill: #0F1A2E; stroke: #26344F; stroke-width: 1.5; }
+      .card { fill: #0B1528; stroke: #22314A; stroke-width: 1; }
+      .card-title { font: 700 12.5px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: 1.2px; }
+      .panel-title { font: 700 19px 'Segoe UI', Inter, Arial, sans-serif; fill: #F8FAFC; letter-spacing: 1.4px; }
+      .panel-sub { font: 400 12.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #94A3B8; }
+      .h1 { font: 700 34px 'Segoe UI', Inter, Arial, sans-serif; fill: #F8FAFC; letter-spacing: 0.4px; }
+      .sub { font: 400 15px 'Segoe UI', Inter, Arial, sans-serif; fill: #94A3B8; }
+      .row { font: 500 13px 'Segoe UI', Inter, Arial, sans-serif; fill: #E2E8F0; }
+      .row-muted { font: 400 12.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #CBD5E1; }
+      .note { font: 400 11.5px 'Segoe UI', Inter, Arial, sans-serif; fill: #94A3B8; }
+      .tag { font: 700 9.5px 'Segoe UI', Inter, Arial, sans-serif; letter-spacing: 0.8px; }
+      .legend { font: 500 12px 'Segoe UI', Inter, Arial, sans-serif; fill: #CBD5E1; }
+      .footer { font: 400 12px 'Segoe UI', Inter, Arial, sans-serif; fill: #94A3B8; }
+      .src { fill: #38BDF8; }
+      .wh { fill: #A78BFA; }
+      .cons { fill: #FBBF24; }
+      .impl-fill { fill: #0C2A22; stroke: #22C55E; stroke-width: 1.2; }
+      .impl-text { fill: #D1FAE5; }
+      .impl-dot { fill: #22C55E; }
+      .concept-fill { fill: #1F1A0B; stroke: #F59E0B; stroke-width: 1.2; stroke-dasharray: 5 4; }
+      .concept-text { fill: #FDE68A; }
+      .concept-dot { fill: #F59E0B; }
+      .plain-fill { fill: #111E36; stroke: #2B3C5A; stroke-width: 1; }
+      .flow { stroke: #64748B; stroke-width: 2; fill: none; }
+      .divider { stroke: #22314A; stroke-width: 1; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect class="bg" x="0" y="0" width="1440" height="900"/>
+
+  <!-- Header -->
+  <text class="h1" x="48" y="50">Maleo Data Analytics — System Architecture</text>
+  <text class="sub" x="48" y="80">Conceptual end-to-end analytics reference · implemented components and proposed integrations are labeled separately</text>
+
+  <!-- Legend -->
+  <g>
+    <rect x="1016" y="26" width="376" height="64" rx="8" fill="#0F1A2E" stroke="#26344F"/>
+    <circle cx="1034" cy="45" r="5" class="impl-dot"/>
+    <text class="legend" x="1048" y="49">Implemented / demonstrated in this repository</text>
+    <circle cx="1034" cy="69" r="5" class="concept-dot"/>
+    <text class="legend" x="1048" y="73">Conceptual / proposed integration</text>
+  </g>
+
+  <!-- ===================== PANEL 1: DATA SOURCES ===================== -->
+  <rect class="panel" x="48" y="112" width="330" height="728" rx="12"/>
+  <rect x="48" y="112" width="330" height="5" rx="2.5" class="src"/>
+  <text class="panel-title" x="68" y="150">1 · DATA SOURCES</text>
+  <text class="panel-sub" x="68" y="172">Performance + categorical inputs</text>
+  <line class="divider" x1="68" y1="186" x2="358" y2="186"/>
+
+  <!-- Performance card -->
+  <rect class="card" x="64" y="198" width="298" height="322" rx="10"/>
+  <text class="card-title src" x="80" y="224">PERFORMANCE DATA</text>
+
+  <!-- rows: 7 items, y = 238 + i*38 -->
+  <g>
+    <rect class="impl-fill" x="80" y="238" width="266" height="30" rx="6"/>
+    <circle cx="94" cy="253" r="4" class="impl-dot"/>
+    <text class="row impl-text" x="106" y="258">Metricool (CSV export)</text>
+
+    <rect class="plain-fill" x="80" y="276" width="266" height="30" rx="6"/>
+    <text class="row" x="94" y="296">Instagram</text>
+
+    <rect class="plain-fill" x="80" y="314" width="266" height="30" rx="6"/>
+    <text class="row" x="94" y="334">TikTok</text>
+
+    <rect class="plain-fill" x="80" y="352" width="266" height="30" rx="6"/>
+    <text class="row" x="94" y="372">Facebook</text>
+
+    <rect class="plain-fill" x="80" y="390" width="266" height="30" rx="6"/>
+    <text class="row" x="94" y="410">X / Twitter</text>
+
+    <rect class="plain-fill" x="80" y="428" width="266" height="30" rx="6"/>
+    <text class="row" x="94" y="448">YouTube</text>
+
+    <rect class="concept-fill" x="80" y="466" width="266" height="30" rx="6"/>
+    <circle cx="94" cy="481" r="4" class="concept-dot"/>
+    <text class="row concept-text" x="106" y="486">Public &amp; competitor APIs</text>
+  </g>
+  <text class="note" x="80" y="510">Scraper templates + demo datasets in repo</text>
+
+  <!-- Categorical card -->
+  <rect class="card" x="64" y="534" width="298" height="286" rx="10"/>
+  <text class="card-title cons" x="80" y="560">CATEGORICAL DATA</text>
+
+  <g>
+    <rect class="concept-fill" x="80" y="574" width="266" height="32" rx="6"/>
+    <circle cx="94" cy="590" r="4" class="concept-dot"/>
+    <text class="row concept-text" x="106" y="595">Lark Base</text>
+
+    <rect class="impl-fill" x="80" y="614" width="266" height="32" rx="6"/>
+    <circle cx="94" cy="630" r="4" class="impl-dot"/>
+    <text class="row impl-text" x="106" y="635">Content metadata (sheets)</text>
+
+    <rect class="impl-fill" x="80" y="654" width="266" height="32" rx="6"/>
+    <circle cx="94" cy="670" r="4" class="impl-dot"/>
+    <text class="row impl-text" x="106" y="675">Content labelling + classifier</text>
+  </g>
+  <text class="note" x="80" y="710">Demo inputs: synthetic generator,</text>
+  <text class="note" x="80" y="726">KOL link CSV, brand handle JSON</text>
+  <text class="note" x="80" y="748">Labels are maintained manually in</text>
+  <text class="note" x="80" y="764">spreadsheets, outside DB column range.</text>
+
+  <!-- ===================== PANEL 2: DATA WAREHOUSE ===================== -->
+  <rect class="panel" x="414" y="112" width="444" height="728" rx="12"/>
+  <rect x="414" y="112" width="444" height="5" rx="2.5" class="wh"/>
+  <text class="panel-title" x="434" y="150">2 · DATA WAREHOUSE</text>
+  <text class="panel-sub" x="434" y="172">ClickHouse Cloud · SQL processing</text>
+  <line class="divider" x1="434" y1="186" x2="838" y2="186"/>
+
+  <!-- Ingestion card -->
+  <rect class="card" x="430" y="198" width="412" height="124" rx="10"/>
+  <text class="card-title wh" x="446" y="222">INGESTION</text>
+  <g>
+    <rect class="impl-fill" x="446" y="234" width="380" height="26" rx="5"/>
+    <circle cx="458" cy="247" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="470" y="251">API-based ingestion · ClickHouse HTTP API</text>
+
+    <rect class="impl-fill" x="446" y="264" width="380" height="26" rx="5"/>
+    <circle cx="458" cy="277" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="470" y="281">Apps Script job runner + LockService</text>
+
+    <rect class="impl-fill" x="446" y="294" width="380" height="26" rx="5"/>
+    <circle cx="458" cy="307" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="470" y="311">Python client (local testing) · CSV / link batches</text>
+  </g>
+
+  <!-- Storage card -->
+  <rect class="card" x="430" y="334" width="412" height="100" rx="10"/>
+  <text class="card-title wh" x="446" y="358">STORAGE</text>
+  <g>
+    <rect class="plain-fill" x="446" y="368" width="380" height="26" rx="5"/>
+    <text class="row" x="458" y="385">Performance data · IG, TikTok, X, YouTube</text>
+
+    <rect class="plain-fill" x="446" y="398" width="380" height="26" rx="5"/>
+    <text class="row" x="458" y="415">Categorical &amp; labelling data · synthetic demos</text>
+  </g>
+
+  <!-- Processing card -->
+  <rect class="card" x="430" y="446" width="412" height="166" rx="10"/>
+  <text class="card-title wh" x="446" y="470">PROCESSING &amp; TRANSFORMATION</text>
+  <g>
+    <rect class="impl-fill" x="446" y="482" width="184" height="26" rx="5"/>
+    <text class="row impl-text" x="458" y="499">SQL transformations</text>
+
+    <rect class="impl-fill" x="642" y="482" width="184" height="26" rx="5"/>
+    <text class="row impl-text" x="654" y="499">Dedupe &amp; enrichment</text>
+
+    <rect class="impl-fill" x="446" y="514" width="184" height="26" rx="5"/>
+    <text class="row impl-text" x="458" y="531">Daily KPI aggregation</text>
+
+    <rect class="impl-fill" x="642" y="514" width="184" height="26" rx="5"/>
+    <text class="row impl-text" x="654" y="531">Reporting-ready datasets</text>
+
+    <rect class="impl-fill" x="446" y="546" width="184" height="26" rx="5"/>
+    <text class="row impl-text" x="458" y="563">Reporting period logic</text>
+
+    <rect class="impl-fill" x="642" y="546" width="184" height="26" rx="5"/>
+    <text class="row impl-text" x="654" y="563">Median / P75 / P90 KPIs</text>
+  </g>
+  <text class="note" x="446" y="596">SQL templates target ClickHouse tables; demo notebooks</text>
+  <text class="note" x="446" y="612">reproduce outputs on synthetic data.</text>
+
+  <!-- Orchestration card -->
+  <rect class="card" x="430" y="624" width="412" height="190" rx="10"/>
+  <text class="card-title wh" x="446" y="648">ORCHESTRATION</text>
+
+  <rect class="impl-fill" x="446" y="660" width="380" height="28" rx="5"/>
+  <circle cx="458" cy="674" r="3.5" class="impl-dot"/>
+  <text class="row impl-text" x="470" y="679">Apps Script daily trigger · ~09:30 WIB</text>
+
+  <rect class="concept-fill" x="446" y="696" width="380" height="26" rx="5"/>
+  <circle cx="458" cy="709" r="3.5" class="concept-dot"/>
+  <text class="row concept-text" x="470" y="713">Prefect</text>
+
+  <rect class="concept-fill" x="446" y="728" width="380" height="26" rx="5"/>
+  <circle cx="458" cy="741" r="3.5" class="concept-dot"/>
+  <text class="row concept-text" x="470" y="745">Astronomer / Airflow</text>
+
+  <rect class="concept-fill" x="446" y="760" width="380" height="26" rx="5"/>
+  <circle cx="458" cy="773" r="3.5" class="concept-dot"/>
+  <text class="row concept-text" x="470" y="777">Airbyte</text>
+  <text class="note" x="446" y="802">Alternative orchestrators are conceptual; only the</text>
+  <text class="note" x="446" y="816">Apps Script trigger exists in this repository.</text>
+
+  <!-- ===================== PANEL 3: DATA CONSUMPTION ===================== -->
+  <rect class="panel" x="894" y="112" width="498" height="728" rx="12"/>
+  <rect x="894" y="112" width="498" height="5" rx="2.5" class="cons"/>
+  <text class="panel-title" x="914" y="150">3 · DATA CONSUMPTION</text>
+  <text class="panel-sub" x="914" y="172">Reporting · business intelligence · AI workflow</text>
+  <line class="divider" x1="914" y1="186" x2="1372" y2="186"/>
+
+  <!-- Operational reporting -->
+  <rect class="card" x="910" y="198" width="466" height="142" rx="10"/>
+  <text class="card-title cons" x="926" y="222">OPERATIONAL REPORTING</text>
+  <g>
+    <rect class="impl-fill" x="926" y="234" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="248" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="950" y="253">Google Sheets · daily report workbooks</text>
+
+    <rect class="concept-fill" x="926" y="268" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="282" r="3.5" class="concept-dot"/>
+    <text class="row concept-text" x="950" y="287">Lark Base · Lark Dashboard</text>
+
+    <rect class="concept-fill" x="926" y="302" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="316" r="3.5" class="concept-dot"/>
+    <text class="row concept-text" x="950" y="321">Brand-specific views &amp; dashboards</text>
+  </g>
+
+  <!-- Business intelligence -->
+  <rect class="card" x="910" y="352" width="466" height="122" rx="10"/>
+  <text class="card-title cons" x="926" y="376">BUSINESS INTELLIGENCE</text>
+  <g>
+    <rect class="impl-fill" x="926" y="388" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="402" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="950" y="407">Excel workbooks · openpyxl export</text>
+
+    <rect class="concept-fill" x="926" y="422" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="436" r="3.5" class="concept-dot"/>
+    <text class="row concept-text" x="950" y="441">Tableau · Looker</text>
+  </g>
+  <text class="note" x="926" y="465">BI tools and brand-specific reporting are conceptual.</text>
+
+  <!-- Reporting automation -->
+  <rect class="card" x="910" y="486" width="466" height="146" rx="10"/>
+  <text class="card-title cons" x="926" y="510">REPORTING AUTOMATION</text>
+  <g>
+    <rect class="impl-fill" x="926" y="522" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="536" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="950" y="541">Google Sheets + Apps Script daily refresh</text>
+
+    <rect class="impl-fill" x="926" y="556" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="570" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="950" y="575">Metricool formatter · KPI calculator</text>
+
+    <rect class="impl-fill" x="926" y="590" width="434" height="28" rx="5"/>
+    <circle cx="938" cy="604" r="3.5" class="impl-dot"/>
+    <text class="row impl-text" x="950" y="609">Manual label preservation · QA checklists</text>
+  </g>
+
+  <!-- AI and workflow automation -->
+  <rect class="card" x="910" y="644" width="466" height="184" rx="10"/>
+  <text class="card-title cons" x="926" y="668">AI &amp; WORKFLOW AUTOMATION</text>
+  <text class="note" x="926" y="686">Proposed integrations — not implemented in this repository</text>
+
+  <g>
+    <rect class="concept-fill" x="926" y="698" width="142" height="30" rx="6"/>
+    <text class="row concept-text" x="938" y="718">Daily KPI insights</text>
+
+    <rect class="concept-fill" x="1076" y="698" width="82" height="30" rx="6"/>
+    <text class="row concept-text" x="1088" y="718">n8n</text>
+
+    <rect class="concept-fill" x="1166" y="698" width="112" height="30" rx="6"/>
+    <text class="row concept-text" x="1178" y="718">AI Agent</text>
+
+    <rect class="concept-fill" x="1286" y="698" width="74" height="30" rx="6"/>
+    <text class="row concept-text" x="1298" y="718">LLM</text>
+
+    <rect class="concept-fill" x="926" y="736" width="100" height="30" rx="6"/>
+    <text class="row concept-text" x="938" y="756">AnyCross</text>
+
+    <rect class="concept-fill" x="1034" y="736" width="126" height="30" rx="6"/>
+    <text class="row concept-text" x="1046" y="756">JSON payload</text>
+
+    <rect class="concept-fill" x="1168" y="736" width="104" height="30" rx="6"/>
+    <text class="row concept-text" x="1180" y="756">Chat Card</text>
+
+    <rect class="concept-fill" x="926" y="774" width="434" height="30" rx="6"/>
+    <text class="row concept-text" x="938" y="794">Lark Chat notifications · daily KPI nudge</text>
+  </g>
+
+  <!-- Connectors -->
+  <path class="flow" d="M 378 300 H 410" marker-end="url(#arrow)"/>
+  <path class="flow" d="M 378 600 H 410" marker-end="url(#arrow)"/>
+  <path class="flow" d="M 858 300 H 890" marker-end="url(#arrow)"/>
+  <path class="flow" d="M 858 560 H 890" marker-end="url(#arrow)"/>
+  <path class="flow" d="M 858 740 H 890" marker-end="url(#arrow)"/>
+
+  <!-- Footer -->
+  <text class="footer" x="48" y="870">Generic, independently designed reference. No client names, credentials, internal endpoints, or real performance data. Demo data is synthetic.</text>
+</svg>
