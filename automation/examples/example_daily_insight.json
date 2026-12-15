@@ -1,0 +1,108 @@
+{
+  "schema": "maleo.daily_kpi_insight/1.0",
+  "generated_at": "2026-12-15T10:20:57",
+  "reporting_period": {
+    "date": "2025-12-31"
+  },
+  "comparison_period": {
+    "previous_day": "2025-12-30"
+  },
+  "source_of_truth": "analytical pipeline (silver/gold marts); metrics are pre-computed",
+  "observations": [
+    "GMV showed a increase of 141.1% day-over-day."
+  ],
+  "metrics": {
+    "views": {
+      "current": 9963.0,
+      "previous_day": 65919.0,
+      "week_ago": 0.0,
+      "day_over_day": -0.8489,
+      "week_over_week": null
+    },
+    "gmv": {
+      "current": 13050000.0,
+      "previous_day": 5413500.0,
+      "week_ago": 0.0,
+      "day_over_day": 1.4106,
+      "week_over_week": null
+    },
+    "orders": {
+      "current": 51.0,
+      "previous_day": 86.0,
+      "week_ago": 0.0,
+      "day_over_day": -0.407,
+      "week_over_week": null
+    },
+    "product_clicks": {
+      "current": 433.0,
+      "previous_day": 1211.0,
+      "week_ago": 0.0,
+      "day_over_day": -0.6424,
+      "week_over_week": null
+    },
+    "engagement_total": {
+      "current": 1277.0,
+      "previous_day": 8743.0,
+      "week_ago": 0.0,
+      "day_over_day": -0.8539,
+      "week_over_week": null
+    }
+  },
+  "anomaly": {
+    "detected": false,
+    "z_score": 0.11,
+    "threshold": 3
+  },
+  "top_content_by_gmv": [
+    {
+      "content_id": "V000547",
+      "gmv": 996767800,
+      "views": 533365
+    },
+    {
+      "content_id": "V000116",
+      "gmv": 202498087,
+      "views": 138484
+    },
+    {
+      "content_id": "V000119",
+      "gmv": 149576200,
+      "views": 169090
+    }
+  ],
+  "underperforming_products": [
+    {
+      "product_name": "Product 038",
+      "click_to_order_rate": 0.008393285371702638
+    },
+    {
+      "product_name": "Product 091",
+      "click_to_order_rate": 0.009970817120622567
+    },
+    {
+      "product_name": "Product 030",
+      "click_to_order_rate": 0.011366948411541825
+    }
+  ],
+  "funnel_overview": {
+    "views": 15428059.0,
+    "product_impressions": 6158452.0,
+    "product_clicks": 411704.0,
+    "orders": 28549.0,
+    "gmv": 5945397711.0,
+    "impression_per_view": 0.3992,
+    "ctr": 0.0669,
+    "click_to_order_rate": 0.0693,
+    "gmv_per_view": 385.3627
+  },
+  "recommendations": [
+    "Increase product attachment coverage; impressions per view are below 0.4.",
+    "Investigate low click-to-order products listed in this payload."
+  ],
+  "interpretation_disclaimer": "Observations are factual from synthetic data; interpretations are associative, not causal.",
+  "limitations": [
+    "Synthetic dataset; no real business conclusions",
+    "Aggregate metrics; no user-level funnel",
+    "Recommendations are rule-based"
+  ]
+}
