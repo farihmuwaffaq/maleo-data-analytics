@@ -160,8 +160,21 @@ maleo-data-analytics/
 | small | 666 | 1.17 | 0.59 | 0.54 | 13/13 PASS |
 | medium | 10,000 | 1.57 | 1.14 | 0.93 | 13/13 PASS |
 | large | 40,000 | 2.76 | 2.69 | 1.86 | 13/13 PASS |
+| xlarge (`tests/benchmark_xlarge.py`, 1,000,000 content rows) | 333,333 | 12.40 | 6.66 | quality 0.22 | 13/13 PASS |
 
-Timings are single-machine wall-clock measurements on synthetic data; they are not production throughput claims.
+xlarge: storage 56.6 MB DuckDB; single machine, Python 3.15, Windows; generator scale injected in-memory only. Timings are single-machine wall-clock measurements on synthetic data; they are not production throughput claims.
+
+### Implementation status (honest)
+
+| Layer | Status |
+|---|---|
+| DuckDB medallion warehouse + pipeline + dashboards | **Implemented and executed** |
+| Rule-based insights + JSON schema + LLM rewrite validation/fallback | **Implemented; mock-tested** (no verified live LLM call) |
+| Resilient orchestrator (retries, backoff, manifest) | **Implemented and tested** |
+| ClickHouse | **DDL/code provided; runtime unverified** (no ClickHouse instance) |
+| Prefect / Airflow / dbt | **Not implemented** — conceptual/future |
+| n8n workflow | **Template only** — not executed |
+| Live LLM integration | **Not verified** — optional hook only |
 ## Data safety
 
 This repository contains **no client data, credentials, cookies, or real handles**.
