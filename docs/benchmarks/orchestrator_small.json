@@ -1,0 +1,83 @@
+{
+  "run_at": "2026-12-15T06:44:20+00:00",
+  "scale": "small",
+  "seed": 42,
+  "retries": 0,
+  "status": "PASS",
+  "steps": [
+    {
+      "step": "generate",
+      "status": "PASS",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "sec": 0.054
+        }
+      ],
+      "result": {
+        "csv_dir": "<repo-root>\\data\\synthetic\\small"
+      }
+    },
+    {
+      "step": "warehouse",
+      "status": "PASS",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "sec": 0.423
+        }
+      ],
+      "result": {
+        "db_path": "<repo-root>\\analytics.duckdb"
+      }
+    },
+    {
+      "step": "quality",
+      "status": "PASS",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "sec": 0.02
+        }
+      ],
+      "result": {
+        "total_checks": 13,
+        "passed": 13,
+        "failed": 0,
+        "status": "PASS"
+      }
+    },
+    {
+      "step": "analyse",
+      "status": "PASS",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "sec": 0.526
+        }
+      ],
+      "result": {
+        "rows_fact": 666
+      }
+    },
+    {
+      "step": "insights",
+      "status": "PASS",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "sec": 0.012
+        }
+      ],
+      "result": {
+        "schema": "maleo.daily_kpi_insight/1.0",
+        "observations": 1
+      }
+    }
+  ]
+}

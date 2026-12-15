@@ -1,0 +1,18 @@
+[
+  {
+    "scale": "xlarge",
+    "content_rows": 1000000,
+    "fact_rows": 333333,
+    "generate_sec": 12.404,
+    "warehouse_load_sec": 6.662,
+    "quality_sec": 0.219,
+    "quality": {
+      "total_checks": 13,
+      "passed": 13,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "storage_bytes": 56635392,
+    "environment": "local DuckDB, single-machine, synthetic data, Python 3.15 / Windows"
+  }
+]

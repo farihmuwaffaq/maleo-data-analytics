@@ -2,9 +2,9 @@
   "scale": "large",
   "seed": 42,
   "rows_fact": 40000,
-  "generate_sec": 3.918,
-  "warehouse_load_sec": 2.35,
-  "analysis_sec": 4.136,
+  "generate_sec": 2.76,
+  "warehouse_load_sec": 2.688,
+  "analysis_sec": 1.859,
   "quality": {
     "total_checks": 13,
     "passed": 13,
