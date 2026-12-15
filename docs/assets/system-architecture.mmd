@@ -1,0 +1,63 @@
+%% Maleo Data Analytics — conceptual system architecture (editable source)
+%% Legend: solid fill = implemented/demonstrated; dashed/amber = conceptual/proposed
+flowchart LR
+  subgraph SRC["1 · Data Sources"]
+    direction TB
+    subgraph PERF["Performance data"]
+      direction TB
+      MET["Metricool CSV export"]
+      IG["Instagram"]
+      TT["TikTok"]
+      FB["Facebook"]
+      X["X / Twitter"]
+      YT["YouTube"]
+      API["Public & competitor APIs<br/>(conceptual)"]
+    end
+    subgraph CAT["Categorical data"]
+      direction TB
+      LARK["Lark Base<br/>(conceptual)"]
+      META["Content metadata (sheets)"]
+      LABEL["Content labelling + classifier"]
+    end
+  end
+
+  subgraph WH["2 · Data Warehouse (ClickHouse Cloud)"]
+    direction TB
+    ING["Ingestion<br/>ClickHouse HTTP API · Apps Script jobs · Python client"]
+    STORE["Storage<br/>Performance data · Categorical & labelling data"]
+    PROC["Processing<br/>SQL transforms · dedupe · daily KPI aggregation<br/>reporting-ready datasets · period logic"]
+    ORCH["Orchestration<br/>Apps Script daily trigger (implemented)<br/>Prefect · Airflow · Airbyte (conceptual)"]
+  end
+
+  subgraph CONS["3 · Data Consumption"]
+    direction TB
+    OPS["Operational reporting<br/>Google Sheets (implemented) · Lark Base/Dashboard (conceptual)"]
+    BI["Business intelligence<br/>Excel workbooks (implemented) · Tableau/Looker (conceptual)"]
+    AUTO["Reporting automation<br/>Apps Script daily refresh · Metricool formatter · KPI calculator"]
+    AI["AI & workflow automation (conceptual)<br/>Daily KPI insights · n8n · AI Agent · AnyCross<br/>JSON payload · Chat Card · Lark Chat notifications"]
+  end
+
+  MET --> ING
+  IG --> ING
+  TT --> ING
+  FB --> ING
+  X --> ING
+  YT --> ING
+  API --> ING
+  LARK --> STORE
+  META --> STORE
+  LABEL --> STORE
+
+  ING --> STORE --> PROC
+  ORCH -.-> PROC
+  PROC --> OPS
+  PROC --> BI
+  PROC --> AUTO
+  PROC --> AI
+
+  classDef impl fill:#0C2A22,stroke:#22C55E,color:#D1FAE5,stroke-width:1.2px;
+  classDef concept fill:#1F1A0B,stroke:#F59E0B,color:#FDE68A,stroke-width:1.2px,stroke-dasharray:5 4;
+  classDef plain fill:#111E36,stroke:#2B3C5A,color:#E2E8F0;
+
+  class MET,IG,TT,FB,X,YT,META,LABEL,ING,STORE,PROC,AUTO impl;
+  class API,LARK,OPS,BI,AI concept;
