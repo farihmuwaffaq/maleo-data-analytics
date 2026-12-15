@@ -18,10 +18,25 @@ import sys  # noqa: E402
 
 sys.path.insert(0, str(ROOT))
 
-st.set_page_config(page_title="Maleo Analytics Dashboards", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="FM/ · Maleo Analytics Dashboards", layout="wide", initial_sidebar_state="expanded")
 
-ACCENT = "#38BDF8"
-PALETTE = ["#38BDF8", "#A78BFA", "#FBBF24", "#34D399", "#F472B6", "#FB923C"]
+# FM/ design tokens (silver-white canvas, graphite ink, emerald signal)
+st.markdown("""
+<style>
+:root { --canvas:#f2f4f3; --paper:#fbfcfb; --ink:#101714; --soft:#46514c; --muted:#6e7974;
+        --signal:#0d6b48; --signal-deep:#064832; --wash:#dcece5; --line:rgba(16,23,20,.09); }
+.stApp { background: var(--canvas); color: var(--ink); }
+h1, h2, h3 { font-family: 'Geist', 'Segoe UI', sans-serif; color: var(--ink); letter-spacing: -0.02em; }
+div[data-testid="stMetric"] { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+div[data-testid="stMetricLabel"] { color: var(--muted); font-family: 'Geist Mono', monospace; font-size: 12px; }
+section[data-testid="stSidebar"] { background: var(--paper); border-right: 1px solid var(--line); }
+.fm-kicker { font-family: 'Geist Mono', monospace; font-size: 12px; color: var(--signal); letter-spacing: .12em; text-transform: uppercase; }
+.fm-sub { color: var(--soft); margin-top: -8px; }
+</style>
+""", unsafe_allow_html=True)
+
+ACCENT = "#0d6b48"
+PALETTE = ["#0d6b48", "#285573", "#8d601c", "#46514c", "#064832", "#6e7974"]
 
 
 @st.cache_data
@@ -106,6 +121,7 @@ def apply_filters(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def page_executive(df: pd.DataFrame):
+    st.markdown('<div class="fm-kicker">FM / MALEO · EXECUTIVE OVERVIEW</div>', unsafe_allow_html=True)
     st.title("Executive Overview")
     st.caption("Synthetic social-commerce dataset · reference implementation")
     views, impr, clicks = df["views"].sum(), df["product_impressions"].sum(), df["product_clicks"].sum()
