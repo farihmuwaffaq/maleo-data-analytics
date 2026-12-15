@@ -1,0 +1,11 @@
+brand_id,brand_name,is_competitor
+B01,Brand A,False
+B02,Brand B,False
+B03,Brand C,False
+B04,Brand D,False
+B05,Brand E,False
+B06,Brand F,False
+B07,Brand G,False
+B08,Brand H,True
+B09,Brand I,True
+B10,Brand J,True
