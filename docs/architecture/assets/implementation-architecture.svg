@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="820" viewBox="0 0 1520 820" role="img" aria-labelledby="ititle idesc">
+  <title id="ititle">Actual Portfolio Implementation Architecture</title>
+  <desc id="idesc">Only components present in this repository: synthetic generator to CSV, local DuckDB medallion warehouse, quality checks, projects 07-09 analyses, rule-based insight generator, Streamlit dashboards, existing projects 01-06, and CI. All are verified by tests or executed runs.</desc>
+  <defs>
+    <style>
+      .bg{fill:#0B1220}.panel{fill:#0F1A2E;stroke:#26344F;stroke-width:1.5}
+      .h1{font:700 30px 'Segoe UI',Arial,sans-serif;fill:#F8FAFC}
+      .sub{font:400 14px 'Segoe UI',Arial,sans-serif;fill:#94A3B8}
+      .box{font:600 12.5px 'Segoe UI',Arial,sans-serif}
+      .b2{font:400 11px 'Segoe UI',Arial,sans-serif}
+      .impl{fill:#0C2A22;stroke:#22C55E;stroke-width:1.2}
+      .implt{fill:#D1FAE5}
+      .implt2{fill:#86EFAC}
+      .plain{fill:#111E36;stroke:#2B3C5A;stroke-width:1}
+      .plaint{fill:#E2E8F0}
+      .plaint2{fill:#94A3B8}
+      .flow{stroke:#22C55E;stroke-width:2.2;fill:none}
+      .flowd{stroke:#64748B;stroke-width:1.8;fill:none;stroke-dasharray:6 4}
+      .foot{font:400 11.5px 'Segoe UI',Arial,sans-serif;fill:#94A3B8}
+      .tag{font:700 11px 'Segoe UI',Arial,sans-serif;fill:#0B1220}
+    </style>
+    <marker id="ia" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22C55E"/></marker>
+    <marker id="id" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748B"/></marker>
+  </defs>
+  <rect class="bg" width="1520" height="820"/>
+  <text class="h1" x="40" y="48">Actual Portfolio Implementation Architecture</text>
+  <text class="sub" x="40" y="74">Only components present and verified in this repository · all data synthetic · green = executed by pipeline/tests</text>
+
+  <!-- Row 1 -->
+  <rect class="panel" x="40" y="104" width="330" height="168" rx="12"/>
+  <text class="box implt" x="58" y="134">GENERATOR</text>
+  <rect class="impl" x="56" y="148" width="298" height="44" rx="6"/>
+  <text class="box implt" x="68" y="168">src/synthetic/generator.py</text>
+  <text class="b2 implt2" x="68" y="184">seed=42 · small/medium/large</text>
+  <rect class="impl" x="56" y="204" width="298" height="44" rx="6"/>
+  <text class="box implt" x="68" y="224">data/synthetic/*/*.csv</text>
+  <text class="b2 implt2" x="68" y="240">10 tables · fictional entities</text>
+
+  <rect class="panel" x="394" y="104" width="330" height="168" rx="12"/>
+  <text class="box implt" x="412" y="134">PIPELINE</text>
+  <rect class="impl" x="410" y="148" width="298" height="44" rx="6"/>
+  <text class="box implt" x="422" y="168">pipelines/run_pipeline.py</text>
+  <text class="b2 implt2" x="422" y="184">generate → load → validate → analyze</text>
+  <rect class="impl" x="410" y="204" width="298" height="44" rx="6"/>
+  <text class="box implt" x="422" y="224">.github/workflows/ci.yml</text>
+  <text class="b2 implt2" x="422" y="240">tests · docs · secret scan · smoke</text>
+
+  <rect class="panel" x="748" y="104" width="340" height="168" rx="12"/>
+  <text class="box implt" x="766" y="134">LOCAL WAREHOUSE (DuckDB)</text>
+  <rect class="impl" x="764" y="148" width="308" height="30" rx="6"/><text class="box implt" x="776" y="168">bronze.* — raw CSV</text>
+  <rect class="impl" x="764" y="184" width="308" height="30" rx="6"/><text class="box implt" x="776" y="204">silver.* — dedupe + typing</text>
+  <rect class="impl" x="764" y="220" width="308" height="30" rx="6"/><text class="box implt" x="776" y="240">gold.* — 4 business marts</text>
+
+  <rect class="panel" x="1112" y="104" width="368" height="168" rx="12"/>
+  <text class="box implt" x="1130" y="134">DATA QUALITY</text>
+  <rect class="impl" x="1128" y="148" width="336" height="44" rx="6"/>
+  <text class="box implt" x="1140" y="168">src/validation/quality.py</text>
+  <text class="b2 implt2" x="1140" y="184">13 checks · PASS/FAIL report</text>
+  <rect class="plain" x="1128" y="204" width="336" height="44" rx="6"/>
+  <text class="box plaint" x="1140" y="224">ClickHouse reference DDL</text>
+  <text class="b2 plaint2" x="1140" y="240">sql/ddl/clickhouse_schema.sql (not executed here)</text>
+
+  <!-- Row 2 -->
+  <rect class="panel" x="40" y="300" width="470" height="230" rx="12"/>
+  <text class="box implt" x="58" y="330">PROJECTS 07-09 (new)</text>
+  <rect class="impl" x="56" y="344" width="438" height="44" rx="6"/>
+  <text class="box implt" x="68" y="364">07 · E-commerce &amp; Social Commerce Analytics</text>
+  <text class="b2 implt2" x="68" y="380">GMV · revenue · CTR · GPM · refunds · AOV · commission</text>
+  <rect class="impl" x="56" y="396" width="438" height="44" rx="6"/>
+  <text class="box implt" x="68" y="416">08 · Creative &amp; Content Intelligence</text>
+  <text class="b2 implt2" x="68" y="432">pillar · template · tonality · duration · correlation · bootstrap CI</text>
+  <rect class="impl" x="56" y="448" width="438" height="44" rx="6"/>
+  <text class="box implt" x="68" y="468">09 · Marketing Funnel &amp; Conversion Analytics</text>
+  <text class="b2 implt2" x="68" y="484">aggregate funnel proxy · segments · bottlenecks</text>
+  <text class="b2 implt2" x="56" y="516">Shared: src/metrics/kpi.py · src/transformation/analytics.py</text>
+
+  <rect class="panel" x="534" y="300" width="390" height="230" rx="12"/>
+  <text class="box implt" x="552" y="330">CONSUMPTION</text>
+  <rect class="impl" x="550" y="344" width="358" height="44" rx="6"/>
+  <text class="box implt" x="562" y="364">dashboards/app.py (Streamlit)</text>
+  <text class="b2 implt2" x="562" y="380">5 pages · filters · Plotly charts</text>
+  <rect class="impl" x="550" y="396" width="358" height="44" rx="6"/>
+  <text class="box implt" x="562" y="416">projects/*/outputs/*.csv · *.json</text>
+  <text class="b2 implt2" x="562" y="432">analysis exports from pipeline</text>
+  <rect class="impl" x="550" y="448" width="358" height="44" rx="6"/>
+  <text class="box implt" x="562" y="468">dashboards/screenshots/*.png</text>
+  <text class="b2 implt2" x="562" y="484">rendered from running app</text>
+
+  <rect class="panel" x="948" y="300" width="532" height="230" rx="12"/>
+  <text class="box implt" x="966" y="330">INSIGHTS &amp; EXISTING PORTFOLIO</text>
+  <rect class="impl" x="964" y="344" width="500" height="44" rx="6"/>
+  <text class="box implt" x="976" y="364">automation/insights/generate_insights.py</text>
+  <text class="b2 implt2" x="976" y="380">rule-based daily insight · anomaly z-score · JSON payload · optional LLM hook</text>
+  <rect class="plain" x="964" y="396" width="500" height="44" rx="6"/>
+  <text class="box plaint" x="976" y="416">Projects 01-06 (unchanged, retained)</text>
+  <text class="b2 plaint2" x="976" y="432">Apps Script + SQL templates · scrapers · listening · competitor SQL · reporting · KOL</text>
+  <rect class="plain" x="964" y="448" width="500" height="44" rx="6"/>
+  <text class="box plaint" x="976" y="468">tests/test_helpers.py · tests/run_notebooks.py · tests/validate_docs.py</text>
+  <text class="b2 plaint2" x="976" y="484">9 legacy tests + 16 new tests · 9 demo notebooks · docs validation</text>
+
+  <!-- Arrows -->
+  <path class="flow" d="M 370 220 H 390" marker-end="url(#ia)"/>
+  <path class="flow" d="M 724 220 H 744" marker-end="url(#ia)"/>
+  <path class="flow" d="M 1088 220 H 1108" marker-end="url(#ia)"/>
+  <path class="flow" d="M 230 272 V 288 H 275 V 296" marker-end="url(#ia)"/>
+  <path class="flowd" d="M 568 272 V 286 H 729 V 296" marker-end="url(#id)"/>
+  <path class="flowd" d="M 729 530 V 552" marker-end="url(#id)"/>
+  <path class="flowd" d="M 1214 530 V 548" marker-end="url(#id)"/>
+
+  <!-- Bottom note -->
+  <rect class="panel" x="40" y="562" width="1440" height="196" rx="12"/>
+  <text class="box implt" x="58" y="592">WHAT IS NOT IN THIS DIAGRAM (conceptual only)</text>
+  <text class="b2 plaint" x="58" y="620">Lark Base · Lark Dashboard · Tableau · Looker · Prefect · Astronomer / Airflow · Airbyte · n8n · AnyCross · Chat Card delivery · live LLM insights</text>
+  <text class="b2 plaint" x="58" y="644">These appear only in docs/architecture/conceptual-architecture.md and docs/07-system-architecture.md as proposed integrations. No code or credentials exist for them.</text>
+  <text class="b2 plaint" x="58" y="674">Not executed here: ClickHouse instance (Docker unavailable in the authoring environment); DDL is provided as reference only.</text>
+  <text class="b2 plaint" x="58" y="698">Live scraping connectors (project 02) require local cookies and are unverified; demo notebooks run offline on synthetic data.</text>
+  <text class="b2 plaint" x="58" y="728">Publication note: reference spreadsheet and internal architecture screenshot were used read-only and are not published.</text>
+
+  <text class="foot" x="40" y="790">Evidence: pipelines/run_pipeline.py output, pytest results, tests/validate_docs.py, docs/benchmarks/pipeline_*.json</text>
+</svg>

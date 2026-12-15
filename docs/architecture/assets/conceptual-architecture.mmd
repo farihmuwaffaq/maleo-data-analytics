@@ -1,0 +1,94 @@
+%% Conceptual enterprise analytics architecture (editable source)
+flowchart LR
+  subgraph L1["1 Data Sources"]
+    SP["Social platforms<br/>(synthetic implemented)"]
+    SC["Social commerce<br/>(synthetic implemented)"]
+    AG["Aggregator / public API<br/>(conceptual)"]
+    CP["Competitor data<br/>(conceptual)"]
+    EC["E-commerce data<br/>(conceptual)"]
+    CM["Content metadata<br/>(synthetic implemented)"]
+    CA["Creative attributes<br/>(synthetic implemented)"]
+    CD["Content management DB<br/>(conceptual)"]
+  end
+  subgraph L2["2 Ingestion"]
+    PY["Python"]
+    CSV["CSV / JSON"]
+    REST["REST API<br/>(conceptual)"]
+    SCR["Web scraping<br/>(template)"]
+    DBC["DB connector<br/>(conceptual)"]
+    BATCH["Batch processing · retries"]
+  end
+  subgraph L3["3 Orchestration"]
+    PIPE["pipelines/run_pipeline.py"]
+    CI["GitHub Actions CI"]
+    APPS["Apps Script trigger (proj 01)"]
+    PREF["Prefect (conceptual)"]
+    AIR["Airflow / Astronomer (conceptual)"]
+    AIRB["Airbyte (conceptual)"]
+    N8N["n8n (conceptual)"]
+  end
+  subgraph L4["4 Data Warehouse — Medallion"]
+    BR["Bronze: raw CSV"]
+    SI["Silver: dedupe + typing"]
+    GO["Gold: 4 marts"]
+  end
+  subgraph L5["5 Transformation"]
+    T1["SQL + Python transforms"]
+    T2["KPI calculation · ratio of sums"]
+    T3["Daily / weekly / monthly aggregation"]
+  end
+  subgraph L6["6 Data Quality"]
+    Q1["13 automated checks"]
+    Q2["Invariants: clicks ≤ impressions, orders ≤ clicks, refunds ≤ GMV"]
+    Q3["DQ report JSON"]
+  end
+  subgraph L7["7 Consumption"]
+    ST["Streamlit dashboards (5)"]
+    XL["Excel / Google Sheets"]
+    NB["Analytical notebooks"]
+    TB["Tableau / Looker / Lark Dashboard (conceptual)"]
+  end
+  subgraph L8["8 AI & Workflow Automation"]
+    AI1["Rule-based daily insights"]
+    AI2["Anomaly z-score · JSON payload"]
+    AI3["LLM rewrite hook (optional)"]
+    AI4["n8n · Chat Card delivery (conceptual)"]
+  end
+
+  SP --> PY
+  SC --> PY
+  CM --> CSV
+  CA --> CSV
+  AG -.-> REST
+  CP -.-> SCR
+  EC -.-> DBC
+  PY --> BATCH
+  CSV --> BATCH
+  REST --> BATCH
+  SCR --> BATCH
+  DBC --> BATCH
+  BATCH --> PIPE
+  CI --> PIPE
+  APPS --> PIPE
+  PREF -.-> PIPE
+  AIR -.-> PIPE
+  AIRB -.-> PIPE
+  N8N -.-> PIPE
+  PIPE --> BR --> SI --> GO
+  GO --> T1 --> T2 --> T3
+  T2 --> Q1
+  T3 --> Q1
+  Q1 --> Q2 --> Q3
+  Q3 --> ST
+  Q3 --> XL
+  Q3 --> NB
+  Q3 -.-> TB
+  Q3 --> AI1
+  AI1 --> AI2
+  AI2 -.-> AI3
+  AI2 -.-> AI4
+
+  classDef impl fill:#0C2A22,stroke:#22C55E,color:#D1FAE5,stroke-width:1.2px;
+  classDef concept fill:#1F1A0B,stroke:#F59E0B,color:#FDE68A,stroke-width:1.2px,stroke-dasharray:5 4;
+  class SP,SC,CM,CA,PY,CSV,BATCH,PIPE,CI,APPS,BR,SI,GO,T1,T2,T3,Q1,Q2,Q3,ST,XL,NB,AI1,AI2 impl;
+  class AG,CP,EC,CD,REST,SCR,DBC,PREF,AIR,AIRB,N8N,TB,AI3,AI4 concept;

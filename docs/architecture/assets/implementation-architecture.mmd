@@ -1,0 +1,43 @@
+%% Actual portfolio implementation architecture (editable source)
+flowchart LR
+  GEN["src/synthetic/generator.py<br/>seed=42 · small/medium/large"]
+  CSV["data/synthetic/*/*.csv"]
+  PIPE["pipelines/run_pipeline.py"]
+  CI["GitHub Actions CI"]
+  subgraph WH["Local warehouse (DuckDB)"]
+    BR["bronze.*"]
+    SI["silver.*"]
+    GO["gold.* (4 marts)"]
+  end
+  DQ["src/validation/quality.py<br/>13 checks"]
+  CH["ClickHouse reference DDL<br/>(not executed)"]
+  P07["07 E-commerce analytics"]
+  P08["08 Creative intelligence"]
+  P09["09 Funnel analytics"]
+  DASH["dashboards/app.py<br/>5 Streamlit pages"]
+  OUT["projects/*/outputs/*.csv, *.json"]
+  SHOT["dashboards/screenshots/*.png"]
+  AI["automation/insights/generate_insights.py"]
+  OLD["Projects 01-06 (unchanged)"]
+  TESTS["tests/ (25 tests) · validate_docs.py"]
+
+  GEN --> CSV --> PIPE
+  CI --> PIPE
+  PIPE --> BR --> SI --> GO
+  PIPE --> DQ
+  CH -.-> GO
+  GO --> P07
+  GO --> P08
+  GO --> P09
+  P07 --> OUT
+  P08 --> OUT
+  P09 --> OUT
+  OUT --> DASH --> SHOT
+  OUT --> AI
+  PIPE --> AI
+  OLD --> TESTS
+
+  classDef impl fill:#0C2A22,stroke:#22C55E,color:#D1FAE5,stroke-width:1.2px;
+  classDef plain fill:#111E36,stroke:#2B3C5A,color:#E2E8F0;
+  class GEN,CSV,PIPE,CI,BR,SI,GO,DQ,P07,P08,P09,DASH,OUT,SHOT,AI impl;
+  class CH,OLD,TESTS plain;

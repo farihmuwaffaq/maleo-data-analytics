@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="940" viewBox="0 0 1520 940" role="img" aria-labelledby="ctitle cdesc">
+  <title id="ctitle">Conceptual Enterprise Analytics Architecture</title>
+  <desc id="cdesc">Eight-layer reference architecture: data sources, ingestion, orchestration, data warehouse, transformation, data quality, data consumption, and AI automation. Conceptual components are dashed amber; implemented equivalents are solid green.</desc>
+  <defs>
+    <style>
+      .bg{fill:#0B1220}.panel{fill:#0F1A2E;stroke:#26344F;stroke-width:1.5}
+      .h1{font:700 30px 'Segoe UI',Arial,sans-serif;fill:#F8FAFC}
+      .sub{font:400 14px 'Segoe UI',Arial,sans-serif;fill:#94A3B8}
+      .pt{font:700 14px 'Segoe UI',Arial,sans-serif;fill:#F8FAFC;letter-spacing:.8px}
+      .ps{font:400 11.5px 'Segoe UI',Arial,sans-serif;fill:#94A3B8}
+      .box{font:600 12px 'Segoe UI',Arial,sans-serif}
+      .impl{fill:#0C2A22;stroke:#22C55E;stroke-width:1.1}
+      .implt{fill:#D1FAE5}
+      .conc{fill:#1F1A0B;stroke:#F59E0B;stroke-width:1.1;stroke-dasharray:5 4}
+      .conct{fill:#FDE68A}
+      .plain{fill:#111E36;stroke:#2B3C5A;stroke-width:1}
+      .plaint{fill:#E2E8F0}
+      .flow{stroke:#64748B;stroke-width:2.2;fill:none}
+      .legend{font:500 12px 'Segoe UI',Arial,sans-serif;fill:#CBD5E1}
+      .foot{font:400 11.5px 'Segoe UI',Arial,sans-serif;fill:#94A3B8}
+      .accent{fill:#38BDF8}
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748B"/></marker>
+  </defs>
+  <rect class="bg" width="1520" height="940"/>
+  <text class="h1" x="40" y="48">Conceptual Enterprise Analytics Architecture</text>
+  <text class="sub" x="40" y="74">Generic reference · solid green = implemented equivalent in this repo · dashed amber = conceptual integration</text>
+  <rect x="1116" y="28" width="364" height="52" rx="8" fill="#0F1A2E" stroke="#26344F"/>
+  <circle cx="1134" cy="44" r="5" fill="#22C55E"/><text class="legend" x="1148" y="48">Implemented / demonstrated here</text>
+  <circle cx="1134" cy="66" r="5" fill="#F59E0B"/><text class="legend" x="1148" y="70">Conceptual / proposed</text>
+
+  <!-- Row 1: sources + ingestion -->
+  <rect class="panel" x="40" y="100" width="340" height="230" rx="12"/>
+  <rect x="40" y="100" width="340" height="5" rx="2.5" class="accent"/>
+  <text class="pt" x="58" y="132">1 · DATA SOURCES</text>
+  <rect class="impl" x="56" y="146" width="150" height="28" rx="5"/><text class="box implt" x="66" y="165">Social platforms</text>
+  <rect class="impl" x="214" y="146" width="150" height="28" rx="5"/><text class="box implt" x="224" y="165">Social commerce</text>
+  <rect class="conc" x="56" y="182" width="150" height="28" rx="5"/><text class="box conct" x="66" y="201">Aggregator API</text>
+  <rect class="conc" x="214" y="182" width="150" height="28" rx="5"/><text class="box conct" x="224" y="201">Competitor data</text>
+  <rect class="conc" x="56" y="218" width="150" height="28" rx="5"/><text class="box conct" x="66" y="237">E-commerce data</text>
+  <rect class="impl" x="214" y="218" width="150" height="28" rx="5"/><text class="box implt" x="224" y="237">Content metadata</text>
+  <rect class="impl" x="56" y="254" width="150" height="28" rx="5"/><text class="box implt" x="66" y="273">Creative attributes</text>
+  <rect class="conc" x="214" y="254" width="150" height="28" rx="5"/><text class="box conct" x="224" y="273">Content DB</text>
+  <rect class="impl" x="56" y="290" width="308" height="28" rx="5"/><text class="box implt" x="66" y="309">Synthetic generator (fictional brands, creators, products)</text>
+
+  <rect class="panel" x="404" y="100" width="340" height="230" rx="12"/>
+  <rect x="404" y="100" width="340" height="5" rx="2.5" class="accent"/>
+  <text class="pt" x="422" y="132">2 · DATA INGESTION</text>
+  <rect class="impl" x="420" y="146" width="150" height="28" rx="5"/><text class="box implt" x="430" y="165">Python</text>
+  <rect class="conc" x="578" y="146" width="150" height="28" rx="5"/><text class="box conct" x="588" y="165">REST API</text>
+  <rect class="impl" x="420" y="182" width="150" height="28" rx="5"/><text class="box implt" x="430" y="201">CSV / JSON</text>
+  <rect class="conc" x="578" y="182" width="150" height="28" rx="5"/><text class="box conct" x="588" y="201">Spreadsheet connector</text>
+  <rect class="conc" x="420" y="218" width="150" height="28" rx="5"/><text class="box conct" x="430" y="237">Web scraping</text>
+  <rect class="conc" x="578" y="218" width="150" height="28" rx="5"/><text class="box conct" x="588" y="237">DB connector</text>
+  <rect class="conc" x="420" y="254" width="150" height="28" rx="5"/><text class="box conct" x="430" y="273">Incremental extract</text>
+  <rect class="impl" x="578" y="254" width="150" height="28" rx="5"/><text class="box implt" x="588" y="273">Batch processing</text>
+  <rect class="impl" x="420" y="290" width="308" height="28" rx="5"/><text class="box implt" x="430" y="309">Scheduled local pipeline · retry-safe idempotent loads</text>
+
+  <rect class="panel" x="768" y="100" width="712" height="230" rx="12"/>
+  <rect x="768" y="100" width="712" height="5" rx="2.5" class="accent"/>
+  <text class="pt" x="786" y="132">3 · DATA ORCHESTRATION</text>
+  <rect class="impl" x="786" y="146" width="210" height="30" rx="5"/><text class="box implt" x="798" y="166">pipelines/run_pipeline.py</text>
+  <rect class="impl" x="1010" y="146" width="210" height="30" rx="5"/><text class="box implt" x="1022" y="166">GitHub Actions CI</text>
+  <rect class="impl" x="1234" y="146" width="228" height="30" rx="5"/><text class="box implt" x="1246" y="166">Apps Script trigger (proj 01)</text>
+  <rect class="conc" x="786" y="186" width="210" height="30" rx="5"/><text class="box conct" x="798" y="206">Prefect</text>
+  <rect class="conc" x="1010" y="186" width="210" height="30" rx="5"/><text class="box conct" x="1022" y="206">Airflow / Astronomer</text>
+  <rect class="conc" x="1234" y="186" width="228" height="30" rx="5"/><text class="box conct" x="1246" y="206">Airbyte</text>
+  <rect class="conc" x="786" y="226" width="210" height="30" rx="5"/><text class="box conct" x="798" y="246">n8n</text>
+  <rect class="conc" x="1010" y="226" width="210" height="30" rx="5"/><text class="box conct" x="1022" y="246">Cron (external)</text>
+  <text class="ps" x="786" y="286">One runnable orchestrator is implemented; external orchestrators are documented alternatives.</text>
+  <text class="ps" x="786" y="304">No orchestration tool is added for stack breadth alone.</text>
+
+  <!-- Row 2: warehouse + transformation -->
+  <rect class="panel" x="40" y="360" width="440" height="250" rx="12"/>
+  <rect x="40" y="360" width="440" height="5" rx="2.5" fill="#A78BFA"/>
+  <text class="pt" x="58" y="392">4 · DATA WAREHOUSE (MEDALLION)</text>
+  <rect class="impl" x="56" y="408" width="408" height="48" rx="6"/><text class="box implt" x="70" y="428">BRONZE — raw CSV ingestion (typed as strings)</text><text class="ps" x="70" y="446">bronze.fact_content_performance · dim_content · fact_ad_spend</text>
+  <rect class="impl" x="56" y="464" width="408" height="48" rx="6"/><text class="box implt" x="70" y="484">SILVER — deduplicated, typed, non-negative guards</text><text class="ps" x="70" y="502">silver.fact_content_performance · dim_content · fact_ad_spend</text>
+  <rect class="impl" x="56" y="520" width="408" height="48" rx="6"/><text class="box implt" x="70" y="540">GOLD — business-ready marts</text><text class="ps" x="70" y="558">mart_daily · mart_product · mart_creative · mart_executive</text>
+  <text class="ps" x="56" y="592">Local runnable engine: DuckDB. Reference DDL: ClickHouse (sql/ddl/).</text>
+  <text class="ps" x="56" y="606">Star schema, explicit grain, ratio-of-sums metrics.</text>
+
+  <rect class="panel" x="504" y="360" width="440" height="250" rx="12"/>
+  <rect x="504" y="360" width="440" height="5" rx="2.5" fill="#A78BFA"/>
+  <text class="pt" x="522" y="392">5 · DATA TRANSFORMATION</text>
+  <rect class="impl" x="520" y="408" width="196" height="28" rx="5"/><text class="box implt" x="530" y="427">SQL transforms</text>
+  <rect class="impl" x="730" y="408" width="196" height="28" rx="5"/><text class="box implt" x="740" y="427">Python transforms</text>
+  <rect class="impl" x="520" y="444" width="196" height="28" rx="5"/><text class="box implt" x="530" y="463">Cleaning &amp; standardise</text>
+  <rect class="impl" x="730" y="444" width="196" height="28" rx="5"/><text class="box implt" x="740" y="463">Deduplication</text>
+  <rect class="impl" x="520" y="480" width="196" height="28" rx="5"/><text class="box implt" x="530" y="499">Enrichment (joins)</text>
+  <rect class="impl" x="730" y="480" width="196" height="28" rx="5"/><text class="box implt" x="740" y="499">KPI calculation</text>
+  <rect class="impl" x="520" y="516" width="196" height="28" rx="5"/><text class="box implt" x="530" y="535">Daily aggregation</text>
+  <rect class="impl" x="730" y="516" width="196" height="28" rx="5"/><text class="box implt" x="740" y="535">Weekly / monthly rollup</text>
+  <text class="ps" x="520" y="574">All ratios use summed numerator / summed denominator.</text>
+  <text class="ps" x="520" y="590">Content-level facts are never joined to daily aggregates without grouping.</text>
+
+  <rect class="panel" x="968" y="360" width="512" height="250" rx="12"/>
+  <rect x="968" y="360" width="512" height="5" rx="2.5" fill="#A78BFA"/>
+  <text class="pt" x="986" y="392">6 · DATA QUALITY</text>
+  <rect class="impl" x="986" y="408" width="232" height="28" rx="5"/><text class="box implt" x="996" y="427">Schema / type checks</text>
+  <rect class="impl" x="1232" y="408" width="232" height="28" rx="5"/><text class="box implt" x="1242" y="427">Null &amp; duplicate checks</text>
+  <rect class="impl" x="986" y="444" width="232" height="28" rx="5"/><text class="box implt" x="996" y="463">Referential integrity</text>
+  <rect class="impl" x="1232" y="444" width="232" height="28" rx="5"/><text class="box implt" x="1242" y="463">Metric invariants</text>
+  <rect class="impl" x="986" y="480" width="232" height="28" rx="5"/><text class="box implt" x="996" y="499">13 automated checks</text>
+  <rect class="impl" x="1232" y="480" width="232" height="28" rx="5"/><text class="box implt" x="1242" y="499">DQ report JSON</text>
+  <rect class="conc" x="986" y="516" width="232" height="28" rx="5"/><text class="box conct" x="996" y="535">Freshness alerting</text>
+  <rect class="conc" x="1232" y="516" width="232" height="28" rx="5"/><text class="box conct" x="1242" y="535">Central log store</text>
+  <text class="ps" x="986" y="574">Checks fail the pipeline on violations (clicks ≤ impressions, orders ≤ clicks,</text>
+  <text class="ps" x="986" y="590">buyers ≤ orders, refunds ≤ GMV, completed ≤ views, orphan keys, duplicates).</text>
+
+  <!-- Row 3: consumption + AI -->
+  <rect class="panel" x="40" y="640" width="712" height="232" rx="12"/>
+  <rect x="40" y="640" width="712" height="5" rx="2.5" fill="#FBBF24"/>
+  <text class="pt" x="58" y="672">7 · DATA CONSUMPTION</text>
+  <rect class="impl" x="56" y="688" width="212" height="30" rx="5"/><text class="box implt" x="68" y="708">Streamlit dashboards (5)</text>
+  <rect class="impl" x="282" y="688" width="212" height="30" rx="5"/><text class="box implt" x="294" y="708">Excel / Google Sheets</text>
+  <rect class="impl" x="508" y="688" width="228" height="30" rx="5"/><text class="box implt" x="520" y="708">Analytical notebooks</text>
+  <rect class="impl" x="56" y="728" width="212" height="30" rx="5"/><text class="box implt" x="68" y="748">Executive reports</text>
+  <rect class="impl" x="282" y="728" width="212" height="30" rx="5"/><text class="box implt" x="294" y="748">Automated reports</text>
+  <rect class="conc" x="508" y="728" width="228" height="30" rx="5"/><text class="box conct" x="520" y="748">Tableau</text>
+  <rect class="conc" x="56" y="768" width="212" height="30" rx="5"/><text class="box conct" x="68" y="788">Looker Studio</text>
+  <rect class="conc" x="282" y="768" width="212" height="30" rx="5"/><text class="box conct" x="294" y="788">Looker</text>
+  <rect class="conc" x="508" y="768" width="228" height="30" rx="5"/><text class="box conct" x="520" y="788">Lark Dashboard</text>
+  <text class="ps" x="56" y="826">Dashboards read the local warehouse; screenshots in dashboards/screenshots/ are rendered from the running app.</text>
+  <text class="ps" x="56" y="844">BI tools listed as conceptual are not connected.</text>
+
+  <rect class="panel" x="776" y="640" width="704" height="232" rx="12"/>
+  <rect x="776" y="640" width="704" height="5" rx="2.5" fill="#FBBF24"/>
+  <text class="pt" x="794" y="672">8 · AI &amp; WORKFLOW AUTOMATION</text>
+  <rect class="impl" x="794" y="688" width="214" height="30" rx="5"/><text class="box implt" x="806" y="708">Daily KPI aggregation</text>
+  <rect class="impl" x="1022" y="688" width="214" height="30" rx="5"/><text class="box implt" x="1034" y="708">Rule-based insights</text>
+  <rect class="impl" x="1250" y="688" width="212" height="30" rx="5"/><text class="box implt" x="1262" y="708">JSON payload schema</text>
+  <rect class="impl" x="794" y="728" width="214" height="30" rx="5"/><text class="box implt" x="806" y="748">Anomaly z-score</text>
+  <rect class="impl" x="1022" y="728" width="214" height="30" rx="5"/><text class="box implt" x="1034" y="748">Recommendations</text>
+  <rect class="conc" x="1250" y="728" width="212" height="30" rx="5"/><text class="box conct" x="1262" y="748">n8n workflow</text>
+  <rect class="conc" x="794" y="768" width="214" height="30" rx="5"/><text class="box conct" x="806" y="788">AI agent</text>
+  <rect class="conc" x="1022" y="768" width="214" height="30" rx="5"/><text class="box conct" x="1034" y="788">LLM rewrite (optional hook)</text>
+  <rect class="conc" x="1250" y="768" width="212" height="30" rx="5"/><text class="box conct" x="1262" y="788">Chat card / notification</text>
+  <text class="ps" x="794" y="826">Metrics always come from the analytical pipeline; LLM only rewrites text when a key is configured.</text>
+  <text class="ps" x="794" y="844">Rule-based fallback works offline; chat delivery connectors are not claimed as implemented.</text>
+
+  <text class="foot" x="40" y="908">Generic independently designed reference. No client names, credentials, internal endpoints, or real performance data. All runnable data is synthetic.</text>
+</svg>
