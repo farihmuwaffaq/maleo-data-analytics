@@ -7,7 +7,13 @@ ipykernel>=6.29
 pytest>=8.0
 pyyaml>=6.0
 
+# Advanced analytics layer (projects 07-09, local warehouse, dashboards)
+duckdb>=1.0
+streamlit>=1.40
+plotly>=5.24
+requests>=2.32
+matplotlib>=3.8
+
 # Optional — only needed for live scraping notebooks (not required for demo mode)
 # yt-dlp>=2025.1.1
 # instaloader>=4.14
-# requests>=2.32

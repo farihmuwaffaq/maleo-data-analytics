@@ -1,0 +1,667 @@
+content_id,brand_id,platform_id,creator_id,product_id,campaign_id,publish_date,publish_hour,content_pillar,content_type,content_objective,content_category,is_paid,yellow_cart,gmv_max_status,funnel_stage,thumbnail_title,supers_category,template,caption_tonality,footage_category,creative_frames,supers_per_frame,video_duration_sec,scenario
+V000001,B07,1,CR097,P053,CMP06,2025-11-25,14,UGC,video,Consideration,Homepage,True,True,Delivering,Conversion,Title 00,None,POV,Urgent,Close-up,9,0.3,15,normal
+V000002,B08,1,CR039,P065,CMP01,2025-01-02,11,Review,video,Retention,Homepage,False,False,Delivering,Conversion,Title 01,Benefit,Talking Head,Humorous,Lifestyle,10,0.9,57,seasonal_uplift
+V000003,B08,1,CR087,P074,CMP06,2025-12-15,19,UGC,video,Awareness,Live,False,False,Authorization needed,Awareness,Title 02,CTA,POV,Urgent,Product-only,4,0.7,12,high_engagement_low_sales
+V000004,B02,2,CR022,P070,CMP06,2025-09-24,21,Promo,video,Awareness,Stitching,True,True,Delivering,Conversion,Title 03,None,Before-After,Urgent,Product-only,9,0.9,10,normal
+V000005,B09,2,CR079,P014,CMP02,2025-12-27,13,Behind the Scenes,video,Awareness,Homepage,False,True,Delivering,Consideration,Title 04,Benefit,Sketch,Emotional,Close-up,11,0.9,20,high_engagement_low_sales
+V000006,B06,2,CR057,P099,CMP07,2025-12-13,15,Review,reel,Consideration,Dark Post,True,False,Authorization needed,Consideration,Title 05,CTA,Testimonial,Informative,Close-up,5,0.3,118,normal
+V000007,B04,3,CR076,P017,CMP05,2025-04-25,16,Tutorial,video,Consideration,Live,False,True,Authorization needed,Conversion,Title 06,CTA,Demo,Aspirational,Wide,3,2.0,113,strong_product_low_distribution
+V000008,B06,2,CR076,P042,CMP04,2025-10-04,12,Promo,video,Conversion,Upload,False,True,Delivering,Consideration,Title 07,Benefit,Before-After,Emotional,Close-up,6,0.0,22,normal
+V000009,B10,3,CR054,P066,CMP06,2025-03-18,4,Education,reel,Awareness,Dark Post,True,True,Authorization needed,Awareness,Title 08,Social Proof,POV,Informative,Face-led,5,0.0,19,high_views_low_clicks
+V000010,B09,1,CR026,P041,CMP05,2025-06-22,10,Review,video,Awareness,Dark Post,False,True,Authorization needed,Awareness,Title 09,CTA,Testimonial,Calm,Hands-only,11,0.7,10,normal
+V000011,B09,1,CR053,P025,CMP05,2025-03-29,5,UGC,video,Consideration,Homepage,False,False,Not enrolled,Awareness,Title 10,None,Demo,Emotional,Product-only,7,1.2,32,normal
+V000012,B05,2,CR083,P093,CMP03,2025-06-27,11,Promo,video,Retention,Upload,False,True,Delivering,Conversion,Title 11,Price,Unboxing,Urgent,Close-up,8,0.4,34,normal
+V000013,B08,3,CR098,P008,CMP08,2025-11-15,14,UGC,video,Awareness,Homepage,False,True,Delivering,Consideration,Title 12,Social Proof,Before-After,Urgent,Product-only,11,1.1,52,strong_product_low_distribution
+V000014,B04,1,CR093,P025,CMP08,2025-06-09,5,Behind the Scenes,video,Awareness,Dark Post,False,False,Not enrolled,Awareness,Title 13,None,Unboxing,Emotional,Lifestyle,10,1.4,57,normal
+V000015,B07,1,CR019,P100,CMP02,2025-02-03,5,Tutorial,video,Awareness,Dark Post,False,True,Authorization needed,Awareness,Title 14,None,Before-After,Humorous,Close-up,9,0.2,26,normal
+V000016,B07,2,CR060,P073,CMP06,2025-04-29,19,Tutorial,video,Consideration,Upload,False,False,Delivering,Conversion,Title 15,Price,Talking Head,Informative,Face-led,11,2.0,44,high_gmv_high_refund
+V000017,B03,1,CR011,P009,CMP01,2025-10-15,9,Education,photo,Awareness,Upload,False,True,Not enrolled,Awareness,Title 16,Social Proof,Testimonial,Aspirational,Face-led,9,0.7,18,normal
+V000018,B03,1,CR067,P076,CMP03,2025-07-10,4,Product Showcase,photo,Awareness,Upload,True,False,Delivering,Consideration,Title 17,CTA,Sketch,Urgent,Close-up,5,1.3,44,normal
+V000019,B01,3,CR100,P097,CMP08,2025-07-24,17,UGC,video,Consideration,Dark Post,True,False,Not enrolled,Consideration,Title 18,None,Unboxing,Emotional,Wide,9,0.2,21,normal
+V000020,B02,2,CR006,P010,CMP02,2025-06-07,17,Product Showcase,video,Awareness,Dark Post,False,True,Not enrolled,Awareness,Title 19,Price,Talking Head,Informative,Product-only,5,1.4,41,underperforming_creative
+V000021,B05,1,CR066,P042,CMP04,2025-04-17,19,Tutorial,video,Consideration,Dark Post,True,True,Not enrolled,Awareness,Title 20,Social Proof,Talking Head,Calm,Lifestyle,5,1.7,39,normal
+V000022,B05,3,CR095,P047,CMP02,2025-08-07,18,Review,short,Awareness,Homepage,True,True,Not enrolled,Awareness,Title 21,Price,Unboxing,Aspirational,Hands-only,8,0.2,31,normal
+V000023,B02,1,CR085,P014,CMP06,2025-08-20,23,UGC,short,Retention,Upload,True,True,Delivering,Awareness,Title 22,Benefit,Sketch,Calm,Close-up,5,0.3,52,normal
+V000024,B05,3,CR040,P021,CMP04,2025-11-24,13,Tutorial,video,Consideration,Stitching,False,False,Not enrolled,Consideration,Title 23,Benefit,Demo,Urgent,Wide,3,0.6,10,normal
+V000025,B07,1,CR011,P018,CMP05,2025-08-14,6,Education,video,Awareness,Stitching,True,True,Delivering,Conversion,Title 24,CTA,POV,Emotional,Lifestyle,11,0.0,14,normal
+V000026,B03,2,CR093,P019,CMP08,2025-12-30,20,Behind the Scenes,video,Awareness,Live,False,True,Authorization needed,Awareness,Title 25,CTA,Before-After,Aspirational,Face-led,8,2.0,25,normal
+V000027,B04,1,CR093,P041,CMP05,2025-10-29,6,Product Showcase,live_clip,Consideration,Homepage,False,True,Authorization needed,Consideration,Title 26,Social Proof,Talking Head,Aspirational,Hands-only,9,1.2,11,normal
+V000028,B04,1,CR058,P047,CMP06,2025-01-29,6,Promo,live_clip,Conversion,Live,False,True,Delivering,Awareness,Title 27,None,Unboxing,Emotional,Close-up,10,1.2,23,normal
+V000029,B06,3,CR098,P024,CMP01,2025-05-24,19,Product Showcase,video,Awareness,Upload,False,False,Delivering,Awareness,Title 28,Benefit,Demo,Aspirational,Product-only,8,1.9,23,underperforming_creative
+V000030,B04,1,CR001,P029,CMP02,2025-05-21,21,Review,reel,Awareness,Dark Post,False,True,Delivering,Consideration,Title 29,CTA,Talking Head,Calm,Hands-only,8,1.7,75,normal
+V000031,B08,1,CR062,P020,CMP08,2025-01-02,8,Behind the Scenes,video,Awareness,Upload,False,True,Delivering,Consideration,Title 30,Benefit,Talking Head,Aspirational,Face-led,10,1.6,33,normal
+V000032,B04,1,CR004,P080,CMP07,2025-03-07,17,Education,reel,Consideration,Upload,False,True,Delivering,Consideration,Title 31,CTA,Demo,Humorous,Lifestyle,5,0.7,62,sudden_anomaly
+V000033,B05,2,CR094,P022,CMP06,2025-10-06,22,UGC,photo,Retention,Dark Post,False,False,Not enrolled,Awareness,Title 32,CTA,Unboxing,Humorous,Face-led,10,0.7,37,underperforming_creative
+V000034,B04,3,CR069,P091,CMP04,2025-05-09,19,UGC,video,Consideration,Dark Post,True,True,Authorization needed,Consideration,Title 33,Price,Testimonial,Informative,Lifestyle,9,0.6,21,high_ctr_low_order
+V000035,B02,5,CR092,P054,CMP02,2025-02-23,0,Education,video,Awareness,Live,False,True,Not enrolled,Awareness,Title 34,None,Demo,Calm,Face-led,4,0.7,33,normal
+V000036,B07,1,CR057,P081,CMP07,2025-04-15,15,Education,reel,Conversion,Homepage,True,True,Not enrolled,Conversion,Title 35,Social Proof,Talking Head,Humorous,Hands-only,4,0.7,50,normal
+V000037,B03,1,CR009,P064,CMP07,2025-04-11,4,UGC,video,Conversion,Homepage,False,True,Not enrolled,Consideration,Title 36,Social Proof,Demo,Humorous,Lifestyle,10,0.3,69,normal
+V000038,B03,1,CR003,P027,CMP02,2025-03-05,20,Product Showcase,short,Awareness,Upload,False,False,Delivering,Conversion,Title 37,Social Proof,Before-After,Humorous,Face-led,11,0.7,27,normal
+V000039,B08,2,CR034,P061,CMP05,2025-02-06,1,Review,video,Awareness,Live,True,True,Not enrolled,Awareness,Title 38,Price,Demo,Informative,Product-only,11,0.9,9,normal
+V000040,B10,5,CR075,P028,CMP05,2025-10-06,23,Promo,live_clip,Consideration,Stitching,False,True,Not enrolled,Awareness,Title 39,Price,Before-After,Aspirational,Wide,3,0.6,9,high_engagement_low_sales
+V000041,B07,2,CR016,P012,CMP04,2025-10-28,4,Review,video,Conversion,Homepage,True,False,Not enrolled,Consideration,Title 40,Price,Testimonial,Calm,Product-only,11,0.3,24,normal
+V000042,B10,2,CR086,P026,CMP08,2025-07-01,10,Behind the Scenes,video,Conversion,Stitching,False,True,Not enrolled,Awareness,Title 41,None,Before-After,Calm,Face-led,10,0.7,8,low_engagement_high_conversion
+V000043,B09,1,CR024,P028,CMP01,2025-08-13,5,Education,video,Conversion,Dark Post,False,True,Authorization needed,Consideration,Title 42,None,Sketch,Informative,Close-up,9,1.0,105,normal
+V000044,B05,4,CR050,P014,CMP03,2025-12-02,19,Education,video,Conversion,Live,True,True,Authorization needed,Consideration,Title 43,Price,Sketch,Urgent,Wide,7,1.4,46,normal
+V000045,B08,1,CR021,P003,CMP01,2025-11-04,9,Product Showcase,video,Awareness,Upload,True,True,Not enrolled,Conversion,Title 44,Social Proof,Talking Head,Calm,Lifestyle,7,1.4,19,high_views_low_clicks
+V000046,B04,1,CR047,P095,CMP06,2025-01-12,17,Education,reel,Awareness,Dark Post,False,False,Delivering,Awareness,Title 45,Price,Demo,Urgent,Face-led,6,0.4,14,underperforming_creative
+V000047,B05,1,CR046,P052,CMP06,2025-12-14,1,Education,video,Awareness,Upload,True,False,Not enrolled,Conversion,Title 46,Benefit,Before-After,Aspirational,Product-only,3,0.1,62,normal
+V000048,B06,1,CR001,P041,CMP08,2025-01-25,10,Tutorial,video,Conversion,Upload,False,False,Delivering,Awareness,Title 47,Benefit,Unboxing,Urgent,Wide,7,0.6,14,high_engagement_low_sales
+V000049,B10,1,CR057,P093,CMP05,2025-01-10,21,Promo,video,Consideration,Upload,False,False,Delivering,Awareness,Title 48,Price,Talking Head,Informative,Wide,5,0.3,15,normal
+V000050,B09,1,CR079,P023,CMP02,2025-05-28,22,Education,video,Awareness,Dark Post,False,True,Authorization needed,Consideration,Title 49,Social Proof,Sketch,Urgent,Lifestyle,4,0.8,18,normal
+V000051,B05,1,CR094,P041,CMP04,2025-09-30,5,Behind the Scenes,live_clip,Awareness,Stitching,True,True,Delivering,Awareness,Title 00,None,Before-After,Aspirational,Hands-only,3,2.0,32,high_gmv_high_refund
+V000052,B07,2,CR034,P085,CMP01,2025-01-30,9,Review,photo,Conversion,Homepage,False,True,Not enrolled,Conversion,Title 01,Social Proof,Before-After,Calm,Lifestyle,7,0.4,46,normal
+V000053,B03,1,CR089,P064,CMP06,2025-04-17,9,Product Showcase,video,Conversion,Stitching,False,False,Delivering,Conversion,Title 02,CTA,Sketch,Emotional,Product-only,3,0.6,69,normal
+V000054,B09,1,CR088,P040,CMP06,2025-04-06,13,Promo,short,Conversion,Dark Post,True,False,Not enrolled,Conversion,Title 03,Price,Testimonial,Urgent,Hands-only,10,1.5,62,normal
+V000055,B06,4,CR099,P026,CMP07,2025-05-26,12,Promo,short,Awareness,Stitching,False,True,Delivering,Conversion,Title 04,CTA,Testimonial,Aspirational,Lifestyle,11,1.0,30,normal
+V000056,B06,2,CR038,P004,CMP03,2025-12-26,2,Product Showcase,photo,Retention,Live,True,True,Not enrolled,Consideration,Title 05,Benefit,Testimonial,Calm,Product-only,10,0.1,61,normal
+V000057,B08,1,CR086,P009,CMP03,2025-05-01,18,Education,video,Conversion,Live,False,False,Delivering,Awareness,Title 06,Social Proof,Before-After,Urgent,Close-up,5,0.3,19,normal
+V000058,B07,1,CR057,P017,CMP01,2025-03-18,5,UGC,video,Conversion,Stitching,False,False,Delivering,Conversion,Title 07,None,Talking Head,Informative,Close-up,4,1.9,8,seasonal_uplift
+V000059,B01,3,CR006,P079,CMP04,2025-02-14,7,Behind the Scenes,video,Conversion,Upload,False,False,Delivering,Awareness,Title 08,None,Demo,Aspirational,Close-up,7,0.2,19,low_engagement_high_conversion
+V000060,B03,1,CR028,P064,CMP04,2025-03-14,20,Review,live_clip,Retention,Homepage,False,True,Authorization needed,Conversion,Title 09,Benefit,Before-After,Aspirational,Product-only,9,1.3,17,normal
+V000061,B02,1,CR068,P044,CMP07,2025-02-18,16,Tutorial,short,Retention,Stitching,False,True,Not enrolled,Awareness,Title 10,Social Proof,Before-After,Humorous,Close-up,3,1.6,19,normal
+V000062,B08,4,CR017,P079,CMP07,2025-07-29,9,Product Showcase,video,Consideration,Upload,True,True,Not enrolled,Consideration,Title 11,None,Demo,Humorous,Wide,10,0.5,15,high_engagement_low_sales
+V000063,B01,1,CR044,P017,CMP02,2025-06-03,21,Product Showcase,video,Consideration,Upload,True,True,Delivering,Awareness,Title 12,CTA,Demo,Humorous,Hands-only,6,1.5,22,normal
+V000064,B03,2,CR078,P022,CMP03,2025-07-01,9,Education,short,Consideration,Live,False,False,Delivering,Awareness,Title 13,Social Proof,Demo,Emotional,Close-up,10,0.3,46,normal
+V000065,B06,2,CR015,P040,CMP05,2025-10-31,13,Tutorial,live_clip,Conversion,Stitching,False,True,Delivering,Awareness,Title 14,Benefit,Sketch,Humorous,Wide,3,0.6,100,high_gmv_high_refund
+V000066,B07,2,CR050,P092,CMP03,2025-07-31,5,Education,video,Consideration,Live,False,True,Authorization needed,Awareness,Title 15,Social Proof,Unboxing,Aspirational,Product-only,6,0.6,9,normal
+V000067,B06,1,CR022,P062,CMP01,2025-02-26,4,UGC,reel,Awareness,Live,False,True,Authorization needed,Awareness,Title 16,CTA,Talking Head,Aspirational,Lifestyle,7,2.0,12,normal
+V000068,B09,1,CR054,P086,CMP07,2025-05-18,11,Behind the Scenes,video,Awareness,Stitching,True,True,Delivering,Awareness,Title 17,Price,Unboxing,Informative,Hands-only,3,0.4,17,normal
+V000069,B10,1,CR025,P025,CMP06,2025-04-25,13,Behind the Scenes,video,Retention,Homepage,True,True,Authorization needed,Awareness,Title 18,Social Proof,POV,Calm,Product-only,9,0.3,51,normal
+V000070,B02,1,CR097,P085,CMP05,2025-10-29,19,Product Showcase,reel,Conversion,Dark Post,True,True,Not enrolled,Consideration,Title 19,CTA,Before-After,Humorous,Face-led,11,1.9,26,normal
+V000071,B10,3,CR008,P008,CMP03,2025-04-23,9,Promo,short,Retention,Upload,False,False,Delivering,Awareness,Title 20,None,Before-After,Calm,Hands-only,7,0.3,18,underperforming_creative
+V000072,B07,1,CR097,P023,CMP07,2025-02-20,21,Behind the Scenes,photo,Consideration,Stitching,False,True,Delivering,Conversion,Title 21,Benefit,Demo,Emotional,Face-led,6,1.8,49,normal
+V000073,B07,2,CR080,P053,CMP01,2025-09-26,14,Tutorial,video,Conversion,Live,False,True,Delivering,Awareness,Title 22,CTA,Before-After,Humorous,Lifestyle,8,1.3,59,high_engagement_low_sales
+V000074,B01,2,CR086,P006,CMP04,2025-06-06,1,Product Showcase,video,Conversion,Live,True,True,Delivering,Consideration,Title 23,Social Proof,Demo,Emotional,Close-up,6,1.2,30,high_ctr_low_order
+V000075,B07,2,CR086,P086,CMP07,2025-02-04,17,Behind the Scenes,video,Awareness,Homepage,True,True,Delivering,Awareness,Title 24,CTA,Testimonial,Calm,Face-led,6,1.5,17,normal
+V000076,B08,1,CR019,P087,CMP08,2025-09-09,13,Review,video,Awareness,Live,False,False,Authorization needed,Consideration,Title 25,Benefit,Testimonial,Aspirational,Close-up,9,1.5,36,normal
+V000077,B06,1,CR094,P055,CMP03,2025-03-18,9,Product Showcase,video,Retention,Dark Post,False,False,Delivering,Consideration,Title 26,Price,Before-After,Humorous,Lifestyle,8,0.2,25,normal
+V000078,B01,5,CR060,P031,CMP06,2025-11-13,11,Education,video,Awareness,Live,False,True,Not enrolled,Consideration,Title 27,None,Testimonial,Aspirational,Face-led,5,2.0,25,high_ctr_low_order
+V000079,B06,2,CR097,P010,CMP02,2025-10-31,7,Promo,video,Consideration,Stitching,False,False,Not enrolled,Awareness,Title 28,None,POV,Informative,Close-up,6,1.9,21,normal
+V000080,B10,3,CR088,P062,CMP01,2025-05-15,14,Product Showcase,video,Conversion,Stitching,False,False,Not enrolled,Consideration,Title 29,CTA,Talking Head,Emotional,Face-led,10,1.8,57,high_gmv_high_refund
+V000081,B08,4,CR058,P054,CMP03,2025-07-22,13,UGC,video,Conversion,Homepage,False,True,Authorization needed,Awareness,Title 30,Social Proof,Unboxing,Humorous,Hands-only,7,1.2,36,underperforming_creative
+V000082,B02,2,CR038,P076,CMP08,2025-07-27,10,Product Showcase,short,Awareness,Homepage,False,True,Delivering,Awareness,Title 31,None,Sketch,Aspirational,Close-up,3,1.0,62,high_gmv_high_refund
+V000083,B10,1,CR012,P061,CMP06,2025-08-27,6,Behind the Scenes,video,Conversion,Stitching,False,True,Delivering,Awareness,Title 32,CTA,Before-After,Calm,Lifestyle,10,1.1,76,organic_vs_paid
+V000084,B10,2,CR011,P013,CMP04,2025-01-26,9,Product Showcase,reel,Awareness,Stitching,False,False,Delivering,Consideration,Title 33,Benefit,Unboxing,Urgent,Hands-only,9,0.0,41,high_gmv_high_refund
+V000085,B02,1,CR039,P013,CMP03,2025-04-29,11,Education,photo,Conversion,Stitching,False,True,Not enrolled,Awareness,Title 34,None,Unboxing,Calm,Close-up,5,1.0,21,underperforming_creative
+V000086,B09,2,CR082,P079,CMP02,2025-03-04,11,Review,reel,Awareness,Homepage,True,True,Not enrolled,Consideration,Title 35,Price,Sketch,Aspirational,Face-led,11,1.2,62,strong_product_low_distribution
+V000087,B05,4,CR051,P016,CMP03,2025-09-12,7,Promo,video,Conversion,Stitching,False,False,Delivering,Awareness,Title 36,Price,Before-After,Humorous,Hands-only,11,1.3,42,high_gmv_high_refund
+V000088,B06,1,CR049,P094,CMP02,2025-01-26,13,Education,video,Conversion,Homepage,True,False,Delivering,Awareness,Title 37,CTA,Sketch,Informative,Face-led,11,0.7,180,high_views_low_clicks
+V000089,B05,1,CR025,P011,CMP02,2025-07-08,5,Behind the Scenes,reel,Awareness,Homepage,False,True,Authorization needed,Awareness,Title 38,Price,Demo,Humorous,Close-up,6,0.9,37,seasonal_uplift
+V000090,B08,1,CR057,P073,CMP06,2025-09-23,12,Product Showcase,reel,Awareness,Stitching,False,False,Delivering,Awareness,Title 39,Social Proof,Testimonial,Emotional,Product-only,11,1.3,49,normal
+V000091,B10,4,CR064,P098,CMP02,2025-12-13,2,Product Showcase,video,Conversion,Upload,False,True,Not enrolled,Consideration,Title 40,Price,Talking Head,Emotional,Hands-only,10,0.9,37,low_engagement_high_conversion
+V000092,B08,1,CR099,P045,CMP01,2025-04-16,11,Product Showcase,video,Awareness,Upload,False,False,Delivering,Conversion,Title 41,None,Talking Head,Humorous,Hands-only,10,1.9,28,normal
+V000093,B10,1,CR073,P006,CMP05,2025-01-03,18,Promo,reel,Awareness,Live,False,True,Delivering,Consideration,Title 42,None,Talking Head,Urgent,Product-only,7,1.4,25,underperforming_creative
+V000094,B10,1,CR061,P088,CMP03,2025-09-22,19,Review,video,Consideration,Live,True,True,Delivering,Awareness,Title 43,Benefit,Before-After,Humorous,Face-led,5,0.0,37,normal
+V000095,B01,1,CR092,P019,CMP04,2025-01-01,16,Product Showcase,reel,Retention,Dark Post,True,False,Delivering,Awareness,Title 44,Benefit,Sketch,Calm,Close-up,5,0.0,43,strong_product_low_distribution
+V000096,B03,1,CR043,P053,CMP02,2025-01-25,17,UGC,video,Consideration,Upload,True,True,Delivering,Conversion,Title 45,CTA,Testimonial,Calm,Face-led,11,1.4,67,high_views_low_clicks
+V000097,B08,1,CR094,P099,CMP02,2025-12-28,1,Review,video,Consideration,Homepage,False,True,Not enrolled,Awareness,Title 46,Benefit,Unboxing,Calm,Face-led,7,0.8,37,seasonal_uplift
+V000098,B06,1,CR037,P075,CMP04,2025-11-11,8,Education,short,Retention,Live,False,True,Delivering,Awareness,Title 47,None,Demo,Humorous,Wide,11,1.7,22,normal
+V000099,B01,1,CR013,P005,CMP06,2025-09-16,15,Tutorial,video,Consideration,Dark Post,True,True,Authorization needed,Conversion,Title 48,Price,Before-After,Aspirational,Wide,7,0.3,24,high_ctr_low_order
+V000100,B01,1,CR042,P083,CMP04,2025-11-01,19,Behind the Scenes,reel,Consideration,Upload,False,True,Delivering,Awareness,Title 49,Benefit,Talking Head,Urgent,Close-up,7,0.0,12,high_gmv_high_refund
+V000101,B06,1,CR013,P017,CMP05,2025-01-28,13,Behind the Scenes,video,Consideration,Live,False,True,Delivering,Awareness,Title 00,Price,Unboxing,Aspirational,Lifestyle,3,0.8,96,seasonal_uplift
+V000102,B07,1,CR012,P075,CMP05,2025-02-02,20,Education,video,Awareness,Upload,False,False,Delivering,Awareness,Title 01,CTA,POV,Calm,Close-up,6,1.5,21,sudden_anomaly
+V000103,B02,2,CR089,P063,CMP03,2025-04-20,6,Review,photo,Awareness,Live,False,False,Delivering,Consideration,Title 02,Social Proof,Talking Head,Urgent,Face-led,8,1.9,59,high_engagement_low_sales
+V000104,B02,1,CR080,P029,CMP03,2025-01-09,3,Behind the Scenes,video,Conversion,Homepage,True,True,Delivering,Awareness,Title 03,Price,POV,Humorous,Lifestyle,3,1.8,36,high_engagement_low_sales
+V000105,B02,1,CR023,P043,CMP04,2025-11-21,2,Education,video,Awareness,Homepage,False,True,Delivering,Consideration,Title 04,Benefit,Demo,Calm,Hands-only,4,1.0,37,normal
+V000106,B06,1,CR084,P012,CMP01,2025-01-21,13,Review,photo,Conversion,Upload,False,False,Not enrolled,Awareness,Title 05,Social Proof,Sketch,Emotional,Wide,8,1.6,28,organic_vs_paid
+V000107,B01,1,CR007,P099,CMP06,2025-07-18,15,Review,short,Awareness,Stitching,True,True,Not enrolled,Awareness,Title 06,Price,POV,Aspirational,Product-only,5,0.1,17,normal
+V000108,B06,1,CR029,P024,CMP05,2025-11-08,6,Education,reel,Consideration,Homepage,False,True,Not enrolled,Awareness,Title 07,Benefit,POV,Calm,Face-led,9,1.1,15,high_gmv_high_refund
+V000109,B05,1,CR071,P031,CMP03,2025-09-26,18,Review,video,Awareness,Upload,False,True,Delivering,Conversion,Title 08,Price,Sketch,Humorous,Close-up,7,1.8,100,high_views_low_clicks
+V000110,B05,3,CR031,P051,CMP03,2025-03-27,17,UGC,video,Consideration,Homepage,False,True,Not enrolled,Awareness,Title 09,CTA,Sketch,Aspirational,Face-led,6,0.8,32,normal
+V000111,B07,1,CR074,P068,CMP03,2025-06-21,8,Behind the Scenes,reel,Conversion,Live,False,True,Authorization needed,Consideration,Title 10,CTA,Demo,Humorous,Close-up,4,1.9,66,normal
+V000112,B06,1,CR088,P051,CMP06,2025-07-20,5,Product Showcase,video,Consideration,Homepage,False,False,Delivering,Awareness,Title 11,None,Talking Head,Informative,Hands-only,6,0.4,79,normal
+V000113,B08,1,CR007,P051,CMP07,2025-10-08,17,Promo,video,Awareness,Stitching,False,False,Delivering,Awareness,Title 12,None,Before-After,Informative,Wide,7,0.2,22,underperforming_creative
+V000114,B08,1,CR003,P059,CMP01,2025-06-05,16,Promo,short,Awareness,Live,False,True,Authorization needed,Awareness,Title 13,None,Sketch,Aspirational,Lifestyle,8,1.0,40,normal
+V000115,B10,1,CR095,P086,CMP04,2025-04-15,4,Promo,video,Conversion,Stitching,False,True,Not enrolled,Consideration,Title 14,None,Sketch,Humorous,Lifestyle,5,1.8,31,normal
+V000116,B08,2,CR053,P040,CMP01,2025-10-18,6,Product Showcase,video,Awareness,Upload,True,True,Delivering,Awareness,Title 15,None,POV,Aspirational,Product-only,3,0.6,13,high_gmv_high_refund
+V000117,B06,3,CR051,P084,CMP04,2025-11-20,11,Review,video,Conversion,Upload,True,True,Delivering,Conversion,Title 16,CTA,Before-After,Informative,Product-only,11,1.6,26,normal
+V000118,B05,1,CR047,P079,CMP02,2025-06-28,12,Behind the Scenes,video,Awareness,Live,True,False,Not enrolled,Conversion,Title 17,Social Proof,Testimonial,Urgent,Close-up,11,0.3,45,underperforming_creative
+V000119,B03,1,CR044,P097,CMP03,2025-01-11,3,UGC,reel,Awareness,Stitching,False,True,Delivering,Consideration,Title 18,Benefit,Unboxing,Humorous,Close-up,11,1.5,21,normal
+V000120,B06,1,CR070,P092,CMP04,2025-07-02,22,Promo,live_clip,Conversion,Live,False,False,Not enrolled,Consideration,Title 19,Social Proof,Demo,Emotional,Product-only,5,1.1,24,normal
+V000121,B02,1,CR058,P080,CMP03,2025-11-21,9,Behind the Scenes,video,Consideration,Stitching,False,True,Not enrolled,Consideration,Title 20,CTA,POV,Urgent,Hands-only,8,0.4,27,normal
+V000122,B10,2,CR017,P025,CMP04,2025-12-28,9,Behind the Scenes,video,Awareness,Live,False,True,Not enrolled,Consideration,Title 21,Social Proof,Talking Head,Calm,Face-led,4,1.4,131,normal
+V000123,B09,1,CR063,P078,CMP07,2025-05-27,1,Review,reel,Retention,Upload,True,True,Not enrolled,Awareness,Title 22,CTA,Before-After,Aspirational,Product-only,11,1.4,8,normal
+V000124,B02,1,CR067,P074,CMP07,2025-02-24,21,Tutorial,video,Awareness,Homepage,False,True,Delivering,Conversion,Title 23,None,POV,Calm,Hands-only,3,1.0,43,high_gmv_high_refund
+V000125,B08,4,CR012,P029,CMP01,2025-07-28,5,Promo,video,Consideration,Upload,False,False,Authorization needed,Conversion,Title 24,Benefit,POV,Urgent,Product-only,7,0.5,25,normal
+V000126,B02,1,CR038,P068,CMP04,2025-10-31,23,Review,photo,Consideration,Live,False,True,Not enrolled,Awareness,Title 25,Benefit,Demo,Informative,Product-only,10,0.3,19,normal
+V000127,B08,1,CR080,P026,CMP07,2025-12-11,11,Promo,reel,Consideration,Homepage,False,True,Not enrolled,Conversion,Title 26,CTA,Demo,Informative,Wide,9,1.9,25,normal
+V000128,B01,2,CR062,P053,CMP05,2025-01-19,20,Education,video,Conversion,Live,False,True,Delivering,Conversion,Title 27,CTA,Talking Head,Aspirational,Product-only,10,1.3,48,normal
+V000129,B05,1,CR014,P080,CMP02,2025-04-17,4,Promo,photo,Awareness,Homepage,False,True,Delivering,Awareness,Title 28,None,Talking Head,Urgent,Wide,7,1.6,50,seasonal_uplift
+V000130,B07,1,CR005,P019,CMP05,2025-06-24,3,UGC,video,Retention,Live,False,False,Delivering,Conversion,Title 29,CTA,POV,Aspirational,Wide,3,1.4,34,normal
+V000131,B08,1,CR059,P034,CMP02,2025-02-05,19,Education,photo,Consideration,Upload,False,True,Delivering,Awareness,Title 30,Social Proof,POV,Emotional,Product-only,3,1.7,64,organic_vs_paid
+V000132,B05,4,CR047,P080,CMP01,2025-11-20,19,Review,reel,Retention,Homepage,True,True,Authorization needed,Awareness,Title 31,None,Unboxing,Emotional,Lifestyle,4,0.3,73,normal
+V000133,B10,1,CR097,P046,CMP06,2025-02-10,13,Behind the Scenes,reel,Conversion,Upload,True,True,Not enrolled,Awareness,Title 32,Benefit,Unboxing,Calm,Close-up,3,1.0,53,normal
+V000134,B08,1,CR053,P097,CMP05,2025-08-31,0,Promo,photo,Retention,Homepage,False,True,Not enrolled,Consideration,Title 33,Social Proof,Before-After,Calm,Face-led,7,1.3,20,normal
+V000135,B03,1,CR094,P001,CMP07,2025-12-02,22,Behind the Scenes,reel,Consideration,Stitching,True,True,Authorization needed,Awareness,Title 34,None,Demo,Informative,Face-led,3,0.2,42,normal
+V000136,B07,1,CR022,P073,CMP03,2025-09-08,9,Behind the Scenes,video,Consideration,Live,True,True,Delivering,Conversion,Title 35,None,Talking Head,Urgent,Face-led,4,0.3,42,high_views_low_clicks
+V000137,B08,2,CR045,P082,CMP07,2025-10-06,22,Behind the Scenes,video,Consideration,Dark Post,False,True,Delivering,Awareness,Title 36,Social Proof,Sketch,Informative,Product-only,6,1.3,17,normal
+V000138,B04,1,CR014,P092,CMP04,2025-04-07,20,Education,reel,Conversion,Homepage,True,True,Delivering,Awareness,Title 37,None,Talking Head,Calm,Close-up,9,1.7,10,normal
+V000139,B08,2,CR058,P016,CMP06,2025-10-30,20,Promo,reel,Consideration,Stitching,False,True,Delivering,Consideration,Title 38,CTA,Talking Head,Humorous,Product-only,9,1.3,8,high_ctr_low_order
+V000140,B09,2,CR019,P099,CMP01,2025-06-02,16,Product Showcase,video,Conversion,Dark Post,False,False,Delivering,Awareness,Title 39,Social Proof,POV,Calm,Wide,3,0.1,31,low_engagement_high_conversion
+V000141,B09,3,CR050,P040,CMP01,2025-01-23,16,Tutorial,short,Awareness,Homepage,False,True,Delivering,Consideration,Title 40,Benefit,Sketch,Aspirational,Close-up,11,1.9,37,seasonal_uplift
+V000142,B08,1,CR035,P036,CMP07,2025-05-14,12,Review,reel,Conversion,Stitching,False,True,Delivering,Awareness,Title 41,Benefit,Unboxing,Humorous,Hands-only,7,0.3,13,seasonal_uplift
+V000143,B07,3,CR019,P036,CMP07,2025-05-08,0,Education,video,Awareness,Dark Post,False,True,Authorization needed,Conversion,Title 42,Benefit,Demo,Urgent,Close-up,6,0.5,62,high_ctr_low_order
+V000144,B03,2,CR010,P064,CMP08,2025-07-10,9,Promo,video,Retention,Homepage,False,True,Delivering,Consideration,Title 43,Price,Demo,Humorous,Face-led,6,1.9,33,strong_product_low_distribution
+V000145,B08,1,CR052,P066,CMP03,2025-04-07,17,Review,video,Awareness,Dark Post,True,False,Delivering,Awareness,Title 44,Price,Unboxing,Emotional,Face-led,10,1.5,77,high_views_low_clicks
+V000146,B04,2,CR095,P048,CMP01,2025-06-18,19,UGC,video,Awareness,Homepage,False,True,Delivering,Awareness,Title 45,Benefit,Before-After,Emotional,Face-led,7,1.9,39,normal
+V000147,B06,3,CR020,P008,CMP08,2025-06-06,13,Education,video,Conversion,Live,False,True,Authorization needed,Awareness,Title 46,Social Proof,Unboxing,Urgent,Close-up,5,1.6,14,high_ctr_low_order
+V000148,B04,1,CR041,P099,CMP05,2025-04-30,17,Review,video,Conversion,Live,True,False,Authorization needed,Conversion,Title 47,Social Proof,Demo,Aspirational,Product-only,6,1.3,41,normal
+V000149,B04,4,CR023,P023,CMP02,2025-09-12,0,Product Showcase,video,Conversion,Dark Post,False,False,Delivering,Consideration,Title 48,Social Proof,Demo,Emotional,Close-up,3,0.6,48,high_gmv_high_refund
+V000150,B02,1,CR081,P010,CMP07,2025-04-22,11,UGC,video,Retention,Live,False,False,Delivering,Awareness,Title 49,None,Talking Head,Emotional,Wide,4,0.7,20,seasonal_uplift
+V000151,B10,2,CR042,P060,CMP08,2025-10-07,12,Behind the Scenes,reel,Awareness,Stitching,False,True,Not enrolled,Awareness,Title 00,Price,Before-After,Humorous,Hands-only,5,1.9,11,normal
+V000152,B02,5,CR098,P042,CMP03,2025-04-02,21,Product Showcase,video,Conversion,Live,False,True,Authorization needed,Conversion,Title 01,CTA,Demo,Aspirational,Product-only,4,1.7,32,strong_product_low_distribution
+V000153,B01,1,CR025,P062,CMP07,2025-11-12,7,Tutorial,photo,Consideration,Homepage,True,True,Authorization needed,Awareness,Title 02,Benefit,Demo,Informative,Hands-only,6,0.7,15,seasonal_uplift
+V000154,B10,3,CR009,P088,CMP07,2025-05-14,5,Review,photo,Consideration,Dark Post,False,True,Authorization needed,Consideration,Title 03,Price,Unboxing,Emotional,Product-only,3,0.7,66,normal
+V000155,B06,1,CR059,P010,CMP05,2025-01-15,8,Product Showcase,reel,Consideration,Upload,True,True,Not enrolled,Consideration,Title 04,Price,Unboxing,Humorous,Lifestyle,8,0.6,23,normal
+V000156,B05,2,CR066,P029,CMP06,2025-02-24,4,UGC,photo,Awareness,Dark Post,True,False,Not enrolled,Awareness,Title 05,None,Demo,Informative,Product-only,4,0.7,100,seasonal_uplift
+V000157,B08,2,CR100,P052,CMP03,2025-10-22,13,Behind the Scenes,live_clip,Consideration,Live,True,True,Delivering,Consideration,Title 06,Price,Sketch,Urgent,Close-up,4,1.7,8,seasonal_uplift
+V000158,B04,1,CR088,P079,CMP08,2025-11-15,15,Promo,video,Conversion,Stitching,False,True,Authorization needed,Awareness,Title 07,Benefit,Before-After,Aspirational,Product-only,11,0.0,33,normal
+V000159,B02,1,CR089,P061,CMP08,2025-03-19,19,UGC,short,Awareness,Stitching,False,True,Delivering,Awareness,Title 08,Benefit,Before-After,Informative,Wide,3,0.9,81,normal
+V000160,B08,1,CR064,P039,CMP08,2025-08-08,23,UGC,video,Retention,Stitching,False,True,Authorization needed,Conversion,Title 09,Benefit,Unboxing,Urgent,Lifestyle,5,1.9,16,high_ctr_low_order
+V000161,B02,1,CR036,P062,CMP06,2025-07-29,1,Tutorial,reel,Consideration,Upload,True,True,Delivering,Consideration,Title 10,Price,Talking Head,Aspirational,Lifestyle,7,1.1,27,normal
+V000162,B06,1,CR043,P098,CMP01,2025-02-18,5,Education,video,Awareness,Homepage,True,False,Delivering,Conversion,Title 11,Price,Before-After,Emotional,Close-up,5,0.9,23,normal
+V000163,B10,1,CR014,P049,CMP03,2025-06-14,7,Education,video,Consideration,Upload,False,True,Not enrolled,Consideration,Title 12,Social Proof,Sketch,Informative,Close-up,5,0.6,19,normal
+V000164,B10,1,CR044,P089,CMP04,2025-09-11,5,UGC,video,Awareness,Upload,True,False,Not enrolled,Awareness,Title 13,Benefit,Talking Head,Humorous,Product-only,4,0.1,36,normal
+V000165,B04,1,CR037,P078,CMP08,2025-12-20,19,Education,photo,Awareness,Live,False,True,Delivering,Consideration,Title 14,Price,Unboxing,Aspirational,Close-up,6,0.4,12,high_engagement_low_sales
+V000166,B08,2,CR004,P031,CMP05,2025-11-06,3,Behind the Scenes,video,Conversion,Live,False,False,Not enrolled,Consideration,Title 15,CTA,Talking Head,Humorous,Lifestyle,9,0.2,28,low_engagement_high_conversion
+V000167,B07,2,CR021,P025,CMP05,2025-02-05,0,UGC,video,Awareness,Upload,False,True,Delivering,Awareness,Title 16,Benefit,Sketch,Informative,Face-led,8,0.3,43,low_engagement_high_conversion
+V000168,B05,2,CR054,P078,CMP02,2025-03-28,20,Product Showcase,video,Awareness,Stitching,False,False,Delivering,Awareness,Title 17,Benefit,Talking Head,Humorous,Face-led,11,0.3,26,high_views_low_clicks
+V000169,B02,1,CR037,P021,CMP07,2025-06-09,23,Behind the Scenes,video,Conversion,Stitching,True,False,Not enrolled,Consideration,Title 18,Price,Demo,Calm,Lifestyle,9,0.6,15,normal
+V000170,B04,3,CR100,P034,CMP03,2025-02-24,5,Review,short,Awareness,Dark Post,True,True,Delivering,Consideration,Title 19,CTA,Before-After,Emotional,Wide,10,0.0,62,normal
+V000171,B07,2,CR048,P024,CMP01,2025-07-28,7,Education,short,Conversion,Live,False,True,Delivering,Awareness,Title 20,None,Sketch,Calm,Face-led,6,1.9,50,normal
+V000172,B10,1,CR096,P061,CMP08,2025-01-04,12,Tutorial,video,Conversion,Dark Post,False,False,Authorization needed,Conversion,Title 21,Social Proof,POV,Urgent,Lifestyle,8,0.2,14,normal
+V000173,B01,1,CR067,P030,CMP02,2025-02-11,12,Tutorial,video,Awareness,Stitching,False,True,Delivering,Awareness,Title 22,Benefit,Unboxing,Humorous,Close-up,8,0.8,12,normal
+V000174,B08,2,CR005,P066,CMP01,2025-01-18,23,UGC,video,Consideration,Homepage,True,False,Delivering,Awareness,Title 23,Benefit,Talking Head,Informative,Wide,10,1.8,15,normal
+V000175,B09,1,CR021,P094,CMP01,2025-04-18,9,UGC,video,Awareness,Dark Post,False,False,Delivering,Awareness,Title 24,Price,Before-After,Humorous,Close-up,7,0.2,44,normal
+V000176,B10,1,CR071,P083,CMP04,2025-10-06,0,Review,short,Consideration,Dark Post,False,False,Authorization needed,Conversion,Title 25,Benefit,POV,Humorous,Hands-only,6,1.0,36,normal
+V000177,B05,5,CR055,P095,CMP01,2025-03-06,10,Product Showcase,short,Awareness,Stitching,False,True,Delivering,Awareness,Title 26,CTA,Talking Head,Emotional,Close-up,3,1.7,52,high_ctr_low_order
+V000178,B02,1,CR031,P003,CMP07,2025-12-27,13,Education,video,Retention,Stitching,True,True,Delivering,Awareness,Title 27,Benefit,POV,Informative,Wide,10,1.1,24,low_engagement_high_conversion
+V000179,B03,1,CR053,P046,CMP05,2025-04-09,12,Review,reel,Awareness,Upload,False,False,Not enrolled,Awareness,Title 28,None,Before-After,Humorous,Lifestyle,6,0.4,16,seasonal_uplift
+V000180,B09,5,CR091,P023,CMP03,2025-01-17,12,Behind the Scenes,video,Conversion,Stitching,True,True,Delivering,Consideration,Title 29,Benefit,Talking Head,Emotional,Hands-only,10,1.5,57,high_views_low_clicks
+V000181,B09,2,CR039,P092,CMP01,2025-05-03,22,Review,reel,Awareness,Homepage,False,True,Delivering,Consideration,Title 30,Price,Sketch,Emotional,Hands-only,9,1.4,20,high_engagement_low_sales
+V000182,B07,1,CR005,P072,CMP04,2025-10-01,19,Tutorial,reel,Awareness,Stitching,False,True,Not enrolled,Awareness,Title 31,None,Talking Head,Aspirational,Hands-only,3,0.7,34,normal
+V000183,B02,3,CR032,P033,CMP02,2025-02-08,6,Review,reel,Consideration,Homepage,False,False,Not enrolled,Conversion,Title 32,Social Proof,Before-After,Urgent,Lifestyle,8,0.1,10,high_engagement_low_sales
+V000184,B02,3,CR094,P057,CMP08,2025-01-27,8,UGC,reel,Consideration,Live,False,True,Delivering,Awareness,Title 33,Price,Demo,Emotional,Hands-only,7,0.0,20,normal
+V000185,B05,1,CR077,P061,CMP03,2025-11-07,16,Education,photo,Retention,Upload,False,True,Not enrolled,Awareness,Title 34,Benefit,Sketch,Emotional,Hands-only,5,1.7,61,normal
+V000186,B06,2,CR084,P050,CMP04,2025-08-05,9,Education,video,Awareness,Dark Post,True,True,Not enrolled,Consideration,Title 35,None,Talking Head,Humorous,Lifestyle,5,0.6,18,normal
+V000187,B01,1,CR092,P048,CMP01,2025-05-06,10,UGC,video,Awareness,Dark Post,True,False,Delivering,Consideration,Title 36,Price,Talking Head,Emotional,Close-up,8,0.3,53,normal
+V000188,B07,1,CR012,P006,CMP02,2025-10-03,4,Promo,video,Consideration,Homepage,False,True,Not enrolled,Awareness,Title 37,Price,Unboxing,Urgent,Hands-only,3,1.0,8,normal
+V000189,B06,2,CR029,P046,CMP02,2025-11-05,6,Review,reel,Consideration,Dark Post,False,False,Not enrolled,Consideration,Title 38,None,Testimonial,Humorous,Product-only,8,1.8,20,high_ctr_low_order
+V000190,B01,1,CR006,P035,CMP01,2025-05-12,17,UGC,reel,Conversion,Homepage,True,False,Authorization needed,Awareness,Title 39,Social Proof,Talking Head,Aspirational,Face-led,10,0.0,27,strong_product_low_distribution
+V000191,B01,2,CR001,P082,CMP06,2025-07-24,20,Product Showcase,reel,Retention,Live,True,False,Authorization needed,Consideration,Title 40,Price,Unboxing,Urgent,Lifestyle,3,0.1,101,high_views_low_clicks
+V000192,B05,3,CR084,P087,CMP08,2025-01-04,18,Education,short,Conversion,Homepage,False,False,Not enrolled,Consideration,Title 41,Benefit,POV,Calm,Lifestyle,3,0.8,13,low_engagement_high_conversion
+V000193,B08,1,CR094,P076,CMP08,2025-04-22,7,UGC,video,Awareness,Upload,True,True,Not enrolled,Conversion,Title 42,Benefit,Before-After,Informative,Hands-only,3,1.4,48,normal
+V000194,B09,2,CR016,P004,CMP03,2025-08-06,3,Review,reel,Consideration,Stitching,True,True,Authorization needed,Awareness,Title 43,Benefit,Unboxing,Aspirational,Product-only,9,1.0,63,normal
+V000195,B05,1,CR073,P085,CMP07,2025-03-13,3,UGC,short,Conversion,Dark Post,False,True,Not enrolled,Consideration,Title 44,Benefit,POV,Emotional,Wide,10,1.8,18,high_gmv_high_refund
+V000196,B03,3,CR054,P040,CMP05,2025-12-28,9,Promo,video,Awareness,Live,False,False,Not enrolled,Consideration,Title 45,Benefit,POV,Aspirational,Wide,11,0.1,23,normal
+V000197,B10,1,CR007,P042,CMP01,2025-12-21,12,Product Showcase,video,Conversion,Homepage,False,True,Not enrolled,Awareness,Title 46,None,Before-After,Urgent,Lifestyle,3,0.7,33,normal
+V000198,B05,2,CR092,P095,CMP01,2025-04-05,21,Tutorial,video,Awareness,Live,False,True,Not enrolled,Awareness,Title 47,CTA,POV,Urgent,Close-up,7,0.7,11,normal
+V000199,B04,2,CR088,P087,CMP05,2025-05-25,21,Review,video,Awareness,Upload,True,False,Delivering,Conversion,Title 48,None,Sketch,Informative,Hands-only,3,0.7,22,seasonal_uplift
+V000200,B05,1,CR057,P006,CMP04,2025-03-11,0,Review,short,Conversion,Upload,False,True,Delivering,Awareness,Title 49,Benefit,Unboxing,Aspirational,Face-led,6,1.0,73,low_engagement_high_conversion
+V000201,B01,2,CR071,P036,CMP01,2025-07-03,16,Promo,photo,Awareness,Live,False,False,Authorization needed,Consideration,Title 00,Price,Unboxing,Informative,Hands-only,5,1.6,43,normal
+V000202,B04,2,CR040,P075,CMP08,2025-02-15,7,UGC,reel,Retention,Stitching,False,True,Delivering,Awareness,Title 01,Benefit,Testimonial,Humorous,Lifestyle,8,0.6,27,low_engagement_high_conversion
+V000203,B06,2,CR080,P054,CMP06,2025-05-23,4,Review,video,Awareness,Dark Post,True,True,Authorization needed,Conversion,Title 02,None,Testimonial,Emotional,Wide,11,1.5,32,normal
+V000204,B10,2,CR045,P026,CMP05,2025-07-22,13,Education,reel,Awareness,Homepage,True,True,Not enrolled,Awareness,Title 03,CTA,Testimonial,Aspirational,Face-led,10,0.3,45,normal
+V000205,B08,5,CR099,P053,CMP08,2025-08-12,0,Tutorial,short,Awareness,Live,True,True,Not enrolled,Conversion,Title 04,Benefit,Sketch,Aspirational,Close-up,3,1.1,51,normal
+V000206,B08,1,CR007,P087,CMP08,2025-08-06,8,UGC,video,Awareness,Stitching,False,True,Delivering,Consideration,Title 05,None,Before-After,Aspirational,Wide,5,0.8,20,normal
+V000207,B06,1,CR018,P023,CMP08,2025-03-22,13,Education,short,Consideration,Live,False,False,Not enrolled,Awareness,Title 06,None,Talking Head,Urgent,Wide,5,1.1,88,high_ctr_low_order
+V000208,B02,1,CR097,P075,CMP03,2025-10-17,6,Education,video,Awareness,Dark Post,False,True,Delivering,Consideration,Title 07,Benefit,Talking Head,Aspirational,Product-only,5,0.2,75,normal
+V000209,B04,2,CR029,P074,CMP08,2025-09-10,14,Promo,video,Consideration,Live,False,True,Authorization needed,Consideration,Title 08,CTA,Testimonial,Emotional,Wide,6,1.9,48,high_views_low_clicks
+V000210,B10,1,CR032,P089,CMP05,2025-10-02,11,Education,video,Conversion,Live,False,False,Delivering,Awareness,Title 09,Benefit,Before-After,Emotional,Product-only,8,1.8,17,normal
+V000211,B01,1,CR080,P030,CMP06,2025-06-20,19,Education,video,Consideration,Dark Post,False,False,Authorization needed,Awareness,Title 10,CTA,Talking Head,Informative,Hands-only,9,1.7,15,high_ctr_low_order
+V000212,B09,1,CR019,P022,CMP07,2025-11-22,4,Education,live_clip,Awareness,Stitching,True,True,Authorization needed,Consideration,Title 11,CTA,Demo,Calm,Face-led,11,1.8,24,low_engagement_high_conversion
+V000213,B07,3,CR052,P055,CMP02,2025-05-23,1,Review,video,Consideration,Upload,False,False,Not enrolled,Consideration,Title 12,Social Proof,Talking Head,Informative,Lifestyle,9,0.3,31,low_engagement_high_conversion
+V000214,B03,1,CR029,P054,CMP04,2025-10-22,12,Product Showcase,video,Conversion,Dark Post,False,True,Authorization needed,Awareness,Title 13,Social Proof,Unboxing,Informative,Lifestyle,5,1.0,9,high_engagement_low_sales
+V000215,B08,2,CR020,P041,CMP02,2025-03-16,6,Promo,video,Consideration,Homepage,True,True,Delivering,Conversion,Title 14,Social Proof,Sketch,Emotional,Close-up,4,0.6,42,seasonal_uplift
+V000216,B09,1,CR097,P078,CMP03,2025-04-01,16,UGC,video,Awareness,Dark Post,False,True,Delivering,Awareness,Title 15,CTA,Before-After,Urgent,Product-only,6,1.8,74,normal
+V000217,B01,4,CR020,P080,CMP04,2025-07-12,2,Education,video,Consideration,Stitching,False,False,Delivering,Awareness,Title 16,Benefit,POV,Informative,Lifestyle,10,0.4,45,high_gmv_high_refund
+V000218,B02,1,CR010,P025,CMP07,2025-07-22,13,Review,video,Consideration,Homepage,True,True,Not enrolled,Consideration,Title 17,Benefit,Unboxing,Emotional,Product-only,11,0.4,19,high_ctr_low_order
+V000219,B07,1,CR068,P080,CMP07,2025-09-30,23,Behind the Scenes,reel,Awareness,Dark Post,False,True,Not enrolled,Awareness,Title 18,CTA,Testimonial,Informative,Wide,6,1.4,17,normal
+V000220,B10,3,CR087,P024,CMP04,2025-04-19,2,Promo,video,Awareness,Live,True,False,Delivering,Awareness,Title 19,None,POV,Urgent,Face-led,4,0.2,37,normal
+V000221,B01,4,CR013,P041,CMP03,2025-11-15,7,Review,short,Retention,Homepage,True,True,Delivering,Consideration,Title 20,CTA,Talking Head,Calm,Face-led,3,1.5,27,normal
+V000222,B07,1,CR071,P003,CMP05,2025-05-01,20,Behind the Scenes,video,Awareness,Homepage,True,True,Delivering,Awareness,Title 21,Benefit,Demo,Calm,Face-led,3,0.5,41,normal
+V000223,B02,1,CR055,P035,CMP08,2025-07-14,12,Review,short,Awareness,Stitching,False,False,Authorization needed,Awareness,Title 22,Benefit,POV,Humorous,Hands-only,8,1.3,46,normal
+V000224,B07,2,CR084,P096,CMP08,2025-12-07,4,Tutorial,short,Awareness,Homepage,False,True,Delivering,Consideration,Title 23,Social Proof,Unboxing,Emotional,Face-led,8,1.7,64,normal
+V000225,B07,3,CR013,P045,CMP02,2025-07-16,5,Tutorial,video,Consideration,Homepage,True,True,Delivering,Consideration,Title 24,CTA,POV,Urgent,Face-led,8,1.2,14,high_engagement_low_sales
+V000226,B01,1,CR098,P072,CMP02,2025-09-06,18,Behind the Scenes,video,Consideration,Homepage,True,True,Delivering,Conversion,Title 25,Social Proof,Before-After,Informative,Hands-only,3,0.4,35,normal
+V000227,B07,1,CR062,P011,CMP06,2025-11-28,20,Education,photo,Awareness,Homepage,True,False,Delivering,Consideration,Title 26,Social Proof,Talking Head,Humorous,Product-only,6,0.1,23,high_views_low_clicks
+V000228,B09,2,CR085,P064,CMP03,2025-12-22,8,UGC,video,Consideration,Live,True,True,Delivering,Awareness,Title 27,Social Proof,POV,Informative,Product-only,4,0.1,28,normal
+V000229,B09,2,CR037,P038,CMP02,2025-07-02,11,Review,reel,Conversion,Homepage,False,True,Delivering,Awareness,Title 28,Price,POV,Calm,Wide,6,0.2,55,high_ctr_low_order
+V000230,B01,2,CR095,P075,CMP01,2025-06-02,18,Tutorial,video,Awareness,Stitching,False,True,Authorization needed,Consideration,Title 29,None,Sketch,Urgent,Face-led,8,1.2,59,normal
+V000231,B03,2,CR063,P093,CMP04,2025-03-13,4,Promo,video,Retention,Upload,False,True,Authorization needed,Awareness,Title 30,Price,Before-After,Humorous,Product-only,5,0.7,80,normal
+V000232,B03,1,CR013,P054,CMP04,2025-07-16,4,Product Showcase,reel,Awareness,Upload,False,False,Delivering,Awareness,Title 31,CTA,Talking Head,Calm,Hands-only,8,0.5,40,normal
+V000233,B05,4,CR093,P011,CMP05,2025-12-02,18,Promo,live_clip,Awareness,Upload,False,True,Authorization needed,Conversion,Title 32,Social Proof,POV,Informative,Product-only,5,0.4,28,high_ctr_low_order
+V000234,B02,3,CR080,P048,CMP02,2025-06-27,4,Education,video,Retention,Dark Post,True,True,Delivering,Consideration,Title 33,Social Proof,Sketch,Calm,Close-up,7,1.9,25,normal
+V000235,B09,2,CR031,P013,CMP06,2025-05-08,18,UGC,short,Conversion,Live,True,True,Not enrolled,Consideration,Title 34,CTA,Sketch,Urgent,Hands-only,7,0.2,9,seasonal_uplift
+V000236,B08,1,CR055,P045,CMP06,2025-02-09,11,UGC,reel,Awareness,Homepage,False,True,Not enrolled,Awareness,Title 35,CTA,Demo,Humorous,Product-only,6,0.6,77,normal
+V000237,B09,1,CR039,P007,CMP04,2025-05-23,23,Promo,video,Conversion,Homepage,False,True,Delivering,Awareness,Title 36,Social Proof,POV,Emotional,Lifestyle,4,0.9,24,high_engagement_low_sales
+V000238,B02,2,CR055,P065,CMP02,2025-03-28,0,UGC,video,Consideration,Live,False,False,Not enrolled,Awareness,Title 37,CTA,POV,Calm,Face-led,8,0.0,43,normal
+V000239,B01,1,CR097,P032,CMP05,2025-12-23,22,Behind the Scenes,video,Awareness,Homepage,False,False,Not enrolled,Consideration,Title 38,None,Testimonial,Emotional,Face-led,11,1.8,48,low_engagement_high_conversion
+V000240,B10,5,CR090,P021,CMP06,2025-07-12,5,Education,video,Conversion,Homepage,False,True,Authorization needed,Awareness,Title 39,Benefit,Unboxing,Calm,Hands-only,8,0.2,13,normal
+V000241,B03,1,CR022,P002,CMP03,2025-02-20,0,Behind the Scenes,reel,Conversion,Homepage,False,True,Delivering,Awareness,Title 40,Price,POV,Calm,Product-only,9,1.4,16,normal
+V000242,B07,2,CR098,P089,CMP03,2025-01-25,17,Review,video,Awareness,Homepage,False,True,Delivering,Awareness,Title 41,CTA,Before-After,Humorous,Hands-only,10,1.3,88,normal
+V000243,B10,3,CR044,P084,CMP05,2025-11-07,12,Behind the Scenes,video,Consideration,Homepage,True,True,Delivering,Consideration,Title 42,CTA,Sketch,Aspirational,Close-up,3,1.6,37,normal
+V000244,B01,1,CR071,P082,CMP03,2025-12-06,20,Product Showcase,reel,Consideration,Stitching,True,True,Not enrolled,Consideration,Title 43,Price,Sketch,Emotional,Wide,10,1.3,20,normal
+V000245,B01,1,CR077,P006,CMP04,2025-10-06,2,Tutorial,reel,Awareness,Upload,True,True,Authorization needed,Awareness,Title 44,Price,POV,Calm,Face-led,5,1.5,27,organic_vs_paid
+V000246,B01,2,CR049,P035,CMP03,2025-02-15,1,Product Showcase,reel,Retention,Homepage,True,False,Delivering,Awareness,Title 45,None,POV,Emotional,Lifestyle,8,0.8,64,normal
+V000247,B02,2,CR046,P098,CMP03,2025-02-05,13,Promo,reel,Consideration,Live,False,False,Authorization needed,Awareness,Title 46,Price,Talking Head,Urgent,Hands-only,11,1.0,58,normal
+V000248,B01,1,CR046,P058,CMP06,2025-03-14,21,Review,video,Consideration,Homepage,False,True,Delivering,Awareness,Title 47,Social Proof,POV,Emotional,Lifestyle,11,1.4,11,seasonal_uplift
+V000249,B09,2,CR087,P013,CMP04,2025-10-02,9,Tutorial,reel,Consideration,Upload,False,False,Delivering,Consideration,Title 48,CTA,POV,Aspirational,Product-only,6,1.1,94,normal
+V000250,B07,4,CR039,P015,CMP04,2025-10-07,19,Tutorial,video,Consideration,Live,False,True,Authorization needed,Awareness,Title 49,Social Proof,Unboxing,Humorous,Face-led,10,1.0,59,normal
+V000251,B10,1,CR028,P027,CMP06,2025-11-02,21,Promo,video,Awareness,Stitching,True,True,Authorization needed,Consideration,Title 00,Social Proof,Unboxing,Aspirational,Product-only,8,0.4,27,high_gmv_high_refund
+V000252,B09,1,CR037,P098,CMP03,2025-02-05,20,UGC,video,Retention,Stitching,False,False,Not enrolled,Consideration,Title 01,Social Proof,POV,Informative,Hands-only,4,0.5,13,sudden_anomaly
+V000253,B10,1,CR020,P017,CMP01,2025-02-25,12,Review,reel,Consideration,Homepage,False,True,Authorization needed,Conversion,Title 02,None,Unboxing,Aspirational,Hands-only,5,0.7,63,high_gmv_high_refund
+V000254,B03,1,CR040,P091,CMP07,2025-11-25,16,Promo,reel,Conversion,Dark Post,True,True,Authorization needed,Conversion,Title 03,Price,Before-After,Humorous,Product-only,11,0.0,42,normal
+V000255,B03,1,CR012,P068,CMP01,2025-12-05,12,UGC,video,Consideration,Live,True,False,Not enrolled,Awareness,Title 04,None,POV,Humorous,Face-led,11,0.8,11,organic_vs_paid
+V000256,B09,1,CR009,P093,CMP05,2025-09-22,16,UGC,live_clip,Awareness,Dark Post,False,True,Delivering,Awareness,Title 05,None,POV,Humorous,Face-led,11,0.0,25,normal
+V000257,B03,2,CR073,P083,CMP03,2025-02-08,13,Tutorial,short,Awareness,Homepage,True,False,Authorization needed,Awareness,Title 06,Price,Demo,Urgent,Hands-only,6,1.1,180,organic_vs_paid
+V000258,B01,1,CR008,P034,CMP02,2025-01-26,12,Promo,video,Consideration,Upload,False,True,Not enrolled,Consideration,Title 07,Price,POV,Informative,Lifestyle,5,1.4,30,strong_product_low_distribution
+V000259,B07,4,CR057,P083,CMP01,2025-01-21,10,UGC,reel,Awareness,Upload,False,False,Delivering,Awareness,Title 08,None,Before-After,Urgent,Close-up,10,1.1,18,seasonal_uplift
+V000260,B09,1,CR078,P017,CMP08,2025-09-10,15,Tutorial,video,Conversion,Homepage,False,True,Delivering,Awareness,Title 09,Social Proof,Talking Head,Calm,Close-up,3,1.4,15,normal
+V000261,B10,1,CR073,P030,CMP04,2025-11-05,18,Review,photo,Conversion,Homepage,True,True,Delivering,Awareness,Title 10,Benefit,Testimonial,Humorous,Hands-only,11,0.0,104,normal
+V000262,B10,2,CR045,P022,CMP03,2025-08-19,22,UGC,video,Awareness,Homepage,False,True,Delivering,Awareness,Title 11,CTA,Demo,Urgent,Close-up,8,0.1,54,high_ctr_low_order
+V000263,B02,3,CR020,P014,CMP06,2025-04-06,14,Review,video,Awareness,Homepage,False,False,Authorization needed,Consideration,Title 12,CTA,Demo,Calm,Hands-only,8,1.4,80,normal
+V000264,B08,1,CR094,P010,CMP01,2025-10-04,2,Product Showcase,video,Conversion,Upload,True,True,Delivering,Consideration,Title 13,Social Proof,Demo,Emotional,Face-led,6,1.6,36,normal
+V000265,B09,1,CR084,P019,CMP05,2025-01-22,14,Product Showcase,video,Awareness,Homepage,False,False,Authorization needed,Consideration,Title 14,None,Unboxing,Aspirational,Hands-only,11,1.4,72,seasonal_uplift
+V000266,B07,1,CR062,P013,CMP04,2025-10-30,7,UGC,reel,Retention,Upload,False,True,Delivering,Conversion,Title 15,Price,Demo,Urgent,Wide,9,1.3,17,low_engagement_high_conversion
+V000267,B09,1,CR009,P039,CMP05,2025-11-22,0,Tutorial,video,Consideration,Homepage,False,True,Delivering,Awareness,Title 16,Price,Demo,Humorous,Wide,3,1.4,34,normal
+V000268,B09,1,CR004,P008,CMP01,2025-09-20,1,Product Showcase,video,Awareness,Live,True,True,Delivering,Awareness,Title 17,Benefit,Before-After,Urgent,Face-led,7,1.5,37,normal
+V000269,B05,1,CR032,P007,CMP08,2025-11-17,14,Behind the Scenes,reel,Awareness,Upload,False,True,Delivering,Awareness,Title 18,Benefit,Demo,Emotional,Lifestyle,10,1.4,79,normal
+V000270,B01,1,CR016,P099,CMP02,2025-08-02,22,Tutorial,live_clip,Retention,Dark Post,True,False,Not enrolled,Consideration,Title 19,CTA,Demo,Humorous,Product-only,3,1.5,37,normal
+V000271,B05,1,CR087,P009,CMP06,2025-06-20,12,Education,short,Awareness,Stitching,True,True,Delivering,Consideration,Title 20,Benefit,Testimonial,Aspirational,Face-led,9,0.1,19,normal
+V000272,B03,4,CR021,P008,CMP06,2025-04-28,10,Behind the Scenes,video,Conversion,Homepage,True,True,Delivering,Awareness,Title 21,Price,Sketch,Informative,Close-up,5,0.1,31,strong_product_low_distribution
+V000273,B02,2,CR029,P004,CMP03,2025-12-03,2,Education,video,Awareness,Homepage,False,True,Delivering,Conversion,Title 22,Benefit,Talking Head,Humorous,Wide,7,0.7,9,high_ctr_low_order
+V000274,B02,1,CR098,P014,CMP02,2025-09-12,16,Education,video,Awareness,Stitching,True,True,Delivering,Awareness,Title 23,Social Proof,Talking Head,Informative,Hands-only,10,1.1,8,normal
+V000275,B07,1,CR082,P053,CMP03,2025-03-11,1,Product Showcase,live_clip,Conversion,Homepage,False,True,Authorization needed,Awareness,Title 24,Benefit,POV,Calm,Wide,7,1.5,54,normal
+V000276,B06,1,CR022,P083,CMP07,2025-12-16,20,Tutorial,short,Awareness,Upload,False,False,Not enrolled,Consideration,Title 25,Benefit,Demo,Urgent,Product-only,3,0.7,23,high_ctr_low_order
+V000277,B06,1,CR039,P074,CMP08,2025-01-22,19,Education,reel,Awareness,Dark Post,False,True,Delivering,Conversion,Title 26,None,Demo,Calm,Hands-only,3,0.6,25,strong_product_low_distribution
+V000278,B08,2,CR052,P059,CMP08,2025-08-03,23,Promo,live_clip,Consideration,Homepage,False,True,Authorization needed,Consideration,Title 27,None,Sketch,Emotional,Lifestyle,9,1.6,54,underperforming_creative
+V000279,B06,3,CR067,P009,CMP02,2025-03-11,6,Product Showcase,video,Conversion,Stitching,False,True,Delivering,Conversion,Title 28,Price,POV,Humorous,Wide,11,0.5,80,normal
+V000280,B07,4,CR094,P078,CMP05,2025-08-31,3,Review,reel,Awareness,Stitching,True,True,Not enrolled,Awareness,Title 29,None,Before-After,Emotional,Hands-only,5,1.6,44,strong_product_low_distribution
+V000281,B01,5,CR088,P004,CMP02,2025-05-31,7,Education,video,Awareness,Upload,True,True,Authorization needed,Consideration,Title 30,Benefit,POV,Informative,Product-only,11,0.4,116,normal
+V000282,B09,5,CR098,P064,CMP06,2025-06-09,19,Education,video,Retention,Homepage,False,True,Delivering,Conversion,Title 31,Social Proof,Before-After,Urgent,Wide,7,0.7,43,normal
+V000283,B05,4,CR005,P041,CMP04,2025-09-03,5,Tutorial,video,Conversion,Stitching,False,True,Not enrolled,Consideration,Title 32,Benefit,Talking Head,Informative,Product-only,3,0.8,37,underperforming_creative
+V000284,B02,1,CR024,P089,CMP06,2025-10-03,21,UGC,video,Conversion,Live,False,False,Not enrolled,Awareness,Title 33,CTA,POV,Aspirational,Face-led,7,0.6,35,normal
+V000285,B09,1,CR057,P031,CMP06,2025-05-19,3,Tutorial,photo,Conversion,Dark Post,False,False,Delivering,Conversion,Title 34,Social Proof,Testimonial,Emotional,Face-led,11,0.0,12,normal
+V000286,B08,1,CR005,P064,CMP08,2025-12-31,1,Tutorial,video,Conversion,Live,False,False,Not enrolled,Awareness,Title 35,CTA,Testimonial,Informative,Hands-only,5,0.5,59,normal
+V000287,B01,2,CR036,P044,CMP04,2025-07-01,5,Tutorial,short,Consideration,Upload,False,False,Not enrolled,Awareness,Title 36,CTA,Talking Head,Aspirational,Lifestyle,11,0.7,8,normal
+V000288,B02,1,CR016,P053,CMP03,2025-02-28,18,Tutorial,short,Awareness,Stitching,False,True,Delivering,Conversion,Title 37,CTA,Unboxing,Urgent,Product-only,8,0.6,20,normal
+V000289,B01,3,CR094,P094,CMP05,2025-01-03,14,Review,reel,Conversion,Live,True,False,Not enrolled,Conversion,Title 38,Price,Sketch,Informative,Wide,6,1.6,30,high_ctr_low_order
+V000290,B03,2,CR007,P072,CMP02,2025-03-15,8,Product Showcase,photo,Conversion,Live,False,True,Authorization needed,Conversion,Title 39,Benefit,Talking Head,Emotional,Face-led,9,0.1,17,normal
+V000291,B01,1,CR015,P042,CMP01,2025-09-10,15,UGC,video,Retention,Dark Post,True,True,Authorization needed,Conversion,Title 40,Price,Testimonial,Informative,Lifestyle,6,0.8,22,normal
+V000292,B08,1,CR020,P045,CMP05,2025-07-16,15,Tutorial,video,Consideration,Live,False,True,Authorization needed,Awareness,Title 41,CTA,Talking Head,Calm,Wide,3,0.1,109,underperforming_creative
+V000293,B06,1,CR015,P071,CMP07,2025-05-04,13,UGC,video,Awareness,Homepage,True,True,Not enrolled,Conversion,Title 42,Benefit,Demo,Urgent,Face-led,10,1.9,65,normal
+V000294,B10,1,CR057,P035,CMP05,2025-06-25,12,Behind the Scenes,video,Consideration,Homepage,False,False,Authorization needed,Awareness,Title 43,Social Proof,Testimonial,Calm,Product-only,6,1.6,19,seasonal_uplift
+V000295,B08,3,CR037,P017,CMP07,2025-11-02,2,Promo,live_clip,Consideration,Homepage,False,False,Authorization needed,Consideration,Title 44,None,Unboxing,Aspirational,Wide,8,2.0,22,normal
+V000296,B07,2,CR092,P047,CMP02,2025-07-28,6,Behind the Scenes,video,Consideration,Dark Post,True,True,Delivering,Awareness,Title 45,None,Sketch,Calm,Face-led,9,1.8,12,high_engagement_low_sales
+V000297,B06,2,CR027,P007,CMP04,2025-01-22,12,Review,video,Conversion,Live,True,True,Delivering,Conversion,Title 46,CTA,Unboxing,Emotional,Face-led,3,0.6,49,normal
+V000298,B01,1,CR054,P017,CMP05,2025-01-18,3,Product Showcase,video,Consideration,Upload,False,True,Not enrolled,Consideration,Title 47,CTA,POV,Informative,Wide,9,1.4,25,strong_product_low_distribution
+V000299,B01,1,CR067,P043,CMP03,2025-06-25,11,Behind the Scenes,video,Awareness,Upload,True,True,Not enrolled,Conversion,Title 48,CTA,Talking Head,Urgent,Wide,6,0.6,8,normal
+V000300,B07,1,CR063,P080,CMP01,2025-05-28,2,Review,short,Consideration,Homepage,False,False,Delivering,Awareness,Title 49,Price,Sketch,Emotional,Face-led,7,1.8,32,sudden_anomaly
+V000301,B01,2,CR080,P079,CMP01,2025-11-07,18,Promo,video,Consideration,Stitching,False,False,Not enrolled,Awareness,Title 00,None,Talking Head,Informative,Wide,7,0.8,41,normal
+V000302,B01,2,CR021,P027,CMP08,2025-08-01,2,Tutorial,short,Retention,Dark Post,True,True,Not enrolled,Awareness,Title 01,Price,Demo,Calm,Lifestyle,9,0.8,59,high_engagement_low_sales
+V000303,B03,1,CR051,P043,CMP05,2025-10-04,2,Review,reel,Consideration,Stitching,True,True,Authorization needed,Awareness,Title 02,Benefit,Unboxing,Aspirational,Face-led,4,1.8,28,normal
+V000304,B09,4,CR081,P016,CMP03,2025-08-02,15,Review,short,Consideration,Dark Post,False,True,Delivering,Consideration,Title 03,Benefit,Unboxing,Emotional,Product-only,3,1.7,23,normal
+V000305,B05,1,CR087,P076,CMP03,2025-05-07,5,UGC,video,Consideration,Dark Post,False,True,Authorization needed,Awareness,Title 04,Social Proof,Demo,Calm,Hands-only,6,1.9,120,normal
+V000306,B08,3,CR062,P025,CMP01,2025-08-28,8,Review,reel,Consideration,Live,True,True,Delivering,Consideration,Title 05,Social Proof,POV,Aspirational,Wide,4,0.1,30,normal
+V000307,B05,1,CR066,P080,CMP08,2025-08-15,7,Education,video,Awareness,Stitching,False,True,Delivering,Awareness,Title 06,CTA,Before-After,Humorous,Hands-only,5,0.5,50,normal
+V000308,B02,1,CR087,P085,CMP01,2025-09-20,5,Product Showcase,video,Conversion,Stitching,False,True,Authorization needed,Awareness,Title 07,None,Testimonial,Emotional,Product-only,8,0.6,21,low_engagement_high_conversion
+V000309,B04,3,CR063,P069,CMP07,2025-03-11,18,Product Showcase,short,Retention,Homepage,False,True,Not enrolled,Consideration,Title 08,None,Talking Head,Calm,Hands-only,10,0.8,49,normal
+V000310,B01,1,CR095,P034,CMP02,2025-08-23,16,Education,reel,Consideration,Upload,False,True,Delivering,Awareness,Title 09,Benefit,Demo,Emotional,Wide,9,0.9,11,normal
+V000311,B08,1,CR013,P096,CMP03,2025-04-15,5,Review,video,Consideration,Stitching,False,False,Not enrolled,Awareness,Title 10,CTA,Before-After,Calm,Close-up,5,0.6,22,normal
+V000312,B02,1,CR035,P069,CMP03,2025-10-16,16,Behind the Scenes,live_clip,Awareness,Dark Post,False,True,Not enrolled,Awareness,Title 11,CTA,Sketch,Emotional,Face-led,10,1.6,13,normal
+V000313,B04,1,CR012,P065,CMP07,2025-10-19,17,Promo,video,Consideration,Upload,False,False,Delivering,Awareness,Title 12,Price,Before-After,Humorous,Product-only,6,0.4,20,normal
+V000314,B10,2,CR010,P086,CMP01,2025-08-17,12,Promo,reel,Consideration,Homepage,False,True,Delivering,Consideration,Title 13,None,Demo,Emotional,Face-led,4,1.4,72,high_engagement_low_sales
+V000315,B06,3,CR048,P089,CMP03,2025-12-12,13,Behind the Scenes,photo,Conversion,Stitching,False,True,Not enrolled,Awareness,Title 14,Price,Unboxing,Emotional,Wide,9,1.7,20,normal
+V000316,B05,3,CR023,P008,CMP03,2025-07-16,22,Promo,reel,Awareness,Live,True,True,Not enrolled,Awareness,Title 15,CTA,Testimonial,Aspirational,Wide,7,1.2,50,underperforming_creative
+V000317,B06,1,CR041,P089,CMP03,2025-01-10,10,Tutorial,short,Conversion,Stitching,False,False,Delivering,Consideration,Title 16,Social Proof,Talking Head,Humorous,Hands-only,6,0.7,87,normal
+V000318,B08,1,CR044,P077,CMP02,2025-08-10,9,Review,reel,Awareness,Homepage,True,True,Authorization needed,Consideration,Title 17,Social Proof,Demo,Humorous,Hands-only,8,0.4,29,normal
+V000319,B03,1,CR063,P021,CMP08,2025-10-11,12,UGC,short,Conversion,Dark Post,True,True,Authorization needed,Consideration,Title 18,Benefit,Unboxing,Humorous,Wide,9,0.3,60,underperforming_creative
+V000320,B07,1,CR095,P031,CMP04,2025-02-06,20,Tutorial,reel,Consideration,Homepage,True,True,Not enrolled,Awareness,Title 19,None,POV,Urgent,Lifestyle,5,1.5,43,normal
+V000321,B09,1,CR085,P076,CMP04,2025-02-08,17,Promo,reel,Awareness,Stitching,True,False,Not enrolled,Conversion,Title 20,Social Proof,Talking Head,Aspirational,Wide,4,0.9,33,normal
+V000322,B06,4,CR038,P022,CMP04,2025-04-10,1,UGC,video,Consideration,Dark Post,False,True,Delivering,Awareness,Title 21,None,Demo,Urgent,Wide,7,0.1,51,seasonal_uplift
+V000323,B05,3,CR033,P046,CMP08,2025-11-05,11,Promo,short,Conversion,Homepage,False,True,Delivering,Awareness,Title 22,Price,Demo,Calm,Face-led,3,2.0,109,seasonal_uplift
+V000324,B02,2,CR078,P069,CMP03,2025-07-12,17,Promo,video,Consideration,Upload,False,False,Delivering,Conversion,Title 23,Social Proof,Sketch,Aspirational,Product-only,8,1.3,19,high_gmv_high_refund
+V000325,B03,1,CR013,P066,CMP03,2025-12-23,5,Tutorial,photo,Awareness,Homepage,True,True,Not enrolled,Consideration,Title 24,Benefit,Talking Head,Urgent,Hands-only,6,1.7,15,normal
+V000326,B10,1,CR055,P091,CMP03,2025-11-15,23,Product Showcase,video,Consideration,Dark Post,False,True,Not enrolled,Consideration,Title 25,None,Sketch,Urgent,Product-only,4,0.9,15,high_engagement_low_sales
+V000327,B06,1,CR043,P012,CMP03,2025-07-22,19,Promo,video,Awareness,Live,False,False,Not enrolled,Conversion,Title 26,Benefit,Before-After,Informative,Close-up,8,1.9,60,organic_vs_paid
+V000328,B04,1,CR019,P030,CMP01,2025-09-05,20,Education,live_clip,Consideration,Homepage,False,True,Delivering,Awareness,Title 27,None,Before-After,Aspirational,Face-led,6,0.4,66,seasonal_uplift
+V000329,B05,1,CR062,P099,CMP05,2025-05-01,1,Education,video,Consideration,Dark Post,False,True,Authorization needed,Conversion,Title 28,Price,Testimonial,Calm,Close-up,6,0.4,21,normal
+V000330,B06,1,CR033,P057,CMP01,2025-02-02,13,Tutorial,video,Awareness,Dark Post,False,True,Delivering,Consideration,Title 29,Social Proof,POV,Aspirational,Close-up,4,1.8,8,normal
+V000331,B06,1,CR019,P025,CMP02,2025-05-26,12,Promo,short,Consideration,Stitching,False,True,Delivering,Awareness,Title 30,Price,POV,Aspirational,Face-led,9,1.8,19,normal
+V000332,B07,4,CR066,P029,CMP02,2025-08-05,15,Tutorial,video,Conversion,Dark Post,False,False,Delivering,Awareness,Title 31,Social Proof,Testimonial,Emotional,Wide,11,1.0,44,normal
+V000333,B03,1,CR018,P034,CMP03,2025-03-08,20,Tutorial,video,Conversion,Live,False,True,Not enrolled,Awareness,Title 32,Benefit,Demo,Humorous,Close-up,8,0.3,29,high_ctr_low_order
+V000334,B07,4,CR068,P056,CMP07,2025-03-22,8,Tutorial,video,Awareness,Homepage,False,True,Delivering,Conversion,Title 33,CTA,POV,Aspirational,Wide,5,0.6,34,normal
+V000335,B05,1,CR017,P029,CMP05,2025-01-06,12,UGC,video,Awareness,Live,False,True,Authorization needed,Awareness,Title 34,CTA,Demo,Emotional,Product-only,10,1.5,21,normal
+V000336,B10,2,CR044,P063,CMP08,2025-09-25,16,Behind the Scenes,video,Consideration,Stitching,True,True,Not enrolled,Awareness,Title 35,Benefit,Before-After,Aspirational,Face-led,4,1.7,61,normal
+V000337,B02,1,CR081,P045,CMP03,2025-11-25,18,Promo,video,Awareness,Homepage,False,True,Authorization needed,Consideration,Title 36,None,Unboxing,Calm,Hands-only,5,0.7,38,normal
+V000338,B02,1,CR023,P062,CMP08,2025-10-30,18,UGC,video,Consideration,Homepage,False,True,Delivering,Consideration,Title 37,Social Proof,POV,Informative,Lifestyle,3,0.1,45,normal
+V000339,B05,1,CR077,P016,CMP01,2025-05-19,8,Behind the Scenes,video,Awareness,Homepage,True,False,Not enrolled,Awareness,Title 38,Benefit,Sketch,Emotional,Hands-only,10,1.3,33,normal
+V000340,B06,1,CR073,P063,CMP05,2025-08-05,23,UGC,video,Awareness,Dark Post,False,True,Authorization needed,Conversion,Title 39,CTA,Unboxing,Urgent,Lifestyle,3,1.5,43,normal
+V000341,B07,4,CR091,P093,CMP07,2025-12-17,0,Promo,reel,Conversion,Dark Post,False,False,Delivering,Consideration,Title 40,Benefit,Before-After,Emotional,Hands-only,7,0.8,41,seasonal_uplift
+V000342,B05,1,CR017,P014,CMP05,2025-08-04,11,UGC,reel,Awareness,Upload,True,True,Authorization needed,Conversion,Title 41,CTA,Sketch,Informative,Close-up,4,1.2,16,normal
+V000343,B10,2,CR072,P033,CMP08,2025-04-18,14,Tutorial,video,Conversion,Dark Post,True,True,Not enrolled,Awareness,Title 42,Price,Unboxing,Informative,Close-up,4,2.0,39,normal
+V000344,B05,1,CR094,P070,CMP03,2025-05-04,1,Promo,video,Awareness,Upload,True,False,Delivering,Awareness,Title 43,Social Proof,Unboxing,Urgent,Wide,8,0.5,52,normal
+V000345,B02,1,CR077,P062,CMP01,2025-09-23,10,Behind the Scenes,live_clip,Consideration,Dark Post,False,False,Authorization needed,Consideration,Title 44,Price,Sketch,Humorous,Wide,10,1.1,67,normal
+V000346,B02,1,CR019,P068,CMP07,2025-06-12,14,Behind the Scenes,reel,Consideration,Dark Post,True,True,Delivering,Awareness,Title 45,CTA,Sketch,Humorous,Close-up,3,1.2,40,normal
+V000347,B10,1,CR083,P056,CMP01,2025-11-02,14,Behind the Scenes,video,Conversion,Dark Post,False,True,Delivering,Consideration,Title 46,Benefit,Before-After,Humorous,Hands-only,4,1.1,15,normal
+V000348,B02,5,CR011,P069,CMP07,2025-11-12,2,UGC,video,Conversion,Dark Post,False,False,Not enrolled,Awareness,Title 47,Benefit,Talking Head,Calm,Lifestyle,5,1.7,17,normal
+V000349,B10,3,CR059,P061,CMP06,2025-01-14,6,Product Showcase,video,Consideration,Live,False,True,Delivering,Consideration,Title 48,None,Before-After,Humorous,Wide,11,1.2,22,normal
+V000350,B03,2,CR050,P008,CMP07,2025-09-22,5,Behind the Scenes,short,Consideration,Dark Post,False,True,Delivering,Conversion,Title 49,Price,Before-After,Emotional,Wide,3,1.0,34,low_engagement_high_conversion
+V000351,B01,1,CR054,P076,CMP04,2025-05-16,15,Behind the Scenes,photo,Awareness,Dark Post,True,True,Delivering,Conversion,Title 00,None,Demo,Humorous,Lifestyle,4,0.2,28,normal
+V000352,B04,1,CR052,P045,CMP08,2025-07-09,7,UGC,photo,Consideration,Live,True,True,Delivering,Conversion,Title 01,Benefit,Demo,Urgent,Wide,6,1.4,14,normal
+V000353,B07,4,CR004,P006,CMP02,2025-04-07,13,Product Showcase,video,Awareness,Upload,False,True,Delivering,Conversion,Title 02,CTA,Testimonial,Humorous,Product-only,5,0.3,14,high_engagement_low_sales
+V000354,B05,1,CR051,P041,CMP04,2025-05-15,17,Promo,video,Consideration,Homepage,True,True,Authorization needed,Awareness,Title 03,Benefit,Demo,Humorous,Face-led,3,0.1,8,normal
+V000355,B08,1,CR094,P044,CMP01,2025-05-01,19,Product Showcase,video,Awareness,Live,True,False,Delivering,Awareness,Title 04,CTA,POV,Emotional,Lifestyle,7,1.0,8,normal
+V000356,B07,1,CR044,P009,CMP07,2025-01-19,4,Product Showcase,video,Conversion,Homepage,False,True,Delivering,Conversion,Title 05,Price,Talking Head,Calm,Face-led,8,1.1,27,normal
+V000357,B05,2,CR028,P100,CMP06,2025-10-13,21,Behind the Scenes,video,Consideration,Homepage,True,True,Not enrolled,Conversion,Title 06,Price,Testimonial,Humorous,Face-led,4,2.0,152,normal
+V000358,B07,2,CR100,P023,CMP07,2025-02-22,3,Review,reel,Consideration,Stitching,False,False,Not enrolled,Conversion,Title 07,Benefit,Demo,Emotional,Wide,9,1.4,105,normal
+V000359,B10,2,CR010,P034,CMP07,2025-05-18,0,Product Showcase,video,Consideration,Upload,False,True,Delivering,Consideration,Title 08,Price,Before-After,Calm,Face-led,3,1.7,15,organic_vs_paid
+V000360,B05,2,CR049,P045,CMP03,2025-03-12,1,Promo,photo,Awareness,Homepage,False,True,Delivering,Awareness,Title 09,Social Proof,POV,Urgent,Product-only,9,0.7,33,organic_vs_paid
+V000361,B02,1,CR052,P084,CMP01,2025-02-28,4,Tutorial,video,Awareness,Upload,False,True,Delivering,Conversion,Title 10,Social Proof,Demo,Calm,Lifestyle,5,1.0,11,organic_vs_paid
+V000362,B05,4,CR048,P075,CMP08,2025-05-17,20,Review,video,Retention,Homepage,False,True,Delivering,Conversion,Title 11,Benefit,Unboxing,Informative,Close-up,5,1.9,12,normal
+V000363,B09,1,CR093,P078,CMP04,2025-12-02,4,Behind the Scenes,live_clip,Conversion,Upload,False,True,Delivering,Consideration,Title 12,CTA,POV,Aspirational,Close-up,4,0.8,13,normal
+V000364,B03,2,CR043,P024,CMP01,2025-12-11,16,UGC,short,Awareness,Homepage,False,False,Not enrolled,Conversion,Title 13,None,Talking Head,Humorous,Close-up,10,1.6,26,normal
+V000365,B10,1,CR098,P085,CMP08,2025-05-20,10,Promo,video,Conversion,Stitching,False,False,Not enrolled,Consideration,Title 14,None,Talking Head,Urgent,Product-only,7,1.1,26,normal
+V000366,B06,5,CR007,P083,CMP08,2025-07-04,0,Education,reel,Consideration,Upload,True,True,Delivering,Conversion,Title 15,Price,POV,Emotional,Close-up,9,0.4,36,normal
+V000367,B07,1,CR074,P047,CMP04,2025-12-26,10,Tutorial,video,Awareness,Dark Post,False,True,Not enrolled,Awareness,Title 16,Price,Demo,Humorous,Lifestyle,4,1.2,48,normal
+V000368,B04,1,CR060,P055,CMP07,2025-03-27,0,Behind the Scenes,video,Consideration,Upload,True,False,Delivering,Conversion,Title 17,Price,Testimonial,Aspirational,Hands-only,3,0.4,24,normal
+V000369,B10,1,CR025,P004,CMP01,2025-12-11,11,Review,video,Awareness,Upload,True,True,Delivering,Awareness,Title 18,Benefit,Testimonial,Calm,Wide,3,0.0,31,normal
+V000370,B01,1,CR023,P077,CMP01,2025-02-08,13,Review,video,Awareness,Upload,True,False,Delivering,Awareness,Title 19,CTA,Testimonial,Informative,Lifestyle,6,0.5,14,normal
+V000371,B03,1,CR072,P097,CMP03,2025-03-24,12,Behind the Scenes,reel,Conversion,Dark Post,False,True,Delivering,Awareness,Title 20,Benefit,Testimonial,Humorous,Product-only,5,0.4,12,high_gmv_high_refund
+V000372,B05,2,CR064,P048,CMP06,2025-05-04,6,Promo,video,Awareness,Upload,False,False,Not enrolled,Awareness,Title 21,Benefit,POV,Calm,Face-led,9,0.7,10,normal
+V000373,B05,1,CR062,P055,CMP02,2025-01-14,18,Behind the Scenes,reel,Conversion,Upload,False,False,Delivering,Awareness,Title 22,None,Before-After,Urgent,Lifestyle,10,1.8,47,underperforming_creative
+V000374,B05,4,CR006,P050,CMP01,2025-10-25,14,Education,short,Conversion,Dark Post,False,True,Authorization needed,Conversion,Title 23,Price,Testimonial,Humorous,Product-only,5,0.8,24,normal
+V000375,B02,1,CR060,P009,CMP06,2025-11-09,6,Promo,video,Conversion,Upload,True,True,Delivering,Consideration,Title 24,Social Proof,Before-After,Aspirational,Face-led,6,1.7,8,normal
+V000376,B03,2,CR099,P062,CMP07,2025-05-20,10,UGC,video,Consideration,Live,False,False,Not enrolled,Conversion,Title 25,Social Proof,Sketch,Calm,Wide,6,1.1,29,normal
+V000377,B01,1,CR002,P073,CMP06,2025-11-02,2,Tutorial,video,Conversion,Live,False,True,Authorization needed,Awareness,Title 26,None,Talking Head,Emotional,Lifestyle,9,0.0,13,normal
+V000378,B06,2,CR047,P093,CMP07,2025-10-09,22,Behind the Scenes,short,Consideration,Upload,False,True,Delivering,Awareness,Title 27,None,Testimonial,Informative,Product-only,8,0.4,96,normal
+V000379,B04,2,CR050,P093,CMP07,2025-10-20,18,Promo,reel,Consideration,Upload,True,True,Delivering,Consideration,Title 28,Social Proof,Sketch,Informative,Lifestyle,8,1.9,20,normal
+V000380,B06,1,CR090,P050,CMP05,2025-10-20,6,UGC,short,Consideration,Live,True,True,Not enrolled,Consideration,Title 29,None,Testimonial,Emotional,Lifestyle,3,1.2,48,low_engagement_high_conversion
+V000381,B06,4,CR029,P096,CMP05,2025-07-29,16,Tutorial,video,Retention,Dark Post,False,True,Authorization needed,Consideration,Title 30,Benefit,Before-After,Humorous,Face-led,6,1.9,64,normal
+V000382,B08,1,CR048,P053,CMP07,2025-02-10,16,Education,video,Awareness,Upload,False,True,Delivering,Conversion,Title 31,Social Proof,Before-After,Emotional,Hands-only,11,0.6,15,normal
+V000383,B06,1,CR072,P065,CMP03,2025-12-04,14,UGC,reel,Consideration,Homepage,False,True,Not enrolled,Conversion,Title 32,CTA,Unboxing,Informative,Lifestyle,6,1.4,32,seasonal_uplift
+V000384,B07,2,CR007,P061,CMP01,2025-08-11,1,Product Showcase,video,Conversion,Dark Post,False,False,Delivering,Consideration,Title 33,Benefit,Testimonial,Humorous,Lifestyle,4,1.5,44,normal
+V000385,B06,3,CR081,P100,CMP07,2025-11-25,21,Education,short,Consideration,Live,False,True,Delivering,Conversion,Title 34,Price,Unboxing,Humorous,Close-up,4,2.0,32,high_engagement_low_sales
+V000386,B07,1,CR083,P074,CMP03,2025-12-17,22,Tutorial,video,Conversion,Dark Post,False,True,Authorization needed,Consideration,Title 35,CTA,POV,Emotional,Face-led,3,0.0,39,normal
+V000387,B07,1,CR072,P013,CMP08,2025-03-10,23,Education,video,Consideration,Live,True,True,Delivering,Consideration,Title 36,CTA,Demo,Emotional,Face-led,10,1.9,12,normal
+V000388,B04,3,CR065,P008,CMP04,2025-05-27,23,Review,reel,Awareness,Stitching,True,False,Delivering,Awareness,Title 37,Social Proof,POV,Emotional,Product-only,3,0.8,44,normal
+V000389,B03,2,CR075,P041,CMP07,2025-03-12,22,Behind the Scenes,video,Consideration,Dark Post,True,True,Delivering,Awareness,Title 38,Benefit,POV,Calm,Lifestyle,8,1.7,21,normal
+V000390,B08,5,CR079,P052,CMP01,2025-01-19,17,Review,reel,Consideration,Homepage,False,False,Delivering,Awareness,Title 39,Social Proof,Testimonial,Urgent,Wide,6,1.1,38,high_gmv_high_refund
+V000391,B04,1,CR091,P067,CMP06,2025-12-19,1,Behind the Scenes,video,Awareness,Stitching,False,True,Delivering,Consideration,Title 40,CTA,Talking Head,Informative,Lifestyle,3,1.1,57,normal
+V000392,B06,2,CR043,P049,CMP04,2025-12-04,11,Education,photo,Awareness,Stitching,False,True,Delivering,Consideration,Title 41,None,Before-After,Aspirational,Face-led,10,0.7,48,normal
+V000393,B02,1,CR046,P052,CMP04,2025-12-07,5,UGC,short,Awareness,Stitching,False,False,Not enrolled,Awareness,Title 42,Price,Talking Head,Calm,Close-up,9,1.7,38,normal
+V000394,B05,4,CR064,P093,CMP03,2025-11-19,5,Behind the Scenes,live_clip,Conversion,Homepage,False,False,Authorization needed,Consideration,Title 43,CTA,Before-After,Emotional,Face-led,10,0.5,47,sudden_anomaly
+V000395,B06,1,CR020,P034,CMP08,2025-08-25,19,Education,reel,Conversion,Dark Post,False,True,Delivering,Awareness,Title 44,None,POV,Humorous,Close-up,11,1.0,49,high_views_low_clicks
+V000396,B07,2,CR086,P050,CMP04,2025-07-10,19,Product Showcase,reel,Consideration,Homepage,False,True,Delivering,Awareness,Title 45,CTA,Sketch,Aspirational,Lifestyle,11,1.1,85,seasonal_uplift
+V000397,B06,1,CR078,P056,CMP07,2025-12-28,12,Product Showcase,reel,Awareness,Dark Post,False,True,Not enrolled,Conversion,Title 46,Price,POV,Calm,Product-only,9,1.5,29,low_engagement_high_conversion
+V000398,B04,2,CR064,P047,CMP04,2025-07-21,17,UGC,video,Consideration,Live,False,True,Delivering,Awareness,Title 47,Price,POV,Emotional,Lifestyle,7,0.9,34,high_ctr_low_order
+V000399,B10,2,CR031,P097,CMP01,2025-08-23,3,Product Showcase,video,Conversion,Homepage,False,False,Delivering,Awareness,Title 48,Benefit,Testimonial,Humorous,Face-led,9,1.4,58,normal
+V000400,B06,1,CR035,P097,CMP08,2025-03-19,5,Tutorial,reel,Conversion,Upload,False,False,Authorization needed,Awareness,Title 49,Social Proof,Testimonial,Humorous,Hands-only,7,1.0,21,sudden_anomaly
+V000401,B09,4,CR044,P052,CMP02,2025-09-30,20,Behind the Scenes,video,Awareness,Homepage,False,True,Delivering,Awareness,Title 00,Social Proof,Sketch,Informative,Hands-only,4,1.3,12,normal
+V000402,B08,1,CR067,P046,CMP03,2025-10-27,10,Review,video,Awareness,Stitching,False,True,Not enrolled,Consideration,Title 01,Benefit,Testimonial,Informative,Lifestyle,6,1.3,42,normal
+V000403,B06,2,CR078,P059,CMP07,2025-09-05,13,Product Showcase,live_clip,Retention,Live,False,True,Not enrolled,Conversion,Title 02,None,Talking Head,Informative,Close-up,7,1.4,26,low_engagement_high_conversion
+V000404,B09,1,CR068,P019,CMP08,2025-07-01,11,Review,video,Conversion,Dark Post,False,True,Not enrolled,Consideration,Title 03,Social Proof,POV,Emotional,Lifestyle,3,1.6,13,normal
+V000405,B02,1,CR093,P043,CMP08,2025-03-14,4,UGC,reel,Awareness,Homepage,True,False,Delivering,Consideration,Title 04,Social Proof,Unboxing,Humorous,Hands-only,10,1.1,43,normal
+V000406,B10,1,CR097,P022,CMP04,2025-01-13,19,Education,reel,Conversion,Stitching,False,True,Delivering,Awareness,Title 05,CTA,Testimonial,Informative,Face-led,11,0.4,82,normal
+V000407,B09,1,CR071,P015,CMP07,2025-08-17,18,Product Showcase,video,Awareness,Dark Post,False,True,Delivering,Consideration,Title 06,CTA,Unboxing,Aspirational,Product-only,6,1.4,10,normal
+V000408,B06,1,CR038,P010,CMP03,2025-09-07,16,Education,live_clip,Awareness,Live,True,True,Not enrolled,Awareness,Title 07,Benefit,Demo,Aspirational,Close-up,7,0.2,61,strong_product_low_distribution
+V000409,B08,2,CR060,P059,CMP06,2025-10-10,8,Review,video,Conversion,Live,False,False,Not enrolled,Awareness,Title 08,None,POV,Humorous,Close-up,10,0.4,8,normal
+V000410,B06,2,CR043,P001,CMP05,2025-12-13,15,Product Showcase,live_clip,Consideration,Upload,True,True,Not enrolled,Conversion,Title 09,None,Testimonial,Calm,Close-up,7,1.6,23,strong_product_low_distribution
+V000411,B03,2,CR063,P065,CMP01,2025-07-01,22,Promo,short,Consideration,Upload,False,True,Delivering,Awareness,Title 10,None,Talking Head,Aspirational,Product-only,9,0.9,109,normal
+V000412,B08,1,CR082,P044,CMP04,2025-10-30,15,Review,video,Retention,Upload,False,True,Not enrolled,Awareness,Title 11,Social Proof,Talking Head,Urgent,Close-up,7,1.0,24,high_gmv_high_refund
+V000413,B03,1,CR037,P037,CMP04,2025-09-19,11,Education,video,Conversion,Upload,True,True,Authorization needed,Awareness,Title 12,None,Sketch,Emotional,Face-led,5,2.0,32,normal
+V000414,B04,1,CR051,P077,CMP03,2025-04-12,6,Promo,video,Awareness,Stitching,False,True,Not enrolled,Conversion,Title 13,Benefit,Unboxing,Emotional,Close-up,10,0.5,51,seasonal_uplift
+V000415,B06,2,CR005,P054,CMP03,2025-11-05,12,Education,video,Consideration,Live,False,True,Authorization needed,Awareness,Title 14,Price,Unboxing,Informative,Product-only,4,0.0,9,normal
+V000416,B09,3,CR074,P074,CMP05,2025-01-20,8,Review,video,Conversion,Dark Post,False,True,Delivering,Awareness,Title 15,None,Talking Head,Emotional,Lifestyle,5,0.2,32,normal
+V000417,B04,1,CR049,P071,CMP01,2025-08-07,14,Product Showcase,photo,Consideration,Homepage,True,True,Delivering,Conversion,Title 16,Social Proof,Sketch,Aspirational,Hands-only,9,0.5,31,normal
+V000418,B05,2,CR046,P004,CMP02,2025-12-10,1,Product Showcase,video,Retention,Upload,False,False,Not enrolled,Awareness,Title 17,None,Unboxing,Urgent,Wide,9,1.5,110,normal
+V000419,B01,1,CR054,P022,CMP07,2025-08-29,4,Review,short,Conversion,Upload,False,True,Delivering,Conversion,Title 18,Social Proof,POV,Emotional,Hands-only,11,1.6,13,normal
+V000420,B02,1,CR022,P057,CMP03,2025-12-09,18,Tutorial,video,Awareness,Live,False,True,Delivering,Awareness,Title 19,CTA,Before-After,Humorous,Product-only,9,1.1,23,high_gmv_high_refund
+V000421,B01,1,CR060,P098,CMP05,2025-01-21,9,Education,photo,Awareness,Dark Post,True,True,Delivering,Consideration,Title 20,CTA,Before-After,Aspirational,Product-only,3,0.5,16,seasonal_uplift
+V000422,B01,1,CR075,P016,CMP05,2025-07-14,10,Tutorial,video,Conversion,Stitching,False,False,Delivering,Conversion,Title 21,None,Talking Head,Humorous,Face-led,10,1.0,15,high_ctr_low_order
+V000423,B09,2,CR035,P011,CMP05,2025-10-12,13,Behind the Scenes,video,Retention,Stitching,False,False,Not enrolled,Consideration,Title 22,Social Proof,Unboxing,Calm,Face-led,6,0.0,66,normal
+V000424,B09,4,CR014,P095,CMP04,2025-08-23,10,UGC,reel,Awareness,Dark Post,False,False,Delivering,Consideration,Title 23,Benefit,Sketch,Informative,Face-led,3,1.4,31,normal
+V000425,B09,1,CR039,P097,CMP04,2025-11-18,18,Tutorial,video,Awareness,Upload,False,True,Delivering,Awareness,Title 24,Benefit,Demo,Informative,Wide,8,1.2,20,strong_product_low_distribution
+V000426,B01,1,CR020,P017,CMP07,2025-06-18,5,Education,short,Conversion,Stitching,True,True,Not enrolled,Consideration,Title 25,CTA,POV,Informative,Wide,4,0.0,21,strong_product_low_distribution
+V000427,B01,2,CR038,P041,CMP08,2025-09-07,18,Product Showcase,video,Awareness,Upload,True,True,Authorization needed,Conversion,Title 26,Price,Testimonial,Emotional,Lifestyle,6,1.6,20,normal
+V000428,B03,4,CR063,P063,CMP03,2025-06-03,5,Tutorial,reel,Awareness,Stitching,False,True,Delivering,Consideration,Title 27,Price,Demo,Calm,Face-led,7,1.5,22,seasonal_uplift
+V000429,B06,2,CR012,P020,CMP06,2025-11-15,8,Education,reel,Conversion,Dark Post,False,True,Delivering,Conversion,Title 28,Price,Sketch,Emotional,Lifestyle,3,0.6,12,normal
+V000430,B04,1,CR075,P033,CMP08,2025-02-13,14,Promo,reel,Conversion,Live,True,True,Delivering,Consideration,Title 29,Benefit,Sketch,Humorous,Face-led,10,1.3,25,high_views_low_clicks
+V000431,B05,2,CR023,P040,CMP01,2025-04-03,21,Education,video,Conversion,Stitching,False,True,Delivering,Consideration,Title 30,CTA,Talking Head,Informative,Hands-only,7,1.2,23,seasonal_uplift
+V000432,B02,1,CR090,P065,CMP07,2025-02-05,5,Review,video,Conversion,Upload,False,True,Delivering,Awareness,Title 31,Price,Demo,Humorous,Face-led,11,0.3,18,high_ctr_low_order
+V000433,B08,5,CR074,P031,CMP04,2025-09-14,14,Behind the Scenes,video,Awareness,Stitching,True,True,Delivering,Consideration,Title 32,Price,Before-After,Emotional,Product-only,7,0.4,33,normal
+V000434,B04,1,CR028,P042,CMP08,2025-03-26,1,Behind the Scenes,video,Retention,Dark Post,True,True,Not enrolled,Conversion,Title 33,Social Proof,Talking Head,Aspirational,Wide,8,1.4,35,high_engagement_low_sales
+V000435,B01,2,CR057,P029,CMP05,2025-04-26,1,Behind the Scenes,video,Awareness,Live,False,False,Not enrolled,Consideration,Title 34,Benefit,Before-After,Aspirational,Hands-only,10,1.9,20,normal
+V000436,B08,1,CR012,P076,CMP07,2025-11-02,18,Product Showcase,photo,Awareness,Dark Post,False,True,Not enrolled,Awareness,Title 35,Social Proof,Demo,Aspirational,Product-only,4,1.2,27,high_views_low_clicks
+V000437,B10,1,CR010,P016,CMP02,2025-05-12,17,Promo,reel,Conversion,Live,True,False,Delivering,Consideration,Title 36,Price,Testimonial,Humorous,Close-up,11,1.1,136,normal
+V000438,B01,3,CR096,P024,CMP02,2025-02-23,9,Product Showcase,reel,Conversion,Stitching,False,True,Delivering,Consideration,Title 37,Price,Sketch,Emotional,Close-up,4,1.3,132,high_ctr_low_order
+V000439,B05,2,CR081,P025,CMP08,2025-01-08,14,UGC,video,Conversion,Homepage,False,False,Not enrolled,Conversion,Title 38,Price,Before-After,Humorous,Close-up,11,0.9,14,sudden_anomaly
+V000440,B09,1,CR016,P091,CMP05,2025-03-24,9,Tutorial,video,Awareness,Homepage,False,False,Not enrolled,Awareness,Title 39,Benefit,POV,Emotional,Face-led,8,0.1,16,normal
+V000441,B08,4,CR029,P095,CMP05,2025-11-30,6,Promo,reel,Retention,Live,False,True,Authorization needed,Awareness,Title 40,CTA,Talking Head,Urgent,Wide,7,0.8,14,normal
+V000442,B09,3,CR020,P051,CMP02,2025-07-20,10,Review,video,Consideration,Stitching,False,False,Delivering,Awareness,Title 41,Benefit,Sketch,Calm,Hands-only,4,1.8,63,low_engagement_high_conversion
+V000443,B05,1,CR040,P016,CMP02,2025-12-30,7,Behind the Scenes,video,Conversion,Dark Post,False,True,Delivering,Awareness,Title 42,Price,Sketch,Emotional,Close-up,8,1.6,23,normal
+V000444,B04,1,CR030,P076,CMP07,2025-03-20,19,Tutorial,video,Retention,Live,True,True,Authorization needed,Conversion,Title 43,Social Proof,POV,Humorous,Wide,7,1.9,35,normal
+V000445,B08,1,CR033,P050,CMP03,2025-05-09,9,Promo,reel,Consideration,Upload,False,False,Authorization needed,Awareness,Title 44,Benefit,Demo,Emotional,Close-up,11,0.3,121,normal
+V000446,B02,2,CR053,P085,CMP05,2025-03-01,7,Education,photo,Conversion,Upload,True,True,Delivering,Consideration,Title 45,Price,Sketch,Emotional,Product-only,10,1.0,30,normal
+V000447,B03,1,CR019,P036,CMP03,2025-05-26,12,Behind the Scenes,video,Consideration,Upload,False,True,Not enrolled,Awareness,Title 46,None,POV,Urgent,Hands-only,7,1.2,49,low_engagement_high_conversion
+V000448,B07,1,CR089,P100,CMP03,2025-07-25,18,UGC,video,Conversion,Homepage,True,True,Authorization needed,Awareness,Title 47,Benefit,POV,Humorous,Wide,6,0.4,43,high_engagement_low_sales
+V000449,B07,4,CR073,P081,CMP02,2025-10-22,6,Education,video,Conversion,Homepage,False,True,Authorization needed,Conversion,Title 48,CTA,Demo,Urgent,Face-led,6,0.4,20,normal
+V000450,B02,4,CR077,P023,CMP08,2025-05-15,22,Product Showcase,video,Conversion,Upload,True,True,Delivering,Awareness,Title 49,Social Proof,Testimonial,Emotional,Lifestyle,6,1.6,63,normal
+V000451,B06,3,CR017,P073,CMP08,2025-10-09,11,Review,short,Awareness,Homepage,True,True,Not enrolled,Awareness,Title 00,Price,Demo,Calm,Product-only,3,1.3,17,normal
+V000452,B04,5,CR071,P029,CMP01,2025-08-17,15,Tutorial,video,Awareness,Upload,True,True,Not enrolled,Awareness,Title 01,None,Before-After,Aspirational,Lifestyle,3,1.3,77,normal
+V000453,B06,2,CR084,P035,CMP03,2025-04-17,22,Behind the Scenes,reel,Retention,Homepage,False,True,Delivering,Conversion,Title 02,Social Proof,Demo,Informative,Hands-only,9,0.5,20,high_gmv_high_refund
+V000454,B10,2,CR018,P026,CMP05,2025-11-29,10,Education,video,Retention,Dark Post,False,True,Authorization needed,Conversion,Title 03,Benefit,Demo,Calm,Hands-only,5,1.0,21,normal
+V000455,B01,2,CR076,P069,CMP04,2025-06-08,4,Behind the Scenes,video,Retention,Upload,True,True,Authorization needed,Awareness,Title 04,None,Demo,Humorous,Wide,6,0.0,14,normal
+V000456,B10,1,CR036,P027,CMP06,2025-02-25,17,Education,photo,Awareness,Upload,False,True,Not enrolled,Consideration,Title 05,None,Talking Head,Aspirational,Wide,9,0.3,16,seasonal_uplift
+V000457,B05,1,CR079,P064,CMP03,2025-12-18,0,Tutorial,video,Consideration,Upload,False,True,Delivering,Awareness,Title 06,Benefit,POV,Emotional,Lifestyle,8,1.0,22,normal
+V000458,B08,1,CR048,P059,CMP01,2025-11-30,10,Education,short,Conversion,Upload,False,True,Not enrolled,Consideration,Title 07,CTA,Sketch,Calm,Close-up,6,0.6,8,low_engagement_high_conversion
+V000459,B05,2,CR081,P076,CMP03,2025-01-19,23,Product Showcase,video,Conversion,Homepage,False,False,Delivering,Awareness,Title 08,Price,Before-After,Calm,Lifestyle,9,1.9,25,normal
+V000460,B04,1,CR015,P100,CMP05,2025-11-26,9,Review,photo,Awareness,Live,False,False,Delivering,Conversion,Title 09,Price,Unboxing,Urgent,Lifestyle,4,0.9,21,normal
+V000461,B08,1,CR039,P001,CMP02,2025-12-12,16,Product Showcase,video,Consideration,Dark Post,True,True,Delivering,Conversion,Title 10,CTA,Sketch,Emotional,Lifestyle,7,0.2,52,normal
+V000462,B07,2,CR028,P100,CMP07,2025-10-30,12,Education,video,Awareness,Homepage,False,True,Delivering,Awareness,Title 11,Social Proof,Demo,Calm,Face-led,3,0.0,40,high_views_low_clicks
+V000463,B02,1,CR025,P011,CMP01,2025-04-04,5,Behind the Scenes,short,Consideration,Live,True,False,Delivering,Awareness,Title 12,Benefit,Before-After,Emotional,Lifestyle,7,1.5,18,strong_product_low_distribution
+V000464,B08,1,CR031,P053,CMP01,2025-08-19,7,Promo,video,Awareness,Homepage,False,False,Delivering,Awareness,Title 13,Benefit,Testimonial,Urgent,Close-up,3,0.3,22,normal
+V000465,B08,3,CR039,P035,CMP05,2025-07-16,12,Education,video,Awareness,Stitching,False,True,Not enrolled,Awareness,Title 14,Price,Talking Head,Urgent,Product-only,11,0.4,25,normal
+V000466,B04,3,CR013,P064,CMP05,2025-08-15,2,UGC,photo,Awareness,Stitching,False,True,Delivering,Awareness,Title 15,None,Testimonial,Emotional,Face-led,8,0.8,85,normal
+V000467,B10,1,CR071,P073,CMP03,2025-08-14,9,Behind the Scenes,reel,Retention,Upload,False,True,Not enrolled,Awareness,Title 16,None,Testimonial,Humorous,Lifestyle,5,0.5,17,high_engagement_low_sales
+V000468,B07,1,CR056,P086,CMP03,2025-08-22,9,Review,reel,Conversion,Homepage,False,True,Delivering,Conversion,Title 17,Social Proof,Demo,Informative,Close-up,8,1.2,18,low_engagement_high_conversion
+V000469,B04,1,CR083,P041,CMP01,2025-07-07,20,Promo,reel,Retention,Homepage,False,False,Authorization needed,Awareness,Title 18,None,Before-After,Aspirational,Lifestyle,6,1.0,14,high_ctr_low_order
+V000470,B01,2,CR071,P094,CMP06,2025-09-10,2,Education,short,Consideration,Stitching,True,True,Not enrolled,Conversion,Title 19,Social Proof,Demo,Urgent,Face-led,7,0.2,11,sudden_anomaly
+V000471,B07,3,CR015,P033,CMP04,2025-07-12,20,Promo,live_clip,Consideration,Stitching,True,True,Not enrolled,Awareness,Title 20,Price,Unboxing,Urgent,Close-up,4,1.6,37,normal
+V000472,B03,1,CR007,P021,CMP01,2025-01-07,9,Tutorial,reel,Consideration,Upload,False,True,Authorization needed,Consideration,Title 21,CTA,Demo,Informative,Face-led,7,0.9,35,low_engagement_high_conversion
+V000473,B08,2,CR043,P038,CMP04,2025-01-13,15,Promo,video,Consideration,Upload,False,False,Not enrolled,Awareness,Title 22,Social Proof,POV,Calm,Close-up,3,1.2,74,high_engagement_low_sales
+V000474,B06,1,CR049,P053,CMP08,2025-12-16,13,Promo,video,Consideration,Homepage,False,True,Delivering,Conversion,Title 23,CTA,Before-After,Emotional,Close-up,4,0.0,62,normal
+V000475,B05,1,CR025,P067,CMP03,2025-11-28,7,Behind the Scenes,reel,Conversion,Live,True,False,Delivering,Awareness,Title 24,CTA,Testimonial,Informative,Face-led,8,1.3,160,sudden_anomaly
+V000476,B02,5,CR079,P084,CMP08,2025-08-02,22,Review,short,Conversion,Stitching,False,True,Delivering,Awareness,Title 25,Price,POV,Humorous,Product-only,7,0.6,28,normal
+V000477,B08,1,CR059,P023,CMP03,2025-03-05,5,Review,video,Conversion,Live,True,True,Delivering,Consideration,Title 26,Benefit,Before-After,Emotional,Close-up,5,1.0,25,high_gmv_high_refund
+V000478,B02,1,CR075,P031,CMP02,2025-10-13,0,Review,video,Awareness,Live,True,True,Delivering,Consideration,Title 27,CTA,Sketch,Urgent,Wide,3,0.6,12,high_gmv_high_refund
+V000479,B05,1,CR011,P094,CMP03,2025-02-22,18,Product Showcase,video,Consideration,Homepage,True,True,Delivering,Consideration,Title 28,Benefit,Talking Head,Informative,Hands-only,6,2.0,49,sudden_anomaly
+V000480,B09,2,CR082,P044,CMP03,2025-05-18,14,Product Showcase,reel,Awareness,Stitching,False,False,Not enrolled,Awareness,Title 29,None,Talking Head,Informative,Face-led,11,0.5,33,normal
+V000481,B10,4,CR021,P025,CMP01,2025-05-01,21,Product Showcase,short,Awareness,Stitching,False,True,Not enrolled,Awareness,Title 30,Social Proof,Unboxing,Informative,Close-up,9,1.8,47,normal
+V000482,B10,5,CR045,P099,CMP05,2025-01-05,10,Promo,video,Conversion,Stitching,False,True,Not enrolled,Conversion,Title 31,None,Unboxing,Informative,Face-led,3,1.8,13,strong_product_low_distribution
+V000483,B10,1,CR044,P045,CMP03,2025-10-22,0,Tutorial,reel,Consideration,Dark Post,False,True,Not enrolled,Consideration,Title 32,Social Proof,Before-After,Calm,Hands-only,11,0.8,38,high_views_low_clicks
+V000484,B06,1,CR083,P099,CMP06,2025-07-06,0,Behind the Scenes,short,Conversion,Stitching,False,True,Delivering,Consideration,Title 33,Social Proof,Talking Head,Emotional,Lifestyle,6,0.6,35,normal
+V000485,B03,2,CR028,P092,CMP04,2025-04-26,10,Promo,photo,Awareness,Stitching,False,True,Delivering,Awareness,Title 34,None,POV,Emotional,Wide,8,0.8,33,high_views_low_clicks
+V000486,B09,1,CR025,P091,CMP04,2025-07-05,5,Product Showcase,video,Retention,Homepage,False,False,Authorization needed,Awareness,Title 35,CTA,Before-After,Humorous,Hands-only,3,2.0,19,normal
+V000487,B09,3,CR034,P059,CMP04,2025-01-01,22,Product Showcase,photo,Retention,Dark Post,False,True,Authorization needed,Conversion,Title 36,CTA,Unboxing,Urgent,Close-up,5,1.2,69,high_engagement_low_sales
+V000488,B10,2,CR037,P080,CMP02,2025-06-09,2,Tutorial,reel,Consideration,Homepage,False,True,Delivering,Consideration,Title 37,Price,Before-After,Aspirational,Lifestyle,10,1.1,126,underperforming_creative
+V000489,B07,1,CR019,P097,CMP06,2025-07-09,21,Behind the Scenes,short,Conversion,Live,True,True,Delivering,Awareness,Title 38,Social Proof,Unboxing,Calm,Lifestyle,5,0.1,14,normal
+V000490,B02,3,CR018,P027,CMP01,2025-05-04,5,Product Showcase,video,Awareness,Upload,True,True,Delivering,Conversion,Title 39,None,Sketch,Emotional,Hands-only,4,1.7,50,normal
+V000491,B06,1,CR024,P004,CMP06,2025-10-31,2,UGC,reel,Conversion,Dark Post,False,True,Delivering,Consideration,Title 40,Price,POV,Informative,Hands-only,3,0.2,8,seasonal_uplift
+V000492,B05,1,CR047,P033,CMP08,2025-04-02,6,Product Showcase,reel,Conversion,Dark Post,False,True,Delivering,Awareness,Title 41,Social Proof,Unboxing,Emotional,Lifestyle,11,0.1,48,high_views_low_clicks
+V000493,B09,2,CR035,P064,CMP07,2025-02-20,3,Tutorial,video,Conversion,Homepage,False,True,Delivering,Awareness,Title 42,CTA,Demo,Humorous,Wide,10,0.5,8,underperforming_creative
+V000494,B04,1,CR040,P055,CMP04,2025-07-12,9,Behind the Scenes,video,Conversion,Dark Post,False,False,Authorization needed,Consideration,Title 43,None,Testimonial,Humorous,Wide,3,1.0,21,normal
+V000495,B04,2,CR072,P009,CMP03,2025-11-20,7,Promo,reel,Consideration,Live,True,False,Not enrolled,Awareness,Title 44,None,Demo,Calm,Wide,11,1.8,12,organic_vs_paid
+V000496,B01,2,CR025,P057,CMP07,2025-05-17,12,Review,reel,Conversion,Homepage,False,False,Authorization needed,Consideration,Title 45,Price,Talking Head,Aspirational,Product-only,10,1.6,26,normal
+V000497,B09,5,CR091,P018,CMP03,2025-01-18,12,UGC,video,Conversion,Homepage,False,True,Not enrolled,Consideration,Title 46,None,Talking Head,Aspirational,Wide,6,0.4,54,normal
+V000498,B08,5,CR076,P051,CMP04,2025-12-21,0,Tutorial,video,Awareness,Live,False,True,Not enrolled,Awareness,Title 47,None,POV,Urgent,Close-up,8,0.7,8,normal
+V000499,B01,1,CR018,P058,CMP07,2025-06-12,2,Review,video,Awareness,Stitching,True,False,Delivering,Conversion,Title 48,Benefit,Before-After,Aspirational,Close-up,5,1.6,23,high_views_low_clicks
+V000500,B05,1,CR032,P064,CMP08,2025-03-05,3,UGC,photo,Conversion,Homepage,True,True,Authorization needed,Awareness,Title 49,None,Talking Head,Emotional,Lifestyle,5,1.1,21,sudden_anomaly
+V000501,B05,2,CR019,P042,CMP08,2025-08-13,4,Promo,photo,Consideration,Stitching,False,True,Delivering,Awareness,Title 00,Price,POV,Informative,Lifestyle,9,0.3,91,high_gmv_high_refund
+V000502,B05,5,CR028,P041,CMP01,2025-04-27,2,Behind the Scenes,video,Consideration,Upload,False,True,Authorization needed,Consideration,Title 01,Price,Before-After,Informative,Lifestyle,4,0.8,41,low_engagement_high_conversion
+V000503,B10,1,CR037,P068,CMP08,2025-12-09,7,UGC,video,Retention,Dark Post,False,False,Delivering,Consideration,Title 02,Social Proof,Testimonial,Informative,Wide,6,1.3,13,normal
+V000504,B02,1,CR014,P075,CMP01,2025-04-18,13,UGC,video,Conversion,Dark Post,False,True,Not enrolled,Awareness,Title 03,Social Proof,Testimonial,Calm,Hands-only,6,1.9,22,normal
+V000505,B04,1,CR002,P081,CMP05,2025-07-20,7,Product Showcase,video,Consideration,Upload,False,True,Not enrolled,Consideration,Title 04,Social Proof,Talking Head,Humorous,Hands-only,4,1.3,89,normal
+V000506,B02,1,CR044,P034,CMP08,2025-07-18,7,Education,live_clip,Consideration,Stitching,False,True,Delivering,Conversion,Title 05,Price,Sketch,Aspirational,Face-led,10,0.0,49,normal
+V000507,B03,2,CR071,P043,CMP06,2025-03-30,11,Review,reel,Consideration,Live,False,True,Delivering,Conversion,Title 06,Benefit,Sketch,Calm,Close-up,9,1.4,16,normal
+V000508,B10,1,CR031,P034,CMP08,2025-07-02,13,UGC,video,Conversion,Dark Post,False,True,Delivering,Conversion,Title 07,Benefit,Demo,Emotional,Face-led,10,0.5,25,underperforming_creative
+V000509,B10,2,CR087,P053,CMP03,2025-02-09,7,UGC,video,Consideration,Dark Post,False,True,Not enrolled,Awareness,Title 08,Social Proof,Before-After,Calm,Close-up,7,1.7,25,high_ctr_low_order
+V000510,B01,3,CR037,P013,CMP03,2025-08-23,5,Product Showcase,video,Consideration,Homepage,False,True,Authorization needed,Awareness,Title 09,CTA,Unboxing,Humorous,Wide,4,0.8,21,high_views_low_clicks
+V000511,B07,3,CR091,P044,CMP03,2025-10-04,9,Review,short,Conversion,Upload,False,False,Delivering,Consideration,Title 10,Social Proof,Demo,Emotional,Wide,5,0.4,9,normal
+V000512,B03,1,CR024,P019,CMP03,2025-12-13,0,Promo,reel,Conversion,Stitching,False,False,Not enrolled,Awareness,Title 11,Benefit,POV,Humorous,Product-only,6,0.9,19,normal
+V000513,B02,1,CR054,P054,CMP06,2025-04-29,11,UGC,reel,Conversion,Dark Post,False,True,Delivering,Consideration,Title 12,Social Proof,Demo,Humorous,Lifestyle,11,0.5,79,normal
+V000514,B03,2,CR077,P086,CMP04,2025-04-15,22,Product Showcase,video,Awareness,Upload,False,False,Delivering,Awareness,Title 13,CTA,Testimonial,Humorous,Product-only,5,0.5,23,normal
+V000515,B02,3,CR006,P099,CMP06,2025-07-20,9,Review,photo,Conversion,Dark Post,False,True,Delivering,Awareness,Title 14,CTA,POV,Calm,Hands-only,9,1.1,28,normal
+V000516,B05,1,CR094,P045,CMP04,2025-09-10,2,Promo,video,Consideration,Homepage,False,False,Authorization needed,Awareness,Title 15,CTA,Sketch,Calm,Face-led,4,1.5,33,normal
+V000517,B10,3,CR037,P006,CMP03,2025-12-29,16,Tutorial,short,Awareness,Stitching,False,True,Delivering,Awareness,Title 16,Price,Talking Head,Aspirational,Face-led,11,1.7,142,normal
+V000518,B06,1,CR050,P023,CMP02,2025-01-10,3,UGC,live_clip,Conversion,Stitching,False,True,Delivering,Awareness,Title 17,CTA,Talking Head,Aspirational,Close-up,8,0.8,30,high_ctr_low_order
+V000519,B08,3,CR063,P011,CMP05,2025-03-28,4,UGC,video,Conversion,Stitching,False,True,Delivering,Consideration,Title 18,Price,Demo,Aspirational,Lifestyle,6,0.1,64,normal
+V000520,B05,1,CR065,P076,CMP08,2025-04-06,3,Education,live_clip,Consideration,Stitching,False,True,Not enrolled,Consideration,Title 19,CTA,Unboxing,Aspirational,Lifestyle,6,1.0,20,normal
+V000521,B01,1,CR003,P099,CMP07,2025-04-04,21,Behind the Scenes,video,Conversion,Live,False,True,Authorization needed,Awareness,Title 20,Price,POV,Humorous,Wide,6,0.9,25,normal
+V000522,B01,1,CR087,P056,CMP03,2025-06-19,23,Education,reel,Awareness,Dark Post,False,True,Not enrolled,Awareness,Title 21,CTA,Demo,Calm,Close-up,5,0.4,30,normal
+V000523,B03,1,CR063,P018,CMP04,2025-11-15,13,Review,video,Awareness,Dark Post,False,True,Authorization needed,Conversion,Title 22,Benefit,Sketch,Calm,Close-up,8,1.8,17,normal
+V000524,B03,1,CR100,P003,CMP06,2025-01-12,14,Education,video,Consideration,Stitching,False,True,Not enrolled,Awareness,Title 23,CTA,Talking Head,Humorous,Face-led,10,1.9,26,normal
+V000525,B09,1,CR048,P098,CMP05,2025-10-25,15,Tutorial,video,Consideration,Homepage,True,True,Delivering,Consideration,Title 24,Price,Demo,Humorous,Close-up,5,0.1,56,high_engagement_low_sales
+V000526,B09,1,CR062,P032,CMP01,2025-08-14,14,Product Showcase,video,Conversion,Homepage,False,False,Not enrolled,Consideration,Title 25,CTA,Sketch,Aspirational,Close-up,9,1.6,17,normal
+V000527,B09,2,CR045,P012,CMP05,2025-08-13,13,Tutorial,video,Conversion,Stitching,False,True,Delivering,Consideration,Title 26,Social Proof,POV,Aspirational,Face-led,8,1.3,30,sudden_anomaly
+V000528,B07,1,CR089,P018,CMP01,2025-09-05,23,Promo,video,Conversion,Stitching,True,False,Delivering,Conversion,Title 27,None,POV,Informative,Close-up,9,0.5,49,normal
+V000529,B06,2,CR084,P026,CMP01,2025-02-12,17,Promo,reel,Awareness,Upload,False,True,Delivering,Consideration,Title 28,Price,Unboxing,Humorous,Close-up,9,1.3,17,normal
+V000530,B07,3,CR091,P066,CMP06,2025-09-30,2,Behind the Scenes,video,Consideration,Homepage,False,True,Delivering,Conversion,Title 29,CTA,Talking Head,Emotional,Close-up,3,0.3,65,normal
+V000531,B05,1,CR051,P090,CMP01,2025-04-01,9,Behind the Scenes,video,Awareness,Live,True,True,Not enrolled,Conversion,Title 30,Social Proof,Before-After,Humorous,Product-only,3,0.1,32,normal
+V000532,B07,1,CR080,P028,CMP03,2025-07-08,23,UGC,photo,Conversion,Stitching,False,True,Not enrolled,Awareness,Title 31,CTA,POV,Calm,Hands-only,11,2.0,27,normal
+V000533,B08,3,CR036,P069,CMP05,2025-09-05,9,Product Showcase,photo,Awareness,Homepage,False,True,Not enrolled,Awareness,Title 32,Benefit,Talking Head,Emotional,Wide,4,1.3,8,underperforming_creative
+V000534,B08,3,CR047,P007,CMP06,2025-08-09,4,UGC,video,Consideration,Dark Post,False,False,Delivering,Awareness,Title 33,Price,Sketch,Humorous,Face-led,8,0.5,23,normal
+V000535,B07,1,CR077,P002,CMP04,2025-04-28,20,Behind the Scenes,video,Conversion,Dark Post,False,True,Not enrolled,Awareness,Title 34,Social Proof,Sketch,Aspirational,Wide,9,0.9,39,low_engagement_high_conversion
+V000536,B01,3,CR009,P006,CMP01,2025-05-25,14,Education,reel,Conversion,Stitching,False,False,Not enrolled,Consideration,Title 35,Social Proof,POV,Calm,Face-led,7,1.9,102,normal
+V000537,B08,1,CR072,P093,CMP07,2025-06-23,13,Product Showcase,short,Awareness,Stitching,False,True,Delivering,Awareness,Title 36,Social Proof,Demo,Aspirational,Hands-only,3,0.9,45,normal
+V000538,B04,1,CR002,P059,CMP08,2025-01-16,10,UGC,video,Awareness,Stitching,False,True,Authorization needed,Awareness,Title 37,Price,Demo,Aspirational,Product-only,3,1.8,66,normal
+V000539,B08,2,CR059,P081,CMP08,2025-09-23,2,Review,short,Conversion,Stitching,True,True,Authorization needed,Awareness,Title 38,Benefit,Demo,Humorous,Face-led,9,1.7,13,normal
+V000540,B06,1,CR048,P003,CMP06,2025-02-06,9,Promo,video,Consideration,Live,False,False,Delivering,Consideration,Title 39,Price,Before-After,Calm,Product-only,11,0.7,27,normal
+V000541,B09,2,CR047,P003,CMP04,2025-06-17,10,Behind the Scenes,video,Awareness,Live,False,True,Authorization needed,Consideration,Title 40,Social Proof,Unboxing,Calm,Wide,6,1.4,70,seasonal_uplift
+V000542,B04,1,CR050,P085,CMP08,2025-08-28,22,Education,short,Conversion,Stitching,False,True,Not enrolled,Conversion,Title 41,Social Proof,Talking Head,Calm,Close-up,7,1.3,16,high_ctr_low_order
+V000543,B10,2,CR050,P011,CMP04,2025-01-30,7,UGC,reel,Consideration,Live,False,True,Delivering,Awareness,Title 42,None,Unboxing,Informative,Face-led,11,1.5,59,organic_vs_paid
+V000544,B09,1,CR041,P016,CMP02,2025-12-30,3,Product Showcase,short,Consideration,Live,False,True,Delivering,Awareness,Title 43,Price,Demo,Emotional,Close-up,10,0.7,50,normal
+V000545,B04,1,CR046,P052,CMP07,2025-05-18,10,Promo,video,Awareness,Live,False,False,Authorization needed,Conversion,Title 44,Benefit,Unboxing,Aspirational,Hands-only,7,0.1,36,high_views_low_clicks
+V000546,B05,1,CR057,P061,CMP03,2025-01-06,23,Review,video,Consideration,Dark Post,True,False,Not enrolled,Consideration,Title 45,Benefit,Before-After,Humorous,Face-led,8,0.3,24,high_engagement_low_sales
+V000547,B06,1,CR077,P023,CMP08,2025-08-29,11,Behind the Scenes,video,Awareness,Stitching,False,False,Not enrolled,Consideration,Title 46,Benefit,Testimonial,Urgent,Product-only,11,1.2,15,low_engagement_high_conversion
+V000548,B08,2,CR056,P045,CMP03,2025-07-23,9,Promo,video,Awareness,Dark Post,False,False,Not enrolled,Consideration,Title 47,Price,Before-After,Calm,Face-led,10,1.6,104,organic_vs_paid
+V000549,B07,1,CR065,P068,CMP07,2025-08-22,16,Review,video,Consideration,Homepage,False,False,Authorization needed,Awareness,Title 48,CTA,Testimonial,Calm,Lifestyle,6,1.5,47,low_engagement_high_conversion
+V000550,B09,1,CR084,P045,CMP05,2025-10-02,15,Tutorial,reel,Consideration,Homepage,False,True,Authorization needed,Conversion,Title 49,Social Proof,Demo,Urgent,Face-led,9,1.2,38,underperforming_creative
+V000551,B04,1,CR099,P039,CMP04,2025-06-23,7,Product Showcase,reel,Conversion,Upload,False,True,Authorization needed,Consideration,Title 00,Social Proof,Talking Head,Calm,Hands-only,5,0.2,22,high_gmv_high_refund
+V000552,B06,1,CR011,P008,CMP03,2025-10-29,23,Behind the Scenes,reel,Retention,Stitching,False,True,Authorization needed,Consideration,Title 01,Benefit,Demo,Aspirational,Wide,11,0.0,31,normal
+V000553,B05,3,CR072,P046,CMP07,2025-05-16,14,Education,video,Awareness,Live,False,True,Delivering,Consideration,Title 02,Social Proof,Before-After,Calm,Product-only,3,1.6,34,high_ctr_low_order
+V000554,B10,1,CR023,P081,CMP01,2025-07-18,1,UGC,video,Awareness,Upload,True,True,Authorization needed,Awareness,Title 03,CTA,Testimonial,Humorous,Product-only,5,1.1,40,normal
+V000555,B04,5,CR020,P063,CMP04,2025-02-27,9,Promo,reel,Conversion,Homepage,False,True,Not enrolled,Awareness,Title 04,None,Demo,Informative,Wide,6,1.6,50,sudden_anomaly
+V000556,B06,1,CR080,P090,CMP03,2025-08-15,22,Tutorial,video,Retention,Live,False,False,Authorization needed,Consideration,Title 05,CTA,POV,Informative,Close-up,4,0.3,17,high_views_low_clicks
+V000557,B02,2,CR007,P013,CMP05,2025-04-06,9,Review,live_clip,Conversion,Stitching,False,False,Not enrolled,Consideration,Title 06,Price,Sketch,Emotional,Close-up,8,0.8,11,normal
+V000558,B09,1,CR085,P002,CMP03,2025-09-12,13,Education,video,Awareness,Stitching,False,True,Authorization needed,Awareness,Title 07,CTA,Before-After,Emotional,Face-led,9,1.8,32,normal
+V000559,B04,1,CR078,P055,CMP06,2025-10-20,14,Education,reel,Awareness,Live,True,False,Delivering,Awareness,Title 08,CTA,Before-After,Informative,Face-led,11,0.3,9,normal
+V000560,B04,3,CR100,P018,CMP04,2025-11-10,16,UGC,live_clip,Awareness,Upload,False,True,Delivering,Conversion,Title 09,Social Proof,Testimonial,Calm,Close-up,7,0.1,24,normal
+V000561,B06,5,CR067,P060,CMP02,2025-12-06,20,Tutorial,reel,Conversion,Homepage,False,True,Delivering,Awareness,Title 10,Social Proof,POV,Humorous,Close-up,8,1.3,21,normal
+V000562,B05,3,CR088,P091,CMP02,2025-02-14,3,Education,reel,Consideration,Homepage,False,True,Delivering,Awareness,Title 11,Social Proof,Demo,Calm,Face-led,8,1.2,42,high_gmv_high_refund
+V000563,B09,1,CR012,P034,CMP06,2025-02-20,12,Behind the Scenes,reel,Consideration,Stitching,True,True,Delivering,Consideration,Title 12,Benefit,Testimonial,Urgent,Hands-only,3,1.9,120,high_engagement_low_sales
+V000564,B06,1,CR089,P055,CMP03,2025-12-05,12,Product Showcase,video,Consideration,Homepage,True,True,Delivering,Conversion,Title 13,Benefit,Before-After,Aspirational,Hands-only,9,1.8,8,strong_product_low_distribution
+V000565,B06,2,CR017,P069,CMP03,2025-05-20,3,Education,reel,Awareness,Homepage,False,True,Delivering,Consideration,Title 14,Benefit,Talking Head,Humorous,Wide,3,1.5,147,normal
+V000566,B02,1,CR032,P016,CMP06,2025-01-10,16,Review,live_clip,Consideration,Upload,False,True,Delivering,Conversion,Title 15,Social Proof,POV,Informative,Product-only,7,0.0,25,normal
+V000567,B01,2,CR013,P090,CMP03,2025-04-15,2,Promo,photo,Awareness,Homepage,True,True,Not enrolled,Awareness,Title 16,Price,Testimonial,Aspirational,Product-only,11,1.0,38,normal
+V000568,B04,2,CR041,P021,CMP04,2025-11-02,10,Product Showcase,video,Consideration,Homepage,True,False,Not enrolled,Conversion,Title 17,Benefit,Unboxing,Emotional,Close-up,10,1.8,11,underperforming_creative
+V000569,B10,2,CR075,P081,CMP02,2025-05-10,7,Promo,video,Conversion,Stitching,False,True,Delivering,Conversion,Title 18,CTA,Sketch,Urgent,Close-up,7,0.9,60,normal
+V000570,B10,3,CR027,P066,CMP03,2025-01-29,3,Promo,short,Conversion,Homepage,True,True,Delivering,Consideration,Title 19,None,Demo,Humorous,Face-led,5,1.9,31,normal
+V000571,B07,2,CR083,P015,CMP06,2025-09-21,19,Promo,reel,Awareness,Dark Post,False,True,Delivering,Consideration,Title 20,CTA,POV,Calm,Face-led,10,1.3,29,normal
+V000572,B07,1,CR061,P073,CMP05,2025-03-13,5,Education,video,Conversion,Live,False,True,Delivering,Awareness,Title 21,Price,Before-After,Informative,Close-up,10,0.2,8,high_views_low_clicks
+V000573,B04,1,CR063,P020,CMP08,2025-05-09,6,Behind the Scenes,video,Conversion,Upload,True,True,Delivering,Awareness,Title 22,Price,Demo,Aspirational,Close-up,6,1.0,32,normal
+V000574,B02,2,CR094,P060,CMP07,2025-01-02,20,Education,video,Awareness,Live,False,True,Delivering,Awareness,Title 23,CTA,Unboxing,Emotional,Product-only,3,1.4,54,low_engagement_high_conversion
+V000575,B01,1,CR044,P096,CMP01,2025-08-08,21,Education,video,Awareness,Dark Post,True,True,Delivering,Awareness,Title 24,None,Demo,Informative,Hands-only,8,0.1,25,high_gmv_high_refund
+V000576,B04,1,CR035,P096,CMP04,2025-06-12,0,Behind the Scenes,video,Consideration,Upload,False,True,Not enrolled,Conversion,Title 25,None,Sketch,Urgent,Close-up,8,0.7,68,high_gmv_high_refund
+V000577,B04,1,CR100,P088,CMP03,2025-11-13,6,Promo,video,Awareness,Dark Post,False,True,Authorization needed,Awareness,Title 26,Benefit,POV,Emotional,Face-led,11,1.4,66,normal
+V000578,B02,2,CR056,P050,CMP05,2025-05-03,17,Promo,video,Awareness,Dark Post,False,True,Not enrolled,Consideration,Title 27,Benefit,Before-After,Emotional,Close-up,11,0.3,19,normal
+V000579,B03,3,CR062,P056,CMP03,2025-03-16,18,Review,photo,Awareness,Homepage,False,True,Delivering,Awareness,Title 28,None,POV,Aspirational,Wide,5,0.7,92,normal
+V000580,B01,2,CR030,P031,CMP08,2025-03-02,23,Education,video,Awareness,Live,True,True,Delivering,Awareness,Title 29,Price,Unboxing,Emotional,Product-only,5,1.4,31,normal
+V000581,B07,1,CR022,P093,CMP03,2025-03-15,13,Product Showcase,video,Consideration,Homepage,False,True,Not enrolled,Awareness,Title 30,Price,Testimonial,Emotional,Wide,11,1.6,31,high_ctr_low_order
+V000582,B10,1,CR017,P048,CMP05,2025-06-14,0,Review,video,Consideration,Dark Post,False,True,Delivering,Awareness,Title 31,Benefit,Demo,Urgent,Close-up,5,1.0,32,normal
+V000583,B07,1,CR023,P078,CMP01,2025-02-01,20,Tutorial,video,Awareness,Stitching,False,True,Authorization needed,Consideration,Title 32,Price,Sketch,Informative,Lifestyle,7,1.9,31,normal
+V000584,B05,1,CR020,P036,CMP08,2025-05-27,3,Behind the Scenes,photo,Conversion,Stitching,False,True,Not enrolled,Conversion,Title 33,None,Unboxing,Calm,Wide,5,1.9,8,normal
+V000585,B05,2,CR075,P075,CMP08,2025-11-08,2,Product Showcase,photo,Awareness,Dark Post,True,True,Authorization needed,Awareness,Title 34,Benefit,Testimonial,Informative,Face-led,6,0.9,26,high_engagement_low_sales
+V000586,B04,2,CR006,P023,CMP07,2025-10-08,16,Promo,video,Awareness,Dark Post,False,True,Delivering,Conversion,Title 35,Social Proof,Demo,Informative,Product-only,8,0.3,12,normal
+V000587,B02,1,CR063,P074,CMP03,2025-08-21,14,UGC,video,Awareness,Dark Post,False,True,Authorization needed,Consideration,Title 36,Benefit,Demo,Humorous,Lifestyle,5,1.5,94,high_ctr_low_order
+V000588,B06,1,CR095,P005,CMP01,2025-11-22,1,Behind the Scenes,video,Conversion,Live,False,True,Delivering,Consideration,Title 37,Price,Testimonial,Emotional,Product-only,6,0.5,91,normal
+V000589,B06,1,CR077,P011,CMP06,2025-10-12,4,Education,video,Retention,Stitching,False,True,Delivering,Awareness,Title 38,Benefit,Testimonial,Urgent,Hands-only,6,1.7,54,organic_vs_paid
+V000590,B01,3,CR041,P036,CMP04,2025-08-27,14,UGC,video,Consideration,Live,False,False,Delivering,Awareness,Title 39,None,POV,Calm,Lifestyle,3,1.2,25,high_ctr_low_order
+V000591,B05,2,CR006,P049,CMP08,2025-11-12,6,Behind the Scenes,video,Awareness,Live,True,False,Not enrolled,Conversion,Title 40,Price,Unboxing,Aspirational,Close-up,10,0.8,15,normal
+V000592,B03,1,CR084,P072,CMP06,2025-02-15,16,Review,video,Awareness,Upload,False,False,Authorization needed,Consideration,Title 41,Benefit,Before-After,Calm,Wide,11,1.1,19,normal
+V000593,B02,3,CR001,P036,CMP05,2025-10-26,9,Behind the Scenes,reel,Awareness,Live,False,True,Delivering,Awareness,Title 42,Benefit,Sketch,Informative,Wide,7,1.1,117,normal
+V000594,B08,1,CR069,P002,CMP08,2025-04-18,14,Education,video,Conversion,Homepage,False,True,Delivering,Conversion,Title 43,Benefit,POV,Calm,Face-led,4,1.8,18,normal
+V000595,B06,1,CR068,P033,CMP07,2025-09-25,11,Product Showcase,video,Awareness,Live,False,True,Authorization needed,Awareness,Title 44,Social Proof,Demo,Informative,Lifestyle,8,0.4,8,normal
+V000596,B07,4,CR020,P044,CMP04,2025-11-30,8,UGC,video,Retention,Stitching,False,True,Not enrolled,Consideration,Title 45,CTA,Talking Head,Informative,Product-only,7,1.9,62,underperforming_creative
+V000597,B08,1,CR074,P055,CMP01,2025-07-01,8,Tutorial,video,Consideration,Upload,False,True,Delivering,Awareness,Title 46,None,Talking Head,Emotional,Lifestyle,7,0.1,86,high_engagement_low_sales
+V000598,B10,1,CR018,P065,CMP01,2025-02-02,16,UGC,video,Consideration,Dark Post,False,True,Delivering,Conversion,Title 47,Benefit,Before-After,Urgent,Close-up,8,1.5,96,normal
+V000599,B09,2,CR023,P025,CMP04,2025-05-16,12,Product Showcase,video,Conversion,Homepage,False,True,Not enrolled,Awareness,Title 48,Benefit,Sketch,Informative,Product-only,9,1.8,62,high_engagement_low_sales
+V000600,B07,1,CR082,P062,CMP05,2025-05-29,14,Behind the Scenes,video,Awareness,Live,True,True,Not enrolled,Awareness,Title 49,None,Unboxing,Aspirational,Product-only,3,0.8,69,normal
+V000601,B09,2,CR098,P064,CMP01,2025-12-08,13,Behind the Scenes,video,Conversion,Stitching,False,True,Not enrolled,Consideration,Title 00,Price,Sketch,Informative,Hands-only,3,0.1,31,organic_vs_paid
+V000602,B05,1,CR027,P078,CMP02,2025-12-11,4,Review,short,Awareness,Homepage,False,True,Delivering,Awareness,Title 01,Social Proof,Unboxing,Emotional,Close-up,3,1.6,8,normal
+V000603,B10,1,CR093,P053,CMP06,2025-07-27,21,UGC,photo,Conversion,Upload,False,False,Delivering,Conversion,Title 02,Price,Demo,Urgent,Close-up,4,1.7,31,high_gmv_high_refund
+V000604,B08,1,CR092,P082,CMP07,2025-12-13,13,UGC,video,Consideration,Homepage,False,True,Delivering,Consideration,Title 03,Benefit,POV,Emotional,Lifestyle,11,0.7,46,high_views_low_clicks
+V000605,B07,1,CR077,P023,CMP01,2025-06-09,17,Behind the Scenes,video,Awareness,Stitching,False,True,Delivering,Awareness,Title 04,Price,POV,Emotional,Wide,9,1.0,27,normal
+V000606,B10,1,CR015,P072,CMP05,2025-05-31,21,Tutorial,short,Conversion,Upload,False,False,Not enrolled,Awareness,Title 05,None,Testimonial,Aspirational,Face-led,8,1.6,26,normal
+V000607,B06,1,CR030,P005,CMP01,2025-11-02,22,Product Showcase,reel,Awareness,Upload,False,True,Delivering,Conversion,Title 06,Price,POV,Emotional,Lifestyle,9,0.4,15,normal
+V000608,B08,3,CR068,P011,CMP06,2025-09-01,16,Tutorial,video,Awareness,Stitching,True,True,Authorization needed,Consideration,Title 07,CTA,Before-After,Humorous,Hands-only,3,1.3,15,underperforming_creative
+V000609,B03,1,CR100,P087,CMP07,2025-07-10,18,Review,video,Conversion,Dark Post,False,True,Not enrolled,Conversion,Title 08,Social Proof,Sketch,Calm,Wide,4,0.9,108,normal
+V000610,B10,1,CR082,P048,CMP07,2025-06-16,11,Promo,video,Consideration,Live,False,True,Not enrolled,Awareness,Title 09,CTA,Before-After,Calm,Hands-only,10,0.3,111,low_engagement_high_conversion
+V000611,B07,1,CR043,P063,CMP05,2025-09-15,17,Tutorial,reel,Conversion,Homepage,False,True,Authorization needed,Conversion,Title 10,Social Proof,Testimonial,Informative,Wide,7,1.7,30,high_views_low_clicks
+V000612,B08,1,CR024,P061,CMP06,2025-10-03,7,Behind the Scenes,video,Consideration,Homepage,False,False,Not enrolled,Consideration,Title 11,CTA,Sketch,Aspirational,Wide,7,0.6,36,strong_product_low_distribution
+V000613,B05,1,CR097,P070,CMP08,2025-06-29,17,Promo,video,Consideration,Homepage,False,False,Delivering,Consideration,Title 12,CTA,POV,Emotional,Product-only,9,1.9,15,normal
+V000614,B09,2,CR028,P025,CMP05,2025-01-12,2,Behind the Scenes,video,Awareness,Live,True,False,Delivering,Awareness,Title 13,Benefit,Demo,Humorous,Hands-only,3,1.1,47,normal
+V000615,B01,1,CR035,P018,CMP04,2025-02-07,21,Tutorial,video,Awareness,Stitching,False,False,Delivering,Awareness,Title 14,None,Talking Head,Informative,Product-only,10,1.0,103,high_gmv_high_refund
+V000616,B02,3,CR097,P005,CMP07,2025-02-22,5,Promo,video,Retention,Homepage,True,True,Not enrolled,Conversion,Title 15,Benefit,Talking Head,Calm,Product-only,9,0.8,10,normal
+V000617,B06,4,CR057,P087,CMP05,2025-06-18,15,Tutorial,reel,Awareness,Homepage,False,False,Not enrolled,Conversion,Title 16,Social Proof,Unboxing,Informative,Face-led,6,0.8,41,underperforming_creative
+V000618,B08,1,CR027,P023,CMP07,2025-08-13,0,Promo,reel,Consideration,Homepage,False,True,Delivering,Awareness,Title 17,Benefit,Testimonial,Emotional,Face-led,7,1.6,44,normal
+V000619,B09,1,CR001,P058,CMP05,2025-10-21,3,Education,video,Awareness,Live,False,True,Delivering,Conversion,Title 18,CTA,Sketch,Calm,Wide,3,1.4,43,normal
+V000620,B05,1,CR043,P046,CMP07,2025-03-26,23,Tutorial,video,Awareness,Stitching,False,False,Delivering,Awareness,Title 19,None,POV,Aspirational,Face-led,4,1.5,95,high_views_low_clicks
+V000621,B07,2,CR099,P017,CMP01,2025-10-15,20,Behind the Scenes,short,Consideration,Homepage,False,False,Delivering,Awareness,Title 20,Price,Unboxing,Emotional,Product-only,5,0.8,125,normal
+V000622,B06,1,CR044,P042,CMP01,2025-09-01,5,Behind the Scenes,video,Conversion,Dark Post,False,False,Not enrolled,Awareness,Title 21,Price,Testimonial,Aspirational,Wide,10,0.5,25,normal
+V000623,B10,3,CR070,P009,CMP01,2025-01-19,3,Behind the Scenes,video,Conversion,Upload,False,True,Delivering,Awareness,Title 22,Price,Testimonial,Informative,Wide,4,0.2,48,normal
+V000624,B07,2,CR026,P018,CMP05,2025-05-09,19,UGC,video,Conversion,Stitching,False,True,Not enrolled,Awareness,Title 23,Social Proof,Demo,Aspirational,Product-only,5,1.6,32,normal
+V000625,B05,3,CR078,P014,CMP06,2025-04-21,23,Education,short,Awareness,Live,False,True,Authorization needed,Awareness,Title 24,Benefit,Testimonial,Informative,Lifestyle,4,0.8,19,strong_product_low_distribution
+V000626,B10,1,CR078,P083,CMP02,2025-11-20,4,Product Showcase,short,Consideration,Homepage,True,True,Delivering,Awareness,Title 25,CTA,Talking Head,Humorous,Hands-only,5,1.0,36,normal
+V000627,B02,5,CR061,P057,CMP02,2025-12-03,15,Product Showcase,live_clip,Awareness,Homepage,False,False,Delivering,Consideration,Title 26,CTA,Sketch,Calm,Product-only,3,0.9,48,normal
+V000628,B10,1,CR078,P093,CMP07,2025-10-27,6,Behind the Scenes,reel,Conversion,Homepage,False,False,Not enrolled,Conversion,Title 27,Benefit,Unboxing,Calm,Wide,5,0.9,35,normal
+V000629,B02,1,CR058,P044,CMP07,2025-07-12,17,UGC,video,Awareness,Dark Post,False,True,Authorization needed,Consideration,Title 28,Social Proof,Before-After,Aspirational,Face-led,9,1.4,16,seasonal_uplift
+V000630,B03,1,CR038,P021,CMP06,2025-06-29,10,Behind the Scenes,video,Consideration,Upload,True,True,Delivering,Awareness,Title 29,Price,Testimonial,Aspirational,Lifestyle,9,1.2,22,normal
+V000631,B09,4,CR074,P061,CMP04,2025-04-24,3,Review,video,Awareness,Upload,True,True,Delivering,Consideration,Title 30,None,Sketch,Humorous,Hands-only,6,1.9,22,seasonal_uplift
+V000632,B08,2,CR084,P093,CMP04,2025-10-10,7,Tutorial,reel,Conversion,Dark Post,False,True,Not enrolled,Awareness,Title 31,CTA,Talking Head,Urgent,Face-led,9,0.3,17,underperforming_creative
+V000633,B10,3,CR085,P054,CMP01,2025-02-01,12,Product Showcase,reel,Conversion,Upload,False,True,Not enrolled,Consideration,Title 32,CTA,Talking Head,Calm,Close-up,8,1.1,37,normal
+V000634,B08,1,CR022,P002,CMP02,2025-04-09,19,Promo,video,Conversion,Upload,False,False,Not enrolled,Consideration,Title 33,Price,Talking Head,Urgent,Face-led,11,0.1,40,strong_product_low_distribution
+V000635,B07,5,CR068,P031,CMP08,2025-02-19,0,Education,live_clip,Awareness,Homepage,False,True,Authorization needed,Awareness,Title 34,Social Proof,Before-After,Humorous,Face-led,10,1.6,59,high_ctr_low_order
+V000636,B04,1,CR001,P093,CMP03,2025-06-30,22,Review,video,Retention,Upload,False,False,Not enrolled,Awareness,Title 35,None,Talking Head,Humorous,Lifestyle,5,1.2,16,normal
+V000637,B01,1,CR058,P052,CMP06,2025-04-20,15,Education,video,Awareness,Stitching,True,True,Delivering,Conversion,Title 36,Price,Demo,Calm,Wide,8,0.9,20,normal
+V000638,B02,5,CR058,P096,CMP06,2025-03-14,21,Tutorial,video,Awareness,Homepage,True,False,Not enrolled,Conversion,Title 37,None,POV,Aspirational,Hands-only,10,1.6,89,strong_product_low_distribution
+V000639,B03,1,CR037,P051,CMP03,2025-05-18,22,Review,live_clip,Awareness,Dark Post,False,True,Delivering,Consideration,Title 38,None,Testimonial,Informative,Face-led,5,0.9,27,high_views_low_clicks
+V000640,B01,1,CR100,P002,CMP02,2025-11-11,3,Tutorial,photo,Awareness,Upload,True,True,Authorization needed,Conversion,Title 39,CTA,POV,Humorous,Lifestyle,8,0.5,31,high_gmv_high_refund
+V000641,B06,2,CR089,P088,CMP06,2025-07-23,2,Promo,video,Consideration,Upload,False,True,Not enrolled,Conversion,Title 40,CTA,Unboxing,Emotional,Wide,6,0.9,27,organic_vs_paid
+V000642,B08,1,CR004,P077,CMP01,2025-10-28,18,Product Showcase,photo,Awareness,Dark Post,True,False,Not enrolled,Awareness,Title 41,CTA,Sketch,Informative,Product-only,5,0.1,66,normal
+V000643,B10,1,CR021,P072,CMP04,2025-11-30,4,Review,live_clip,Consideration,Upload,True,False,Authorization needed,Consideration,Title 42,Social Proof,Testimonial,Aspirational,Lifestyle,4,1.8,68,high_views_low_clicks
+V000644,B05,1,CR021,P098,CMP08,2025-11-26,3,Review,short,Conversion,Dark Post,True,True,Authorization needed,Awareness,Title 43,None,Talking Head,Aspirational,Face-led,3,1.5,65,underperforming_creative
+V000645,B09,1,CR090,P020,CMP06,2025-05-09,11,Review,live_clip,Conversion,Stitching,True,True,Not enrolled,Awareness,Title 44,CTA,Testimonial,Urgent,Hands-only,9,1.5,31,normal
+V000646,B10,3,CR052,P091,CMP07,2025-11-17,21,Review,video,Conversion,Homepage,True,True,Not enrolled,Awareness,Title 45,None,POV,Aspirational,Wide,10,1.7,16,normal
+V000647,B09,2,CR073,P024,CMP01,2025-11-28,19,Promo,short,Consideration,Live,False,False,Not enrolled,Conversion,Title 46,Social Proof,Before-After,Informative,Wide,8,1.6,115,normal
+V000648,B05,1,CR081,P098,CMP02,2025-12-17,12,Review,reel,Awareness,Live,False,True,Delivering,Consideration,Title 47,CTA,Unboxing,Aspirational,Close-up,5,0.9,55,underperforming_creative
+V000649,B04,1,CR077,P020,CMP03,2025-05-09,4,UGC,short,Conversion,Homepage,False,True,Delivering,Awareness,Title 48,CTA,Unboxing,Emotional,Close-up,3,0.2,22,normal
+V000650,B10,1,CR009,P056,CMP03,2025-03-25,8,UGC,video,Awareness,Stitching,False,True,Not enrolled,Awareness,Title 49,Benefit,Demo,Emotional,Hands-only,8,0.7,81,high_ctr_low_order
+V000651,B03,2,CR015,P079,CMP02,2025-08-02,16,Promo,short,Awareness,Upload,False,True,Not enrolled,Awareness,Title 00,Price,Demo,Humorous,Close-up,4,1.9,21,normal
+V000652,B05,4,CR040,P008,CMP08,2025-12-07,3,Behind the Scenes,photo,Awareness,Stitching,False,False,Not enrolled,Consideration,Title 01,CTA,Before-After,Informative,Close-up,7,1.9,80,normal
+V000653,B01,4,CR034,P007,CMP02,2025-11-25,12,Education,video,Conversion,Dark Post,False,False,Authorization needed,Conversion,Title 02,Social Proof,Talking Head,Informative,Product-only,11,1.5,84,low_engagement_high_conversion
+V000654,B08,1,CR075,P085,CMP06,2025-07-28,0,Promo,photo,Consideration,Live,True,False,Delivering,Awareness,Title 03,None,Unboxing,Emotional,Close-up,3,0.4,16,normal
+V000655,B07,1,CR016,P007,CMP05,2025-02-24,7,Behind the Scenes,video,Conversion,Dark Post,False,False,Delivering,Awareness,Title 04,Social Proof,Unboxing,Informative,Close-up,8,0.4,45,underperforming_creative
+V000656,B01,1,CR038,P062,CMP05,2025-06-04,5,Behind the Scenes,video,Awareness,Dark Post,False,False,Not enrolled,Consideration,Title 05,CTA,Before-After,Humorous,Face-led,11,1.8,52,normal
+V000657,B03,2,CR024,P094,CMP02,2025-09-18,16,Review,video,Consideration,Dark Post,False,True,Delivering,Awareness,Title 06,None,Demo,Urgent,Lifestyle,6,0.3,180,sudden_anomaly
+V000658,B06,1,CR019,P062,CMP03,2025-07-24,21,Product Showcase,short,Consideration,Live,True,False,Authorization needed,Consideration,Title 07,Social Proof,Testimonial,Aspirational,Product-only,10,1.2,18,normal
+V000659,B06,2,CR018,P049,CMP05,2025-05-07,3,Promo,reel,Awareness,Stitching,False,True,Not enrolled,Awareness,Title 08,None,Sketch,Humorous,Close-up,10,0.8,82,organic_vs_paid
+V000660,B09,2,CR020,P042,CMP03,2025-05-06,19,Promo,video,Consideration,Upload,False,True,Not enrolled,Awareness,Title 09,CTA,Unboxing,Urgent,Wide,7,0.6,30,high_engagement_low_sales
+V000661,B03,1,CR057,P064,CMP06,2025-01-22,15,UGC,reel,Consideration,Live,False,False,Delivering,Awareness,Title 10,None,POV,Aspirational,Product-only,5,1.4,13,normal
+V000662,B10,1,CR042,P058,CMP01,2025-04-16,23,Education,video,Consideration,Live,False,True,Not enrolled,Conversion,Title 11,None,Before-After,Emotional,Product-only,9,1.9,28,normal
+V000663,B05,1,CR044,P051,CMP01,2025-09-02,21,Behind the Scenes,video,Awareness,Live,False,True,Delivering,Awareness,Title 12,CTA,Demo,Informative,Hands-only,8,1.6,30,normal
+V000664,B09,1,CR048,P016,CMP06,2025-03-30,2,Tutorial,live_clip,Conversion,Live,False,True,Delivering,Awareness,Title 13,CTA,Sketch,Humorous,Lifestyle,7,1.0,14,high_engagement_low_sales
+V000665,B03,1,CR075,P067,CMP05,2025-12-29,17,Review,reel,Awareness,Live,False,True,Delivering,Consideration,Title 14,CTA,POV,Aspirational,Lifestyle,4,0.9,37,high_views_low_clicks
+V000666,B01,2,CR087,P074,CMP01,2025-01-31,14,UGC,short,Awareness,Live,True,False,Delivering,Conversion,Title 15,Price,Sketch,Emotional,Product-only,9,1.8,59,normal

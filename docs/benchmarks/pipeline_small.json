@@ -1,0 +1,14 @@
+{
+  "scale": "small",
+  "seed": 42,
+  "rows_fact": 666,
+  "generate_sec": 1.168,
+  "warehouse_load_sec": 0.589,
+  "analysis_sec": 0.54,
+  "quality": {
+    "total_checks": 13,
+    "passed": 13,
+    "failed": 0,
+    "status": "PASS"
+  }
+}

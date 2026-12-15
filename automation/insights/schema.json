@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maleo.example/schemas/daily_kpi_insight.json",
+  "title": "Maleo Daily KPI Insight",
+  "type": "object",
+  "required": [
+    "schema", "generated_at", "reporting_period", "source_of_truth",
+    "observations", "metrics", "anomaly", "top_content_by_gmv",
+    "underperforming_products", "funnel_overview", "recommendations",
+    "interpretation_disclaimer", "limitations"
+  ],
+  "properties": {
+    "schema": { "const": "maleo.daily_kpi_insight/1.0" },
+    "generated_at": { "type": "string" },
+    "reporting_period": {
+      "type": "object",
+      "required": ["date"],
+      "properties": { "date": { "type": "string" } }
+    },
+    "comparison_period": { "type": "object" },
+    "source_of_truth": { "type": "string" },
+    "observations": { "type": "array", "items": { "type": "string" } },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "current": { "type": ["number", "null"] },
+          "previous_day": { "type": ["number", "null"] },
+          "week_ago": { "type": ["number", "null"] },
+          "day_over_day": { "type": ["number", "null"] },
+          "week_over_week": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "anomaly": {
+      "type": "object",
+      "required": ["detected", "threshold"],
+      "properties": {
+        "detected": { "type": "boolean" },
+        "z_score": { "type": ["number", "null"] },
+        "threshold": { "type": "number" }
+      }
+    },
+    "top_content_by_gmv": { "type": "array", "items": { "type": "object" } },
+    "underperforming_products": { "type": "array", "items": { "type": "object" } },
+    "funnel_overview": { "type": "object" },
+    "recommendations": { "type": "array", "items": { "type": "string" } },
+    "interpretation_disclaimer": { "type": "string" },
+    "limitations": { "type": "array", "items": { "type": "string" } }
+  }
+}

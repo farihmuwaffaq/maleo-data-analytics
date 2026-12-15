@@ -1,0 +1,80 @@
+[
+ {
+  "check":"row_count_positive",
+  "value":666,
+  "passed":true,
+  "detail":"666 rows"
+ },
+ {
+  "check":"null_content_ids",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"duplicate_content_ids",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"clicks_exceed_impressions",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"orders_exceed_clicks",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"buyers_exceed_orders",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"units_below_orders",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"refunds_exceed_gmv",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"completed_exceed_views",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"negative_values",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"orphan_content_fact",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"orphan_product_dim",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ },
+ {
+  "check":"invalid_dates",
+  "value":0,
+  "passed":true,
+  "detail":"0 violations"
+ }
+]

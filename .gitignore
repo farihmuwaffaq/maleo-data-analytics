@@ -10,6 +10,7 @@ venv/
 # Secrets & credentials — never commit
 .env
 .env.*
+!.env.example
 *cookie*
 *cookies*
 *token*
@@ -34,3 +35,10 @@ Thumbs.db
 
 # Local config overrides
 config.local.*
+
+# DuckDB local warehouses & large generated artifacts
+*.duckdb
+*.duckdb.wal
+data/synthetic/medium/
+data/synthetic/large/
+

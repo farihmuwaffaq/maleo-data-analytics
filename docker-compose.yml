@@ -1,0 +1,26 @@
+# Local analytical warehouse reference (ClickHouse Cloud is the production reference).
+# Docker is optional: the demo pipeline runs on DuckDB without Docker.
+# Never put real credentials here; copy .env.example to .env locally.
+
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:24.8-alpine
+    container_name: maleo-clickhouse
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    environment:
+      CLICKHOUSE_USER: ${CH_USER:-maleo}
+      CLICKHOUSE_PASSWORD: ${CH_PASS:-maleo_local_only}
+      CLICKHOUSE_DB: ${CH_DB:-default}
+    volumes:
+      - clickhouse_data:/var/lib/clickhouse
+      - ./sql/ddl/clickhouse_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:8123/ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  clickhouse_data:

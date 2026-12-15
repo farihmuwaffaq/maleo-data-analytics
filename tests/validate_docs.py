@@ -28,6 +28,50 @@ if not mmd.exists():
 # Relative links and image paths in touched markdown
 md_files = [ROOT / "README.md", ROOT / "README.id.md",
             ROOT / "docs" / "07-system-architecture.md", ROOT / "docs" / "07-system-architecture.id.md"]
+extra_md = [
+    ROOT / "docs" / "architecture" / "conceptual-architecture.md",
+    ROOT / "docs" / "architecture" / "implementation-architecture.md",
+    ROOT / "docs" / "audit" / "repository-capability-assessment.md",
+    ROOT / "docs" / "audit" / "metric-coverage-matrix.md",
+    ROOT / "docs" / "audit" / "reference-spreadsheet-assessment.md",
+    ROOT / "docs" / "data-model" / "star-schema.md",
+    ROOT / "docs" / "metrics" / "kpi-framework.md",
+    ROOT / "dashboards" / "README.md",
+    ROOT / "automation" / "README.md",
+    ROOT / "projects" / "07-ecommerce-performance-analytics" / "README.md",
+    ROOT / "projects" / "08-creative-content-intelligence" / "README.md",
+    ROOT / "projects" / "09-marketing-funnel-analytics" / "README.md",
+]
+for p in extra_md:
+    if not p.exists():
+        errors.append(f"missing doc {p.relative_to(ROOT)}")
+    else:
+        md_files.append(p)
+
+# New architecture SVGs well-formed, PNG valid, Mermaid source present
+for stem in ("conceptual-architecture", "implementation-architecture"):
+    try:
+        ET.parse(ROOT / "docs" / "architecture" / "assets" / f"{stem}.svg")
+    except ET.ParseError as e:
+        errors.append(f"{stem} SVG parse: {e}")
+    png_file = ROOT / "docs" / "architecture" / "assets" / f"{stem}.png"
+    if not png_file.exists() or png_file.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
+        errors.append(f"{stem} PNG missing or invalid")
+    if not (ROOT / "docs" / "architecture" / "assets" / f"{stem}.mmd").exists():
+        errors.append(f"{stem} Mermaid source missing")
+
+# Dashboard screenshots present
+for shot in ("executive", "social-commerce", "creative-intelligence", "marketing-funnel", "pipeline-monitoring"):
+    p = ROOT / "dashboards" / "screenshots" / f"{shot}.png"
+    if not p.exists() or p.read_bytes()[:8] != b"\x89PNG\r\n\x1a\n":
+        errors.append(f"dashboard screenshot missing or invalid: {shot}.png")
+
+# New projects 07-09 present in READMEs
+for name in ("README.md", "README.id.md"):
+    text = (ROOT / name).read_text(encoding="utf-8")
+    for slug in ("07-ecommerce-performance-analytics", "08-creative-content-intelligence", "09-marketing-funnel-analytics"):
+        if slug not in text:
+            errors.append(f"{name}: missing project {slug}")
 link_re = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 for md in md_files:
     text = md.read_text(encoding="utf-8")

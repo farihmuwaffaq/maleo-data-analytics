@@ -1,0 +1,66 @@
+{
+  "name": "maleo-daily-kpi-insight",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 8 * * *" }] } },
+      "id": "schedule",
+      "name": "Daily 08:00 Asia/Jakarta",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": { "command": "python pipelines/run_pipeline.py --scale small" },
+      "id": "pipeline",
+      "name": "Run analytical pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [240, 0]
+    },
+    {
+      "parameters": {
+        "fileSelector": "automation/examples/example_daily_insight.json",
+        "options": { "dataPropertyName": "insight" }
+      },
+      "id": "read",
+      "name": "Read insight JSON",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [480, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "const fs = require('fs');\nconst insight = JSON.parse(fs.readFileSync('automation/examples/example_daily_insight.json', 'utf8'));\nreturn [{ json: insight }];"
+      },
+      "id": "card",
+      "name": "Format chat card",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [720, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://example.invalid/webhook/maleo-daily-insight",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "notify",
+      "name": "Deliver to chat webhook (configure URL)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [960, 0]
+    }
+  ],
+  "connections": {
+    "Daily 08:00 Asia/Jakarta": { "main": [[{ "node": "Run analytical pipeline", "type": "main", "index": 0 }]] },
+    "Run analytical pipeline": { "main": [[{ "node": "Read insight JSON", "type": "main", "index": 0 }]] },
+    "Read insight JSON": { "main": [[{ "node": "Format chat card", "type": "main", "index": 0 }]] },
+    "Format chat card": { "main": [[{ "node": "Deliver to chat webhook (configure URL)", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "active": false,
+  "meta": { "description": "Template only — not executed in this repository. Replace the webhook URL with your own chat endpoint." }
+}
