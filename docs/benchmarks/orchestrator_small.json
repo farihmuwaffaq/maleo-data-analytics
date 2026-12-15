@@ -16,7 +16,7 @@
         }
       ],
       "result": {
-        "csv_dir": "C:\\Users\\User\\AppData\\Local\\Temp\\opencode\\audit-clones\\maleo-data-analytics\\data\\synthetic\\small"
+        "csv_dir": "<repo-root>\\data\\synthetic\\small"
       }
     },
     {
@@ -30,7 +30,7 @@
         }
       ],
       "result": {
-        "db_path": "C:\\Users\\User\\AppData\\Local\\Temp\\opencode\\audit-clones\\maleo-data-analytics\\analytics.duckdb"
+        "db_path": "<repo-root>\\analytics.duckdb"
       }
     },
     {
